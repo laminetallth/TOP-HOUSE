@@ -5428,38 +5428,54 @@
   ],
   "documenti/plenitude/cte/business": [
    {
+    "name": "PLACET FISSO ALTRI USI BASE.pdf",
+    "size": 327116
+   },
+   {
+    "name": "PLACET VARIABILE ALTRI USI BASE.pdf",
+    "size": 338115
+   },
+   {
     "name": "TREND BUSINESS GAS.pdf",
-    "size": 327522
+    "size": 327578
    },
    {
     "name": "TREND BUSINESS LUCE.pdf",
-    "size": 364292
+    "size": 364989
    }
   ],
   "documenti/plenitude/cte/residenziale": [
    {
-    "name": "FIXA TIME 12 BASE.pdf",
-    "size": 531458
+    "name": "FIXA BLACK FRIDAY.pdf",
+    "size": 533940
    },
    {
-    "name": "FIXA TIME 24 BASE.pdf",
-    "size": 529752
+    "name": "FIXA TIME 12 BASE.pdf",
+    "size": 535018
    },
    {
     "name": "FLEXI PERTINENZE BASE.pdf",
-    "size": 348832
+    "size": 348640
+   },
+   {
+    "name": "PLACET FISSO DOMESTICO BASE.pdf",
+    "size": 352055
+   },
+   {
+    "name": "PLACET VARIABILE DOMESTICO BASE.pdf",
+    "size": 371949
    },
    {
     "name": "SERVIZIO DI TUTELA DELLA VULNERABILITA.pdf",
-    "size": 356932
+    "size": 357046
    },
    {
     "name": "TREND CASA BASE.pdf",
-    "size": 553775
+    "size": 558147
    },
    {
     "name": "TREND CASA NO PENSIERI.pdf",
-    "size": 572492
+    "size": 573858
    }
   ],
   "documenti/plenitude/modulistica": [
@@ -5488,6 +5504,10 @@
    {
     "name": "ENI PLENITUDE VADEMECUM 06.03.pdf",
     "size": 594528
+   },
+   {
+    "name": "ENI PLENITUDE VADEMECUM BUSINESS 02.11.pdf",
+    "size": 607596
    },
    {
     "name": "polizze totali rev IG agg 15_09_2025.pdf",
