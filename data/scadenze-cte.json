@@ -7616,7 +7616,7 @@
    "ccv": 192.0,
    "testo_ccv": "Corrispettivo annuo 192,00 €/POD/anno"
   },
-  "documenti/hera/cte/business/CTE_EST_HERA_HYBRID_LAVORO_GAS__V35.pdf": {
+  "documenti/hera/cte/business/CTE_EST_HERA_HYBRID_LAVORO_GAS__V36.pdf": {
    "scade": "2026-12-16",
    "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
    "tipo": "ibrida",
@@ -7632,7 +7632,7 @@
    "ccv": 174.0,
    "testo_ccv": "commercializzazione: 174,00 €/PDR/anno"
   },
-  "documenti/hera/cte/business/CTE_EST_HERA_HYBRID_LAVORO_LUCE__V35.pdf": {
+  "documenti/hera/cte/business/CTE_EST_HERA_HYBRID_LAVORO_LUCE__V36.pdf": {
    "scade": "2026-12-16",
    "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
    "tipo": "ibrida",
@@ -7648,7 +7648,7 @@
    "ccv": 174.0,
    "testo_ccv": "commercializzazione: 174,00 €/POD/anno"
   },
-  "documenti/hera/cte/business/CTE_EST_HERA_HYBRID_SME_GAS__V35.pdf": {
+  "documenti/hera/cte/business/CTE_EST_HERA_HYBRID_SME_GAS__V36.pdf": {
    "scade": "2026-12-16",
    "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
    "tipo": "ibrida",
@@ -7664,15 +7664,15 @@
    "ccv": 168.0,
    "testo_ccv": "commercializzazione: 168,00 €/PDR/anno"
   },
-  "documenti/hera/cte/business/CTE_EST_HERA_HYBRID_SME_LUCE__V35.pdf": {
+  "documenti/hera/cte/business/CTE_EST_HERA_HYBRID_SME_LUCE__V36.pdf": {
    "scade": "2026-12-16",
    "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
    "tipo": "ibrida",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.2667,
-     "testo": "F1), 0,2667 €/kWh",
+     "prezzo": 0.3037,
+     "testo": "Prezzo Fisso”, applicato ai consumi entro la soglia 0,3037 €/kWh",
      "spread": 0.0299,
      "testo_spread": "PUN Index GME + 0,0299 €/kWh"
     }
@@ -7740,7 +7740,7 @@
    "ccv": 168.0,
    "testo_ccv": "commercializzazione: 168,00 €/POD/anno"
   },
-  "documenti/hera/cte/business/CTE_HC_HERA_HYBRID_LAVORO_GAS__V35.pdf": {
+  "documenti/hera/cte/business/CTE_HC_HERA_HYBRID_LAVORO_GAS__V36.pdf": {
    "scade": "2026-12-16",
    "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
    "tipo": "ibrida",
@@ -7756,7 +7756,7 @@
    "ccv": 174.0,
    "testo_ccv": "commercializzazione: 174,00 €/PDR/anno"
   },
-  "documenti/hera/cte/business/CTE_HC_HERA_HYBRID_LAVORO_LUCE__V35.pdf": {
+  "documenti/hera/cte/business/CTE_HC_HERA_HYBRID_LAVORO_LUCE__V36.pdf": {
    "scade": "2026-12-16",
    "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
    "tipo": "ibrida",
@@ -7772,7 +7772,7 @@
    "ccv": 174.0,
    "testo_ccv": "commercializzazione: 174,00 €/POD/anno"
   },
-  "documenti/hera/cte/business/CTE_HC_HERA_HYBRID_SME_GAS__V35.pdf": {
+  "documenti/hera/cte/business/CTE_HC_HERA_HYBRID_SME_GAS__V36.pdf": {
    "scade": "2026-12-16",
    "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
    "tipo": "ibrida",
@@ -7788,15 +7788,15 @@
    "ccv": 168.0,
    "testo_ccv": "commercializzazione: 168,00 €/PDR/anno"
   },
-  "documenti/hera/cte/business/CTE_HC_HERA_HYBRID_SME_LUCE__V35.pdf": {
+  "documenti/hera/cte/business/CTE_HC_HERA_HYBRID_SME_LUCE__V36.pdf": {
    "scade": "2026-12-16",
    "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
    "tipo": "ibrida",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.2667,
-     "testo": "F1), 0,2667 €/kWh",
+     "prezzo": 0.3037,
+     "testo": "Prezzo Fisso”, applicato ai consumi entro la soglia 0,3037 €/kWh",
      "spread": 0.0299,
      "testo_spread": "PUN Index GME + 0,0299 €/kWh"
     }
@@ -7864,7 +7864,7 @@
    "ccv": 168.0,
    "testo_ccv": "commercializzazione: 168,00 €/POD/anno"
   },
-  "documenti/hera/cte/residenziale/CTE_EST_HERA_HYBRID_CASA_GAS__V35.pdf": {
+  "documenti/hera/cte/residenziale/CTE_EST_HERA_HYBRID_CASA_GAS__V36.pdf": {
    "scade": "2026-12-16",
    "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
    "tipo": "ibrida",
@@ -7880,7 +7880,7 @@
    "ccv": 156.0,
    "testo_ccv": "commercializzazione: 156,00 €/PDR/anno"
   },
-  "documenti/hera/cte/residenziale/CTE_EST_HERA_HYBRID_CASA_LUCE__V35.pdf": {
+  "documenti/hera/cte/residenziale/CTE_EST_HERA_HYBRID_CASA_LUCE__V36.pdf": {
    "scade": "2026-12-16",
    "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
    "tipo": "ibrida",
@@ -7954,7 +7954,37 @@
    "ccv": 169.23,
    "testo_ccv": "Corrispettivo annuo Corrispettivo di commercializzazione: • 169,23 €/POD/anno"
   },
-  "documenti/hera/cte/residenziale/CTE_HC_HERA_HYBRID_CASA_GAS__V35.pdf": {
+  "documenti/hera/cte/residenziale/CTE_EST_PIU_CONTROLLO_FLAT_CASA_GAS__V55.pdf": {
+   "scade": "2026-12-16",
+   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "tipo": "ibrida",
+   "prezzi": [
+    {
+     "f": "gas",
+     "prezzo": 0.899,
+     "testo": "Prezzo Fisso: 0,899 €/Smc",
+     "spread": 0.109,
+     "testo_spread": "PSV_DA mensile + 0,1090 €/Smc"
+    }
+   ],
+   "ccv": 156.0,
+   "testo_ccv": "Corrispettivo annuo Valore Corrispettivo di commercializzazione: 156,00 €/PDR/anno"
+  },
+  "documenti/hera/cte/residenziale/CTE_EST_PIU_CONTROLLO_FLAT_CASA_LUCE__V55.pdf": {
+   "scade": "2026-12-16",
+   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "tipo": "ibrida",
+   "prezzi": [
+    {
+     "f": "luce",
+     "prezzo": 0.246,
+     "testo": "prezzo fisso, rispetto a un'offerta a prezzo variabile, mese di ottobre e pari a 0,2460 €/kWh"
+    }
+   ],
+   "ccv": 156.0,
+   "testo_ccv": "commercializzazione: 156,00 €/POD/anno"
+  },
+  "documenti/hera/cte/residenziale/CTE_HC_HERA_HYBRID_CASA_GAS__V36.pdf": {
    "scade": "2026-12-16",
    "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
    "tipo": "ibrida",
@@ -7970,7 +8000,7 @@
    "ccv": 156.0,
    "testo_ccv": "commercializzazione: 156,00 €/PDR/anno"
   },
-  "documenti/hera/cte/residenziale/CTE_HC_HERA_HYBRID_CASA_LUCE__V35.pdf": {
+  "documenti/hera/cte/residenziale/CTE_HC_HERA_HYBRID_CASA_LUCE__V36.pdf": {
    "scade": "2026-12-16",
    "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
    "tipo": "ibrida",
@@ -8043,6 +8073,36 @@
    ],
    "ccv": 169.23,
    "testo_ccv": "Corrispettivo annuo Corrispettivo di commercializzazione: • 169,23 €/POD/anno"
+  },
+  "documenti/hera/cte/residenziale/CTE_HC_PIU_CONTROLLO_FLAT_CASA_GAS__V55.pdf": {
+   "scade": "2026-12-16",
+   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "tipo": "ibrida",
+   "prezzi": [
+    {
+     "f": "gas",
+     "prezzo": 0.899,
+     "testo": "Prezzo Fisso: 0,899 €/Smc",
+     "spread": 0.109,
+     "testo_spread": "PSV_DA mensile + 0,1090 €/Smc"
+    }
+   ],
+   "ccv": 156.0,
+   "testo_ccv": "Corrispettivo annuo Valore Corrispettivo di commercializzazione: 156,00 €/PDR/anno"
+  },
+  "documenti/hera/cte/residenziale/CTE_HC_PIU_CONTROLLO_FLAT_CASA_LUCE__V55.pdf": {
+   "scade": "2026-12-16",
+   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "tipo": "ibrida",
+   "prezzi": [
+    {
+     "f": "luce",
+     "prezzo": 0.246,
+     "testo": "prezzo fisso, rispetto a un'offerta a prezzo variabile, mese di ottobre e pari a 0,2460 €/kWh"
+    }
+   ],
+   "ccv": 156.0,
+   "testo_ccv": "commercializzazione: 156,00 €/POD/anno"
   },
   "documenti/iren/cte/business/Iren OndaLuce Impresa 2.0 VERDE.pdf": {
    "scade": "2026-10-31",

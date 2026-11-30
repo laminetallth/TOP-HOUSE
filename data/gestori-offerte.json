@@ -183,8 +183,8 @@
     "business-gas": 8,
     "business-luce": 10,
     "condominio-luce": 2,
-    "residenziale-gas": 6,
-    "residenziale-luce": 6
+    "residenziale-gas": 8,
+    "residenziale-luce": 8
    },
    "prossima_scadenza": "2026-12-16",
    "partner": [
