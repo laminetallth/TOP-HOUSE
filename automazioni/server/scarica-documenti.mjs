@@ -134,7 +134,22 @@ async function promup() {
     return elenco;
 }
 
-const LETTORI = { bwc, gwdrive, promup };
+// ---------- Google Drive condiviso (es. cartella Sales di EKO): GDRIVE_FILE = [{"id":"...","n":"nome.pdf"}] ----------
+async function gdrive() {
+    const elenco = [];
+    for (const { id, n } of JSON.parse(process.env.GDRIVE_FILE || "[]")) {
+        const r = await fetch(`https://drive.usercontent.google.com/download?id=${id}&export=download&confirm=t`);
+        const b = Buffer.from(await r.arrayBuffer());
+        if (!r.ok || /text\/html/.test(r.headers.get("content-type") || "")) { elenco.push(`${n} | ERRORE HTTP ${r.status} ${r.headers.get("content-type")}`); continue; }
+        const dest = path.join(USCITA, "gdrive", n);
+        fs.mkdirSync(path.dirname(dest), { recursive: true });
+        fs.writeFileSync(dest, b);
+        elenco.push(`${n} | ${b.length}`);
+    }
+    return elenco;
+}
+
+const LETTORI = { bwc, gwdrive, promup, gdrive };
 const tutti = [];
 for (const p of PARTNERS) {
     if (!LETTORI[p]) { riepilogo(`Partner sconosciuto: ${p}`); continue; }
