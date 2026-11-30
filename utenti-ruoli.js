@@ -19,7 +19,8 @@ window.USER_ROLES = {
   "giacomo@cian.studio": "venditore",
   "massialtamarea@gmail.com": "venditore",
   "mick302001@gmail.com": "venditore",
-  "sapinomichela@gmail.com": "venditore"
+  "sapinomichela@gmail.com": "venditore",
+  "dodibianco.th@gmail.com": "venditore" // Domenico Bianco
 };
 
 // Accessi limitati: un venditore con un profilo qui sotto vede SOLO i gestori del profilo
