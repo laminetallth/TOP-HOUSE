@@ -4704,20 +4704,20 @@
     "size": 643752
    },
    {
-    "name": "CTE_EST_HERA_HYBRID_LAVORO_GAS__V35.pdf",
-    "size": 337540
+    "name": "CTE_EST_HERA_HYBRID_LAVORO_GAS__V36.pdf",
+    "size": 340073
    },
    {
-    "name": "CTE_EST_HERA_HYBRID_LAVORO_LUCE__V35.pdf",
-    "size": 315310
+    "name": "CTE_EST_HERA_HYBRID_LAVORO_LUCE__V36.pdf",
+    "size": 317903
    },
    {
-    "name": "CTE_EST_HERA_HYBRID_SME_GAS__V35.pdf",
-    "size": 309081
+    "name": "CTE_EST_HERA_HYBRID_SME_GAS__V36.pdf",
+    "size": 311297
    },
    {
-    "name": "CTE_EST_HERA_HYBRID_SME_LUCE__V35.pdf",
-    "size": 334990
+    "name": "CTE_EST_HERA_HYBRID_SME_LUCE__V36.pdf",
+    "size": 338010
    },
    {
     "name": "CTE_EST_PIU_CONTROLLO_ACTIVE_LAVORO_GAS__V25.pdf",
@@ -4740,20 +4740,20 @@
     "size": 333771
    },
    {
-    "name": "CTE_HC_HERA_HYBRID_LAVORO_GAS__V35.pdf",
-    "size": 308296
+    "name": "CTE_HC_HERA_HYBRID_LAVORO_GAS__V36.pdf",
+    "size": 311242
    },
    {
-    "name": "CTE_HC_HERA_HYBRID_LAVORO_LUCE__V35.pdf",
-    "size": 289725
+    "name": "CTE_HC_HERA_HYBRID_LAVORO_LUCE__V36.pdf",
+    "size": 292883
    },
    {
-    "name": "CTE_HC_HERA_HYBRID_SME_GAS__V35.pdf",
-    "size": 279831
+    "name": "CTE_HC_HERA_HYBRID_SME_GAS__V36.pdf",
+    "size": 284876
    },
    {
-    "name": "CTE_HC_HERA_HYBRID_SME_LUCE__V35.pdf",
-    "size": 308749
+    "name": "CTE_HC_HERA_HYBRID_SME_LUCE__V36.pdf",
+    "size": 312308
    },
    {
     "name": "CTE_HC_PIU_CONTROLLO_ACTIVE_LAVORO_GAS__V25.pdf",
@@ -4786,12 +4786,12 @@
     "size": 643752
    },
    {
-    "name": "CTE_EST_HERA_HYBRID_CASA_GAS__V35.pdf",
-    "size": 337756
+    "name": "CTE_EST_HERA_HYBRID_CASA_GAS__V36.pdf",
+    "size": 340455
    },
    {
-    "name": "CTE_EST_HERA_HYBRID_CASA_LUCE__V35.pdf",
-    "size": 312955
+    "name": "CTE_EST_HERA_HYBRID_CASA_LUCE__V36.pdf",
+    "size": 315637
    },
    {
     "name": "CTE_EST_HERA_PROTEZIONE_5_CASA_GAS__V2.pdf",
@@ -4810,12 +4810,20 @@
     "size": 302838
    },
    {
-    "name": "CTE_HC_HERA_HYBRID_CASA_GAS__V35.pdf",
-    "size": 308538
+    "name": "CTE_EST_PIU_CONTROLLO_FLAT_CASA_GAS__V55.pdf",
+    "size": 339343
    },
    {
-    "name": "CTE_HC_HERA_HYBRID_CASA_LUCE__V35.pdf",
-    "size": 287371
+    "name": "CTE_EST_PIU_CONTROLLO_FLAT_CASA_LUCE__V55.pdf",
+    "size": 324620
+   },
+   {
+    "name": "CTE_HC_HERA_HYBRID_CASA_GAS__V36.pdf",
+    "size": 314043
+   },
+   {
+    "name": "CTE_HC_HERA_HYBRID_CASA_LUCE__V36.pdf",
+    "size": 290593
    },
    {
     "name": "CTE_HC_HERA_PROTEZIONE_5_CASA_GAS__V2.pdf",
@@ -4832,6 +4840,14 @@
    {
     "name": "CTE_HC_PIU_CONTROLLO_ACTIVE_CASA_LUCE__V25.pdf",
     "size": 277031
+   },
+   {
+    "name": "CTE_HC_PIU_CONTROLLO_FLAT_CASA_GAS__V55.pdf",
+    "size": 309749
+   },
+   {
+    "name": "CTE_HC_PIU_CONTROLLO_FLAT_CASA_LUCE__V55.pdf",
+    "size": 298770
    },
    {
     "name": "Schemino Offerte_Ott 2026_3.xlsx",
