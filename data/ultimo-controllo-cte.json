@@ -234,63 +234,47 @@
     "nota": "27/11/2026: Drive EKO Sales ricontrollato, nessuna novità dopo il 03/11. Importati i moduli v10.26/v10.27 (contratto, Findomestic, procedura, listino 2026, formazione settimana 4, modulo ordine wallbox) e rimosse le versioni superate."
   },
   "bwc_plenitude": {
-    "controllato": "2026-11-03",
+    "controllato": "2026-11-30",
     "file": [
       [
-        "Business/ENI/MODULISTICA/PDA/PDA BUS GAS.pdf",
-        2584761
-      ],
-      [
-        "Business/ENI/MODULISTICA/PDA/PDA BUS LUCE.pdf",
-        2438286
-      ],
-      [
-        "Business/ENI/OFFERTE/CTE VARIABILI/TREND_BUSINESS_BASE_GAS.pdf",
-        327447
-      ],
-      [
-        "Business/ENI/OFFERTE/CTE VARIABILI/TREND_BUSINESS_BASE_LUCE.pdf",
-        363105
-      ],
-      [
-        "Business/ENI/VADEMECUM/ENI COMPILAZIONE PDA.pdf",
+        "Consumer/ENI/VADEMECUM/ENI COMPILAZIONE PDA.pdf",
         379259
       ],
       [
-        "Business/ENI/VADEMECUM/ENI PLENITUDE VADEMECUM 06.03 (1).pdf",
+        "Consumer/ENI/VADEMECUM/ENI PLENITUDE VADEMECUM 06.03 (1).pdf",
         594528
       ],
       [
+        "Consumer/ENI/OFFERTE/CTE FISSE/FIXA BLACK FRIDAY.pdf",
+        533940
+      ],
+      [
         "Consumer/ENI/OFFERTE/CTE FISSE/FIXA TIME 12 BASE.pdf",
-        531142
+        535018
       ],
       [
-        "Consumer/ENI/OFFERTE/CTE FISSE/FIXA TIME 24 BASE.pdf",
-        530359
+        "Consumer/ENI/OFFERTE/CTE FISSE/FLEXI PERTINENZE BASE.pdf",
+        348640
       ],
       [
-        "Consumer/ENI/OFFERTE/CTE FISSE/FIXA TIME 24 SMART.pdf",
-        533205
+        "Consumer/ENI/OFFERTE/CTE FISSE/PLACET FISSO DOMESTICO BASE.pdf",
+        352055
       ],
       [
-        "Consumer/ENI/OFFERTE/CTE FISSE/FLEXI PERTINENZE_BASE.pdf",
-        348345
+        "Consumer/ENI/OFFERTE/CTE VARIABILI/PLACET VARIABILE DOMESTICO BASE.pdf",
+        371949
       ],
       [
-        "Consumer/ENI/OFFERTE/CTE VARIABILI/SERVIZIO DI TUTELA DELLA VULNERABILITA.pdf",
-        356880
+        "Consumer/ENI/OFFERTE/CTE VARIABILI/SERVIZIO DI TUTELA DELLA VULNERABILITA_BASE.pdf",
+        357046
       ],
       [
         "Consumer/ENI/OFFERTE/CTE VARIABILI/TREND CASA BASE.pdf",
-        553411
+        558147
       ],
       [
-        "Consumer/ENI/OFFERTE/CTE VARIABILI/TREND CASA NO PENSIERI.pdf",
-        572032
-      ],
-      [
-        "Consumer/ENI/PDA/PDA LUCE E GAS RESIDENZIALE.pdf",
-        1081298
+        "Consumer/ENI/OFFERTE/CTE VARIABILI/TREND CASA NOPENSIERI.pdf",
+        573858
       ],
       [
         "Consumer/ENI/POLIZZE ANCILLARI/2024 11_POLIZZE ANCILLARI 1.4 (1).pdf",
@@ -309,15 +293,43 @@
         677308
       ],
       [
-        "Consumer/ENI/VADEMECUM/ENI COMPILAZIONE PDA.pdf",
+        "Consumer/ENI/PDA/PDA LUCE E GAS RESIDENZIALE.pdf",
+        1081298
+      ],
+      [
+        "Business/ENI/VADEMECUM/ENI COMPILAZIONE PDA.pdf",
         379259
       ],
       [
-        "Consumer/ENI/VADEMECUM/ENI PLENITUDE VADEMECUM 06.03 (1).pdf",
-        594528
+        "Business/ENI/VADEMECUM/ENI PLENITUDE VADEMECUM 02.11.pdf",
+        607596
+      ],
+      [
+        "Business/ENI/OFFERTE/CTE FISSE/PLACET FISSO ALTRI USI BASE.pdf",
+        327116
+      ],
+      [
+        "Business/ENI/OFFERTE/CTE VARIABILI/PLACET VARIABILE ALTRI USI BASE.pdf",
+        338115
+      ],
+      [
+        "Business/ENI/OFFERTE/CTE VARIABILI/TREND BUSINESS BASE GAS.pdf",
+        327578
+      ],
+      [
+        "Business/ENI/OFFERTE/CTE VARIABILI/TREND BUSINESS BASE LUCE.pdf",
+        364989
+      ],
+      [
+        "Business/ENI/MODULISTICA/PDA/PDA BUS GAS.pdf",
+        2584761
+      ],
+      [
+        "Business/ENI/MODULISTICA/PDA/PDA BUS LUCE.pdf",
+        2438286
       ]
     ],
-    "nota": "02/11: controllato, 20 file invariati. 03/11: controllato, 20 file invariati."
+    "nota": "02/11: controllato, 20 file invariati. 03/11: controllato, 20 file invariati. 30/11: nuove Fixa Black Friday (24/11-03/12), Placet fisso/variabile domestico e altri usi; aggiornate Fixa Time 12, Flexi Pertinenze, Trend Casa, Trend Business, Tutela vulnerabilità; tolta Fixa Time 24 Base; vademecum business 02.11."
   },
   "greenworld": {
     "controllato": "2026-10-26",
