@@ -332,18 +332,18 @@
     "nota": "02/11: controllato, 20 file invariati. 03/11: controllato, 20 file invariati. 30/11: nuove Fixa Black Friday (24/11-03/12), Placet fisso/variabile domestico e altri usi; aggiornate Fixa Time 12, Flexi Pertinenze, Trend Casa, Trend Business, Tutela vulnerabilità; tolta Fixa Time 24 Base; vademecum business 02.11."
   },
   "greenworld": {
-    "controllato": "2026-10-26",
-    "ultima_data_aggiunto_vista": "2026-10-26",
+    "controllato": "2026-11-30",
+    "ultima_data_aggiunto_vista": "2026-11-30",
     "file_totali_02_gas_e_luce": 1360,
     "da_importare": [
       "ENEL CORPORATE/OFFERTE/LUCE/ACMICRO/ENEL_BUSINESS_SUPER_LUCE-AC___CTE_(AG_BUS)_v20.pdf",
       "ENEL CORPORATE/OFFERTE/LUCE/ACMICRO/ENEL_FLEX_BUSINESS_LUCE-AC___CTE_(AG_BUS)_v30.pdf"
     ],
-    "nota": "File con 'Aggiunto il' >= ultima data: confrontare l'hash con il repo (il 26/10 GreenWorld ha ricaricato 36 CTE Enel Corporate/Engie identiche a quelle gia' presenti). 27/10: GreenWorld chiedeva il login, non controllato. 28/10: GreenWorld chiedeva il login, non controllato. 29/10: GreenWorld chiedeva il login, non controllato. 02/11: GreenWorld chiedeva il login, non controllato. 03/11: GreenWorld chiedeva il login, non controllato."
+    "nota": "File con 'Aggiunto il' >= ultima data: confrontare l'hash con il repo (il 26/10 GreenWorld ha ricaricato 36 CTE Enel Corporate/Engie identiche a quelle gia' presenti). 27/10: GreenWorld chiedeva il login, non controllato. 28/10: GreenWorld chiedeva il login, non controllato. 29/10: GreenWorld chiedeva il login, non controllato. 02/11: GreenWorld chiedeva il login, non controllato. 03/11: GreenWorld chiedeva il login, non controllato. 30/11: GW Drive controllato: novità solo Hera (Hybrid V36, Flat V55, stesse di PromUp) e istruzioni Enel Tablet accesso (27/11, da scaricare)."
   },
   "promup": {
-    "ultimo_post_visto": "2026-11-02",
-    "ultimo_post_importato": "2026-10-29",
+    "ultimo_post_visto": "2026-11-28",
+    "ultimo_post_importato": "2026-11-28",
     "da_importare": [
       "2026-11-02 Sorgenia: Cte Novembre",
       "2026-10-30 FASTWEB ENERGIA RES: News 26 Ottobre",
@@ -352,6 +352,6 @@
       "2026-10-29 AXPO - PULSEE: prodotti 29.10-04.11",
       "2026-10-29 A2AGENT: CPF Small BSN fissi 29/10-11/11"
     ],
-    "nota": "29/10: importati A2A Negozio domestiche, Enel Corporate CTE FIX fino al 09/11, Audax Fix Luce 264425, Fastweb Energia RES/BIZ 26/10, Enel Digital wave 23/10, Heracomm CTE fisse e PDA 26_10 (zip allegato da Lamine in chat). TIM ignorati (non luce/gas). 02/11: 6 post da importare scaricati in Download come TH_auto_2026-11-02_promup.zip, ma l'accesso alla cartella Download del PC non era ancora approvato: non importati. 03/11: PromUp chiedeva il login, non controllato; i 6 post restano da importare."
+    "nota": "29/10: importati A2A Negozio domestiche, Enel Corporate CTE FIX fino al 09/11, Audax Fix Luce 264425, Fastweb Energia RES/BIZ 26/10, Enel Digital wave 23/10, Heracomm CTE fisse e PDA 26_10 (zip allegato da Lamine in chat). TIM ignorati (non luce/gas). 02/11: 6 post da importare scaricati in Download come TH_auto_2026-11-02_promup.zip, ma l'accesso alla cartella Download del PC non era ancora approvato: non importati. 03/11: PromUp chiedeva il login, non controllato; i 6 post restano da importare. 30/11: importata cartella Heracomm CTE Hybrid V36 (28/11, valide 30/11-16/12) e Più Controllo Flat Casa V55."
   }
 }
