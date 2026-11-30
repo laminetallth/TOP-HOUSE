@@ -38,7 +38,6 @@ window.ACCESS_PROFILES = {
 // Profilo "promup-completo": vede tutto il Drive tranne i gestori luce/gas e telefonia che NON sono su PromUp.
 window.ACCESS_PROFILES["promup-completo"] = Object.assign({}, window.ACCESS_PROFILES.promup, { tuttoIlResto: true });
 window.USER_ACCESS = {
-  "ascolta.misci@gmail.com": "promup", // Michele Orlando
   "giovanni.cucinella@gmail.com": "promup-completo" // Giovanni Cucinella
 };
 
