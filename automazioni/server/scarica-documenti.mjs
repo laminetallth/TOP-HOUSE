@@ -58,7 +58,57 @@ async function bwc() {
     return elenco;
 }
 
-const LETTORI = { bwc };
+
+// ---------- GW Drive (gwdrive.it): file indicati in GW_FILE = [{"dir":4830,"cerca":"V36"}] ----------
+async function gwdrive() {
+    const { browser, context } = await apriBrowser();
+    const page = await context.newPage();
+    const elenco = [];
+    try {
+        await login(page, { url: "https://gwdrive.it/", utente: segreto("GREENWORLD_USER"), password: segreto("GREENWORLD_PASSWORD") });
+        await page.goto("https://gwdrive.it/commercial/files", { waitUntil: "domcontentloaded", timeout: 60000 });
+        if (!/Categorie|I Miei File/i.test(await page.content())) { await fotoErrore(page, "gwdrive-login"); throw new Error("LOGIN_GWDRIVE: accesso non riuscito"); }
+        const lista = JSON.parse(process.env.GW_FILE || "[]");
+        for (const { dir, cerca } of lista) {
+            await page.goto(`https://gwdrive.it/commercial/directory/${dir}`, { waitUntil: "domcontentloaded", timeout: 60000 });
+            const items = page.locator(".file-item").filter({ hasText: cerca });
+            const n = await items.count();
+            for (let i = 0; i < n; i++) {
+                const it = items.nth(i);
+                const nome = (await it.locator(".file-name-text").first().innerText()).trim().split("\n")[0].trim();
+                try {
+                    const [dl] = await Promise.all([page.waitForEvent("download", { timeout: 60000 }), it.locator("button:has(i.fa-download)").first().click()]);
+                    const dest = path.join(USCITA, "gwdrive", String(dir), dl.suggestedFilename() || nome);
+                    fs.mkdirSync(path.dirname(dest), { recursive: true });
+                    await dl.saveAs(dest);
+                    elenco.push(`${dir}/${path.basename(dest)} | ${fs.statSync(dest).size}`);
+                } catch (e) { elenco.push(`${dir}/${nome} | ERRORE ${e.message.slice(0, 80)}`); }
+            }
+        }
+    } finally { await browser.close(); }
+    return elenco;
+}
+
+// ---------- PromUp: testo della bacheca + allegati dei post (per ora salva la pagina per l'analisi) ----------
+async function promup() {
+    const { browser, context } = await apriBrowser();
+    const page = await context.newPage();
+    const elenco = [];
+    try {
+        await login(page, { url: "https://promup.sharework.it/", utente: segreto("PROMUP_USER"), password: segreto("PROMUP_PASSWORD") });
+        await page.goto("https://promup.sharework.it/web/agenzia-index.php", { waitUntil: "networkidle", timeout: 60000 }).catch(() => {});
+        const testo = await page.evaluate(() => document.body.innerText);
+        const link = await page.evaluate(() => [...document.querySelectorAll("a")].map((a) => ({ t: (a.closest("tr,li,.card,.post,.panel,article") || a).innerText.replace(/\s+/g, " ").slice(0, 160), testo: a.innerText.trim().slice(0, 80), href: a.href })).filter((x) => /\.(pdf|zip|xlsx?|docx?)(\?|$)|download|allegat|file/i.test(x.href)));
+        fs.mkdirSync(path.join(USCITA, "promup"), { recursive: true });
+        fs.writeFileSync(path.join(USCITA, "promup", "bacheca.txt"), testo);
+        fs.writeFileSync(path.join(USCITA, "promup", "link.json"), JSON.stringify(link.map((l) => ({ ...l, href: l.href.replace(/[?&](token|sid|session)[^&]*/gi, "") })), null, 1));
+        elenco.push(`bacheca.txt, ${link.length} link`);
+    } catch (e) { await fotoErrore(page, "promup-bacheca"); throw e; }
+    finally { await browser.close(); }
+    return elenco;
+}
+
+const LETTORI = { bwc, gwdrive, promup };
 const tutti = [];
 for (const p of PARTNERS) {
     if (!LETTORI[p]) { riepilogo(`Partner sconosciuto: ${p}`); continue; }

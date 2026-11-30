@@ -5,7 +5,8 @@ name: Scarica documenti partner (CTE in arrivo)
 on:
   workflow_dispatch:
     inputs:
-      partner: { description: 'bwc (più partner separati da virgola)', type: string, default: 'bwc' }
+      partner: { description: 'bwc / gwdrive / promup (separati da virgola)', type: string, default: 'bwc' }
+      gw_file: { description: 'GW Drive: JSON [{"dir":4830,"cerca":"V36"}]', type: string, default: '[]' }
 
 permissions:
   contents: write
@@ -29,6 +30,9 @@ jobs:
           BWC_PASSWORD: ${{ secrets.BWC_PASSWORD }}
           PROMUP_USER: ${{ secrets.PROMUP_USER }}
           PROMUP_PASSWORD: ${{ secrets.PROMUP_PASSWORD }}
+          GREENWORLD_USER: ${{ secrets.GREENWORLD_USER }}
+          GREENWORLD_PASSWORD: ${{ secrets.GREENWORLD_PASSWORD }}
+          GW_FILE: ${{ inputs.gw_file }}
           PARTNER: ${{ inputs.partner }}
           USCITA: ${{ runner.temp }}/cte-in-arrivo
         run: node scarica-documenti.mjs
