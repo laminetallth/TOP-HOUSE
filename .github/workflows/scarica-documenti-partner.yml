@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       partner: { description: 'bwc / gwdrive / promup (separati da virgola)', type: string, default: 'bwc' }
+      promup_post: { description: 'PromUp: titoli dei post da scaricare (separati da |)', type: string, default: '' }
       gw_file: { description: 'GW Drive: JSON [{"dir":4830,"cerca":"V36"}]', type: string, default: '[]' }
 
 permissions:
@@ -33,6 +34,7 @@ jobs:
           GREENWORLD_USER: ${{ secrets.GREENWORLD_USER }}
           GREENWORLD_PASSWORD: ${{ secrets.GREENWORLD_PASSWORD }}
           GW_FILE: ${{ inputs.gw_file }}
+          PROMUP_POST: ${{ inputs.promup_post }}
           PARTNER: ${{ inputs.partner }}
           USCITA: ${{ runner.temp }}/cte-in-arrivo
         run: node scarica-documenti.mjs

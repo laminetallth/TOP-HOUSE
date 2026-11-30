@@ -103,6 +103,32 @@ async function promup() {
         fs.writeFileSync(path.join(USCITA, "promup", "bacheca.txt"), testo);
         fs.writeFileSync(path.join(USCITA, "promup", "link.json"), JSON.stringify(link.map((l) => ({ ...l, href: l.href.replace(/[?&](token|sid|session)[^&]*/gi, "") })), null, 1));
         elenco.push(`bacheca.txt, ${link.length} link`);
+        // Allegati dei post indicati in PROMUP_POST (parte del titolo, separati da "|")
+        const cerca = (process.env.PROMUP_POST || "").split("|").map((s) => s.trim()).filter(Boolean);
+        const tutti = await page.evaluate(() => [...document.querySelectorAll("a")].map((a) => ({ testo: a.innerText.trim(), href: a.href, blocco: (a.parentElement && a.parentElement.parentElement ? a.parentElement.parentElement.innerText : "").replace(/\s+/g, " ").slice(0, 200) })));
+        fs.writeFileSync(path.join(USCITA, "promup", "tutti-link.json"), JSON.stringify(tutti.map((l) => ({ ...l, href: l.href.split("?")[0] + (l.href.includes("?") ? "?…" : "") })), null, 1));
+        for (const c of cerca) {
+            const l = tutti.find((x) => /VEDI TUTTO/i.test(x.testo) && x.blocco.toUpperCase().includes(c.toUpperCase()));
+            if (!l) { elenco.push(`post non trovato: ${c}`); continue; }
+            await page.goto(l.href, { waitUntil: "networkidle", timeout: 60000 }).catch(() => {});
+            const cart = path.join(USCITA, "promup", c.replace(/[^\w .-]+/g, "_"));
+            fs.mkdirSync(cart, { recursive: true });
+            fs.writeFileSync(path.join(cart, "_pagina.txt"), await page.evaluate(() => document.body.innerText));
+            const files = await page.evaluate(() => [...document.querySelectorAll("a")].map((a) => ({ t: a.innerText.trim(), h: a.href })).filter((x) => /\.(pdf|zip|xlsx?|docx?|pptx?)(\?|$)|download|scarica|allegat|getfile|file\.php/i.test(x.h + " " + x.t)));
+            for (const f of files) {
+                try {
+                    const r = await page.request.get(f.h, { timeout: 120000 });
+                    if (!r.ok()) { elenco.push(`${c}: ${f.t} HTTP ${r.status()}`); continue; }
+                    const cd = r.headers()["content-disposition"] || "";
+                    let nome = (cd.match(/filename\*?=(?:UTF-8'')?"?([^";]+)/i) || [])[1] || decodeURIComponent(f.h.split("?")[0].split("/").pop()) || f.t;
+                    nome = decodeURIComponent(nome).replace(/[\\/:*?"<>|]+/g, "_");
+                    const b = await r.body();
+                    if (/text\/html/.test(r.headers()["content-type"] || "")) continue;
+                    fs.writeFileSync(path.join(cart, nome), b);
+                    elenco.push(`${c}/${nome} | ${b.length}`);
+                } catch (e) { elenco.push(`${c}: ${f.t} ERRORE ${e.message.slice(0, 60)}`); }
+            }
+        }
     } catch (e) { await fotoErrore(page, "promup-bacheca"); throw e; }
     finally { await browser.close(); }
     return elenco;
