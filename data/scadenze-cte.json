@@ -5414,9 +5414,9 @@
    "ccv": 192.0,
    "testo_ccv": "Corrispettivo annuo CCV luce 192€/POD/anno"
   },
-  "documenti/enel-digital/cte/business/ENEL_FIX_BUSINESS_GAS___CTE_(COM_-_WEB)_v41.pdf": {
-   "scade": "2026-11-30",
-   "testo": "Valida per adesioni entro il 30/11/2026",
+  "documenti/enel-digital/cte/business/ENEL_FIX_BUSINESS_GAS___CTE_(COM_-_WEB)_v42.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Valida per adesioni entro il 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -5428,19 +5428,19 @@
    "ccv": 180.0,
    "testo_ccv": "Corrispettivo annuo CCV gas 180€/PDR/anno"
   },
-  "documenti/enel-digital/cte/business/ENEL_FIX_BUSINESS_LUCE___CTE_(COM_-_WEB)_v28.pdf": {
-   "scade": "2026-11-30",
-   "testo": "Valida per adesioni entro il 30/11/2026",
+  "documenti/enel-digital/cte/business/ENEL_FIX_BUSINESS_LUCE___CTE_(COM_-_WEB)_v29.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Valida per adesioni entro il 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.234,
-     "testo": "Componente energia 0,23400 €/kWh"
+     "prezzo": 0.239,
+     "testo": "Componente energia 0,23900 €/kWh"
     }
    ],
-   "ccv": 180.0,
-   "testo_ccv": "Corrispettivo annuo CCV luce 180€/POD/anno"
+   "ccv": 192.0,
+   "testo_ccv": "Corrispettivo annuo CCV luce 192€/POD/anno"
   },
   "documenti/enel-digital/cte/business/ENEL_FIX_BUSINESS_START_LUCE___CTE_(COM_-_WEB)_v40.pdf": {
    "scade": "2026-11-30",
@@ -5484,9 +5484,9 @@
    "ccv": 180.0,
    "testo_ccv": "Corrispettivo annuo CCV gas 180€/PDR/anno"
   },
-  "documenti/enel-digital/cte/residenziale/ENEL_FIX_WEB_GAS___CTE_(COM_-_WEB)_v53.pdf": {
-   "scade": "2026-11-30",
-   "testo": "Validità per adesioni entro il 30/11/2026",
+  "documenti/enel-digital/cte/residenziale/ENEL_FIX_WEB_GAS___CTE_(COM_-_WEB)_v54.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità per adesioni entro il 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -5500,9 +5500,9 @@
    "ccv": 144.0,
    "testo_ccv": "Quota fissa 144 €/PDR/anno"
   },
-  "documenti/enel-digital/cte/residenziale/ENEL_FIX_WEB_LUCE___CTE_(COM_-_WEB)_v54.pdf": {
-   "scade": "2026-11-30",
-   "testo": "Validità per adesioni entro il 30/11/2026",
+  "documenti/enel-digital/cte/residenziale/ENEL_FIX_WEB_LUCE___CTE_(COM_-_WEB)_v55.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità per adesioni entro il 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -5530,9 +5530,9 @@
    "ccv": 144.0,
    "testo_ccv": "Quota fissa 144 €/POD/anno"
   },
-  "documenti/enel-digital/cte/residenziale/ENEL_GAS_E_GIGA___CTE_(Consultazione)_v5.pdf": {
-   "scade": "2026-11-30",
-   "testo": "Validità per adesioni entro il 30/11/2026",
+  "documenti/enel-digital/cte/residenziale/ENEL_GAS_E_GIGA___CTE_(Consultazione)_v7.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità per adesioni entro il 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -5546,9 +5546,9 @@
    "ccv": 156.0,
    "testo_ccv": "Quota fissa 156 €/PDR/anno"
   },
-  "documenti/enel-digital/cte/residenziale/ENEL_LUCE_E_GIGA___CTE_(Consultazione)_v5.pdf": {
-   "scade": "2026-11-30",
-   "testo": "Validità per adesioni entro il 30/11/2026",
+  "documenti/enel-digital/cte/residenziale/ENEL_LUCE_E_GIGA___CTE_(Consultazione)_v7.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità per adesioni entro il 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -5556,7 +5556,7 @@
      "prezzo": 0.24999,
      "testo": "Prezzo Luce 0,24999 €/kWh",
      "scontato": 0.21249,
-     "testo_sconto": "10% + 5% · SCONTO DUAL ENEL LUCE: sconto del 10% sul Prezzo Luce (valore dello sconto pari a 0,02500 €/kWh), che determina un Prezzo Luce di 0"
+     "testo_sconto": "10% + 5% · SCONTO DUAL ENEL LUCE: sconto del 10% sul Prezzo Luce (valore dello sconto pari a 0,02499 €/kWh), che determina un Prezzo Luce di 0"
     }
    ],
    "ccv": 156.0,
@@ -8385,43 +8385,43 @@
    "ccv": 120.0,
    "testo_ccv": "commercializzazione 120,00 €/POD/anno"
   },
-  "documenti/magis/cte/business/000592ESFFL02XXBAX1126XPROXIFIXP_2026_EE_PROXIMA_FIX_PLUS_LUCE_B_BUS_3F_46_CE.pdf": {
-   "scade": "2026-11-30",
-   "testo": "Valida per adesioni entro il: 30/11/2026",
+  "documenti/magis/cte/business/000592ESFFL01XXBAX1226XPROXIFIXP_2026_EE_PROXIMA_FIX_PLUS_LUCE_B_BUS_3F_49_CE.pdf": {
+   "scade": "2026-12-15",
+   "testo": "Valida per adesioni entro il: 15/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.212,
-     "testo": "F0**: 0,21200 €/kWh"
+     "prezzo": 0.2405,
+     "testo": "F0**: 0,24050 €/kWh"
     }
    ],
    "ccv": 180.0,
    "testo_ccv": "commercializzazione 180,00 €/POD/anno"
   },
-  "documenti/magis/cte/business/000592ESFFL02XXBBX1126XPRXFIXSMA_2026_EE_PROXIMA_FIX_SMART_LUCE_B_BUS_3F_46_CE.pdf": {
-   "scade": "2026-11-30",
-   "testo": "Valida per adesioni entro il: 30/11/2026",
+  "documenti/magis/cte/business/000592ESFFL01XXBBX1226XPRXFIXSMA_2026_EE_PROXIMA_FIX_SMART_LUCE_B_BUS_3F_49_CE.pdf": {
+   "scade": "2026-12-15",
+   "testo": "Valida per adesioni entro il: 15/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.19,
-     "testo": "F0**: 0,19000 €/kWh"
+     "prezzo": 0.2185,
+     "testo": "F0**: 0,21850 €/kWh"
     }
    ],
    "ccv": 140.0,
    "testo_ccv": "commercializzazione 140,00 €/POD/anno"
   },
-  "documenti/magis/cte/business/000592ESFFL02XXBMX1126XPROXIFIXB_2026_EE_PROXIMA_FIX_LUCE_B_BUS_3F_46_CE.pdf": {
-   "scade": "2026-11-30",
-   "testo": "Valida per adesioni entro il: 30/11/2026",
+  "documenti/magis/cte/business/000592ESFFL01XXBMX1226XPROXIFIXB_2026_EE_PROXIMA_FIX_LUCE_B_BUS_3F_49_CE.pdf": {
+   "scade": "2026-12-15",
+   "testo": "Valida per adesioni entro il: 15/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.2032,
-     "testo": "F0**: 0,20320 €/kWh"
+     "prezzo": 0.2317,
+     "testo": "F0**: 0,23170 €/kWh"
     }
    ],
    "ccv": 180.0,
@@ -8497,43 +8497,43 @@
    "ccv": 160.0,
    "testo_ccv": "commercializzazione 160,00 €/PDR/anno"
   },
-  "documenti/magis/cte/residenziale/000592ESFML03XXDAX1126XFIX36MPLU_2026_EE_MIA_LUCE_FIX_36_PLUS_B_RET_MONO_47_CE.pdf": {
-   "scade": "2026-11-30",
-   "testo": "Valida per adesioni entro il: 30/11/2026",
+  "documenti/magis/cte/residenziale/000592ESFML01XXDAX1226XFIX36MPLU_2026_EE_MIA_LUCE_FIX_36_PLUS_B_RET_MONO_49_CE.pdf": {
+   "scade": "2026-12-15",
+   "testo": "Valida per adesioni entro il: 15/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.1922,
-     "testo": "F0*: 0,19220 €/kWh"
+     "prezzo": 0.1978,
+     "testo": "F0*: 0,19780 €/kWh"
     }
    ],
    "ccv": 156.0,
    "testo_ccv": "commercializzazione 156,00 €/POD/anno"
   },
-  "documenti/magis/cte/residenziale/000592ESFML03XXDBX1126XFIX36MSMA_2026_EE_MIA_LUCE_FIX_36_SMART_B_RET_MONO_47_CE.pdf": {
-   "scade": "2026-11-30",
-   "testo": "Valida per adesioni entro il: 30/11/2026",
+  "documenti/magis/cte/residenziale/000592ESFML01XXDBX1226XFIX36MSMA_2026_EE_MIA_LUCE_FIX_36_SMART_B_RET_MONO_49_CE.pdf": {
+   "scade": "2026-12-15",
+   "testo": "Valida per adesioni entro il: 15/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.1757,
-     "testo": "F0*: 0,17570 €/kWh"
+     "prezzo": 0.1813,
+     "testo": "F0*: 0,18130 €/kWh"
     }
    ],
    "ccv": 120.0,
    "testo_ccv": "commercializzazione 120,00 €/POD/anno"
   },
-  "documenti/magis/cte/residenziale/000592ESFML03XXDMX1126XFIX36MPRO_2026_EE_MIA_LUCE_FIX_36_PRO_B_RET_MONO_47_CE.pdf": {
-   "scade": "2026-11-30",
-   "testo": "Valida per adesioni entro il: 30/11/2026",
+  "documenti/magis/cte/residenziale/000592ESFML01XXDMX1226XFIX36MPRO_2026_EE_MIA_LUCE_FIX_36_PRO_B_RET_MONO_49_CE.pdf": {
+   "scade": "2026-12-15",
+   "testo": "Valida per adesioni entro il: 15/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.1889,
-     "testo": "F0*: 0,18890 €/kWh"
+     "prezzo": 0.1945,
+     "testo": "F0*: 0,19450 €/kWh"
     }
    ],
    "ccv": 132.0,
@@ -8583,43 +8583,43 @@
    "ccv": 120.0,
    "testo_ccv": "commercializzazione 120,00 €/POD/anno"
   },
-  "documenti/magis/cte/residenziale/000592GSFML03XXDAX1126XFIX36MPLU_2026_GAS_MIA_GAS_FIX_36_PLUS_RET_47_CE.pdf": {
-   "scade": "2026-11-30",
-   "testo": "Valida per adesioni entro il: 30/11/2026",
+  "documenti/magis/cte/residenziale/000592GSFML01XXDAX1226XFIX36MPLU_2026_GAS_MIA_GAS_FIX_36_PLUS_RET_49_CE.pdf": {
+   "scade": "2026-12-15",
+   "testo": "Valida per adesioni entro il: 15/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.719,
-     "testo": "Componente gas 0,7190 €/Smc"
+     "prezzo": 0.752,
+     "testo": "Componente gas 0,7520 €/Smc"
     }
    ],
    "ccv": 156.0,
    "testo_ccv": "commercializzazione 156,00 €/PDR/anno"
   },
-  "documenti/magis/cte/residenziale/000592GSFML03XXDBX1126XFIX36MSMA_2026_GAS_MIA_GAS_FIX_36_SMART_RET_47_CE.pdf": {
-   "scade": "2026-11-30",
-   "testo": "Valida per adesioni entro il: 30/11/2026",
+  "documenti/magis/cte/residenziale/000592GSFML01XXDBX1226XFIX36MSMA_2026_GAS_MIA_GAS_FIX_36_SMART_RET_49_CE.pdf": {
+   "scade": "2026-12-15",
+   "testo": "Valida per adesioni entro il: 15/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.674,
-     "testo": "Componente gas 0,6740 €/Smc"
+     "prezzo": 0.707,
+     "testo": "Componente gas 0,7070 €/Smc"
     }
    ],
    "ccv": 120.0,
    "testo_ccv": "commercializzazione 120,00 €/PDR/anno"
   },
-  "documenti/magis/cte/residenziale/000592GSFML03XXDMX1126XFIX36MPRO_2026_GAS_MIA_GAS_FIX_36_PRO_RET_47_CE.pdf": {
-   "scade": "2026-11-30",
-   "testo": "Valida per adesioni entro il: 30/11/2026",
+  "documenti/magis/cte/residenziale/000592GSFML01XXDMX1226XFIX36MPRO_2026_GAS_MIA_GAS_FIX_36_PRO_RET_49_CE.pdf": {
+   "scade": "2026-12-15",
+   "testo": "Valida per adesioni entro il: 15/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.719,
-     "testo": "Componente gas 0,7190 €/Smc"
+     "prezzo": 0.752,
+     "testo": "Componente gas 0,7520 €/Smc"
     }
    ],
    "ccv": 132.0,
