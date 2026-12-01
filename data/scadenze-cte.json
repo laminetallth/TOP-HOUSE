@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-01",
  "file": {
   "documenti/a2a/cte/business/A2A Start Pro Gas.pdf": {
    "scade": "2026-12-09",
@@ -8273,8 +8273,8 @@
    "testo_ccv": "Corrispettivo annuo previsto dall'Offerta IREN LUCE FACILE FLEX TOP è pari a 147,00 €/anno"
   },
   "documenti/iren/cte/residenziale/IREN REVOLUTION SALUTE PREZZO FISSO LUCE.pdf": {
-   "scade": "2026-10-27",
-   "testo": "Adesioni valide dal 15/10/2026 al 27/10/2026",
+   "scade": "2026-12-21",
+   "testo": "Adesioni valide dal 01/12/2026 al 21/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -8285,14 +8285,14 @@
    "testo_ccv": "Quota fissa 23,04 €/anno"
   },
   "documenti/iren/cte/residenziale/IREN REVOLUTION SPESE PROTETTE GAS PREZZO FISSO.pdf": {
-   "scade": "2026-10-27",
-   "testo": "Adesioni valide dal 15/10/2026 al 27/10/2026",
+   "scade": "2026-12-21",
+   "testo": "Adesioni valide dal 01/12/2026 al 21/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.796,
-     "testo": "PREZZO FISSO è fisso e pari a 0,796 €/Smc"
+     "prezzo": 0.853,
+     "testo": "PREZZO FISSO è fisso e pari a 0,853 €/Smc"
     }
    ],
    "ccv": 80.6,
