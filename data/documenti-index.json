@@ -3034,12 +3034,12 @@
     "size": 77603
    },
    {
-    "name": "ENEL_FIX_BUSINESS_GAS___CTE_(COM_-_WEB)_v41.pdf",
-    "size": 75150
+    "name": "ENEL_FIX_BUSINESS_GAS___CTE_(COM_-_WEB)_v42.pdf",
+    "size": 75156
    },
    {
-    "name": "ENEL_FIX_BUSINESS_LUCE___CTE_(COM_-_WEB)_v28.pdf",
-    "size": 77474
+    "name": "ENEL_FIX_BUSINESS_LUCE___CTE_(COM_-_WEB)_v29.pdf",
+    "size": 77201
    },
    {
     "name": "ENEL_FIX_BUSINESS_START_LUCE___CTE_(COM_-_WEB)_v40.pdf",
@@ -3056,24 +3056,24 @@
   ],
   "documenti/enel-digital/cte/residenziale": [
    {
-    "name": "ENEL_FIX_WEB_GAS___CTE_(COM_-_WEB)_v53.pdf",
-    "size": 126533
+    "name": "ENEL_FIX_WEB_GAS___CTE_(COM_-_WEB)_v54.pdf",
+    "size": 130244
    },
    {
-    "name": "ENEL_FIX_WEB_LUCE___CTE_(COM_-_WEB)_v54.pdf",
-    "size": 200346
+    "name": "ENEL_FIX_WEB_LUCE___CTE_(COM_-_WEB)_v55.pdf",
+    "size": 200690
    },
    {
     "name": "ENEL_FLEX_LUCE___CTE_(COM_-_WEB)_v25.pdf",
     "size": 196315
    },
    {
-    "name": "ENEL_GAS_E_GIGA___CTE_(Consultazione)_v5.pdf",
-    "size": 129878
+    "name": "ENEL_GAS_E_GIGA___CTE_(Consultazione)_v7.pdf",
+    "size": 129516
    },
    {
-    "name": "ENEL_LUCE_E_GIGA___CTE_(Consultazione)_v5.pdf",
-    "size": 216762
+    "name": "ENEL_LUCE_E_GIGA___CTE_(Consultazione)_v7.pdf",
+    "size": 217099
    }
   ],
   "documenti/enel-digital/procedimenti": [
@@ -5364,16 +5364,16 @@
     "size": 75642
    },
    {
-    "name": "000592ESFFL02XXBAX1126XPROXIFIXP_2026_EE_PROXIMA_FIX_PLUS_LUCE_B_BUS_3F_46_CE.pdf",
-    "size": 88248
+    "name": "000592ESFFL01XXBAX1226XPROXIFIXP_2026_EE_PROXIMA_FIX_PLUS_LUCE_B_BUS_3F_49_CE.pdf",
+    "size": 88059
    },
    {
-    "name": "000592ESFFL02XXBBX1126XPRXFIXSMA_2026_EE_PROXIMA_FIX_SMART_LUCE_B_BUS_3F_46_CE.pdf",
-    "size": 88260
+    "name": "000592ESFFL01XXBBX1226XPRXFIXSMA_2026_EE_PROXIMA_FIX_SMART_LUCE_B_BUS_3F_49_CE.pdf",
+    "size": 88071
    },
    {
-    "name": "000592ESFFL02XXBMX1126XPROXIFIXB_2026_EE_PROXIMA_FIX_LUCE_B_BUS_3F_46_CE.pdf",
-    "size": 88240
+    "name": "000592ESFFL01XXBMX1226XPROXIFIXB_2026_EE_PROXIMA_FIX_LUCE_B_BUS_3F_49_CE.pdf",
+    "size": 88052
    },
    {
     "name": "000592ESVFL01XXBMX1026XPROXISMBT_2026_EE_PROXIMA_SMALL_LUCE_BT_B_BUS_3F_43_CE.pdf",
@@ -5398,16 +5398,16 @@
   ],
   "documenti/magis/cte/residenziale": [
    {
-    "name": "000592ESFML03XXDAX1126XFIX36MPLU_2026_EE_MIA_LUCE_FIX_36_PLUS_B_RET_MONO_47_CE.pdf",
-    "size": 96473
+    "name": "000592ESFML01XXDAX1226XFIX36MPLU_2026_EE_MIA_LUCE_FIX_36_PLUS_B_RET_MONO_49_CE.pdf",
+    "size": 96469
    },
    {
-    "name": "000592ESFML03XXDBX1126XFIX36MSMA_2026_EE_MIA_LUCE_FIX_36_SMART_B_RET_MONO_47_CE.pdf",
+    "name": "000592ESFML01XXDBX1226XFIX36MSMA_2026_EE_MIA_LUCE_FIX_36_SMART_B_RET_MONO_49_CE.pdf",
     "size": 96472
    },
    {
-    "name": "000592ESFML03XXDMX1126XFIX36MPRO_2026_EE_MIA_LUCE_FIX_36_PRO_B_RET_MONO_47_CE.pdf",
-    "size": 96475
+    "name": "000592ESFML01XXDMX1226XFIX36MPRO_2026_EE_MIA_LUCE_FIX_36_PRO_B_RET_MONO_49_CE.pdf",
+    "size": 96474
    },
    {
     "name": "000592ESVFL01XXDAX1026XMIAVARPLU_2026_EE_MIA_LUCE_PLUS_B_RET_BIO_43_CE.pdf",
@@ -5422,16 +5422,16 @@
     "size": 83701
    },
    {
-    "name": "000592GSFML03XXDAX1126XFIX36MPLU_2026_GAS_MIA_GAS_FIX_36_PLUS_RET_47_CE.pdf",
+    "name": "000592GSFML01XXDAX1226XFIX36MPLU_2026_GAS_MIA_GAS_FIX_36_PLUS_RET_49_CE.pdf",
     "size": 91880
    },
    {
-    "name": "000592GSFML03XXDBX1126XFIX36MSMA_2026_GAS_MIA_GAS_FIX_36_SMART_RET_47_CE.pdf",
-    "size": 91880
+    "name": "000592GSFML01XXDBX1226XFIX36MSMA_2026_GAS_MIA_GAS_FIX_36_SMART_RET_49_CE.pdf",
+    "size": 91881
    },
    {
-    "name": "000592GSFML03XXDMX1126XFIX36MPRO_2026_GAS_MIA_GAS_FIX_36_PRO_RET_47_CE.pdf",
-    "size": 91866
+    "name": "000592GSFML01XXDMX1226XFIX36MPRO_2026_GAS_MIA_GAS_FIX_36_PRO_RET_49_CE.pdf",
+    "size": 91869
    },
    {
     "name": "000592GSVML01XXDAX1026XMIAVARPLU_2026_GAS_MIA_GAS_PLUS_RET_43_CE.pdf",
