@@ -132,6 +132,8 @@ function requireLogin(options = {}) {
     sessionStorage.setItem('topHouseUserEmail', normalizeEmail(user.email));
     if ((options.adminOnly || isAdminOnlyPage()) && userRole !== 'admin') { redirectDenied(); return; }
     const profile = userRole === 'admin' ? null : profileFor(user);
+    // Usata dall'assistente AI per proporre solo le pagine che questo utente può aprire.
+    window.TH_PUO_VEDERE = rel => !profile || allowedFor(profile, rel);
     if (profile) {
       if (!allowedFor(profile, relPath(window.location.href))) { redirectDenied(); return; }
       applyLimits(profile);

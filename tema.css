@@ -393,6 +393,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .th-ai-msg p{margin:0 0 6px}.th-ai-msg p:last-child{margin-bottom:0}
 .th-ai-msg ul,.th-ai-msg ol{margin:4px 0 8px;padding-left:20px}
 .th-ai-msg li{margin:2px 0}
+.th-ai-msg a{color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:2px}
 .th-ai-msg .th-ai-h{font-weight:700;margin-top:6px}
 .th-ai-msg code{background:rgba(0,0,0,.06);padding:1px 5px;border-radius:5px;font-size:.92em}
 .th-ai-msg.bot{align-self:flex-start;background:var(--surface);border:1px solid var(--line);border-bottom-left-radius:6px}
