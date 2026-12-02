@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#e8302a">
+<title>Listino offerte | TOP HOUSE</title>
+<link rel="icon" href="logo-marchio.svg" type="image/svg+xml"><link rel="icon" href="logo.png" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="application-name" content="TOP HOUSE"><meta name="apple-mobile-web-app-title" content="TOP HOUSE"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Instrument+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="tema.css?v=20261202a">
+<script src="intro.js?v=20261202a"></script>
+<script src="utenti-ruoli.js?v=20261127a"></script>
+<script type="module" src="auth-guard.js?v=20261202a"></script>
+</head>
+<body>
+<main class="th-page" id="main">
+<nav class="th-crumbs" aria-label="Percorso"><a href="index.html">Home</a><a href="luce-gas.html">Luce e gas</a><span aria-current="page">Listino offerte</span></nav>
+<h1 class="th-title">Listino offerte</h1>
+<p class="th-lede">Le offerte luce e gas su cui lavora TOP HOUSE, a confronto. Inserisci il consumo del cliente per vedere quale costa meno in un anno.</p>
+<div class="th-cable" aria-hidden="true"></div>
+
+<div class="th-lo-bar">
+  <div class="th-seg" aria-label="Fornitura">
+    <button type="button" data-f="luce" class="is-on"><i class="fa-solid fa-bolt" aria-hidden="true"></i> Luce</button>
+    <button type="button" data-f="gas"><i class="fa-solid fa-fire-flame-simple" aria-hidden="true"></i> Gas</button>
+  </div>
+  <div class="th-seg th-seg--small" aria-label="Tipo di cliente">
+    <button type="button" data-c="residenziale" class="is-on">Residenziale</button>
+    <button type="button" data-c="business">Business</button>
+  </div>
+  <label class="th-lo-cons"><span>Consumo annuo</span><input type="number" min="0" step="50" inputmode="numeric" aria-describedby="loUnit"><b id="loUnit">kWh</b></label>
+</div>
+
+<div class="th-ix-table-wrap">
+  <table class="th-ix-table th-lo-table">
+    <thead><tr><th>Gestore e offerta</th><th>Prezzo materia</th><th>Quota fissa</th><th>Durata</th><th>Scadenza</th><th>Costo annuo*</th></tr></thead>
+    <tbody></tbody>
+  </table>
+</div>
+<p class="th-lo-empty" hidden></p>
+<label class="th-lo-toggle"><input type="checkbox" id="loScadute"> Mostra anche le offerte scadute <span id="loScaduteN"></span></label>
+<p class="th-ix-note th-lo-note"></p>
+</main>
+<script src="layout.js?v=20261202a"></script>
+<script src="listino-offerte.js?v=20261202a"></script>
+</body>
+</html>

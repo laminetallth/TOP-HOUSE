@@ -533,3 +533,30 @@ a.th-gauge:hover .th-gauge-more i{transform:translateX(3px)}
 .th-tag--var{background:#f3e9ff;color:#6a2fb0}
 .th-tags:empty{display:none}
 .th-tag--mix{background:#e6f6f4;color:#0f6b60}
+
+/* Listino offerte */
+.th-lo-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 16px}
+.th-lo-cons{display:inline-flex;align-items:center;gap:8px;margin-left:auto;background:var(--surface);border-radius:999px;box-shadow:var(--shadow);padding:4px 16px;font-size:14px;color:var(--muted)}
+.th-lo-cons input{width:96px;height:34px;border:1px solid var(--line-strong);border-radius:10px;padding:0 10px;font:inherit;font-weight:700;color:var(--ink);text-align:right}
+.th-lo-cons b{color:var(--ink)}
+.th-lo-table td{vertical-align:top}
+.th-lo-table td a{font-size:13.5px;font-weight:600;color:inherit}
+.th-lo-table tr.is-best td{background:#fff7ee}
+.th-lo-table tr.is-expired td{opacity:.55}
+.th-lo-badge{display:inline-block;font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--paper);white-space:nowrap}
+.th-lo-badge.is-warn{background:#fff1d6;color:#8a5200}
+.th-lo-badge.is-off{background:#f1eeeb;color:var(--muted)}
+.th-lo-badge.is-best{background:var(--orange);color:#fff}
+.th-lo-empty{margin:16px 0;padding:14px 18px;background:#fff1d6;border-radius:var(--r-lg);color:#8a5200;font-weight:600}
+.th-lo-toggle{display:inline-flex;gap:8px;align-items:center;margin:14px 0 0;font-size:14px;color:var(--muted);cursor:pointer}
+@media (max-width:760px){
+  .th-lo-cons{margin-left:0}
+  .th-lo-table thead{display:none}
+  .th-lo-table tr{display:block;border-top:1px solid var(--line);padding:8px 0}
+  .th-lo-table td{display:block;border:0;padding:4px 16px;text-align:right}
+  .th-lo-table td:first-child{text-align:left;padding-bottom:8px}
+  .th-lo-table td:not(:first-child)::before{content:attr(data-l);float:left;color:var(--muted);font-size:12.5px;padding-top:2px}
+  .th-lo-table td br{display:none}
+  .th-lo-table td:first-child br{display:inline}
+  .th-lo-table td small{margin-left:4px}
+}
