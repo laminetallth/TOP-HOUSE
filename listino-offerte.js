@@ -1,14 +1,24 @@
 // TOP HOUSE — Listino offerte luce e gas (dati in data/listino-offerte.json).
+// Cursore del consumo: le schede si riordinano con un'animazione; tocchi una scheda e si gira sulle condizioni.
 (function () {
-  // Consumi annui di riferimento proposti quando si cambia filtro (il venditore li può cambiare).
-  const CONSUMO_TIPICO = { 'luce-residenziale': 2700, 'gas-residenziale': 1400, 'luce-business': 10000, 'gas-business': 5000 };
+  // Consumo annuo proposto quando si cambia filtro e scala del cursore (il venditore li può cambiare).
+  const CONSUMO = {
+    'luce-residenziale': { tipico: 2700, max: 8000, step: 50 },
+    'gas-residenziale': { tipico: 1400, max: 4000, step: 25 },
+    'luce-business': { tipico: 10000, max: 60000, step: 250 },
+    'gas-business': { tipico: 5000, max: 30000, step: 100 },
+  };
   const UNITA = { luce: 'kWh', gas: 'Smc' };
+  const QUIETO = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  const state = { f: 'luce', c: 'residenziale', scadute: false, consumo: CONSUMO_TIPICO['luce-residenziale'] };
+  const state = { f: 'luce', c: 'residenziale', scadute: false, consumo: CONSUMO['luce-residenziale'].tipico };
   let data = null;
+  let shownKey = '';
+  const cards = new Map(); // id → scheda già nella pagina
 
-  const tbody = document.querySelector('.th-lo-table tbody');
-  const input = document.querySelector('.th-lo-cons input');
+  const grid = document.querySelector('.th-lo-grid');
+  const range = document.querySelector('.th-lo-range');
+  const input = document.querySelector('.th-lo-num input');
   const unit = document.getElementById('loUnit');
   const empty = document.querySelector('.th-lo-empty');
   const toggle = document.getElementById('loScadute');
@@ -26,39 +36,119 @@
   function badge(iso) {
     const n = daysLeft(iso);
     if (n < 0) return `<span class="th-lo-badge is-off">Scaduta il ${dataIt(iso)}</span>`;
-    if (n === 0) return `<span class="th-lo-badge is-warn">Scade oggi</span>`;
-    if (n <= 7) return `<span class="th-lo-badge is-warn">${dataIt(iso)} · ${n === 1 ? 'domani' : `tra ${n} giorni`}</span>`;
-    return `<span class="th-lo-badge">${dataIt(iso)}</span>`;
+    if (n === 0) return `<span class="th-lo-badge is-warn is-today">Scade oggi</span>`;
+    if (n <= 7) return `<span class="th-lo-badge is-warn">Scade ${n === 1 ? 'domani' : `tra ${n} giorni`}</span>`;
+    return `<span class="th-lo-badge">Fino al ${dataIt(iso)}</span>`;
+  }
+
+  // Retro della scheda: non cambia col consumo.
+  function backHtml(o) {
+    const u = UNITA[o.fornitura];
+    const link = o.cte || o.pagina;
+    return `<b class="th-lo-bt">${esc(o.gestore)} · ${esc(o.offerta)}</b>
+      <dl>
+        <dt>Prezzo materia</dt><dd>${euro(o.prezzo, 4)} €/${u}</dd>
+        <dt>Quota fissa</dt><dd>${euro(o.ccv_anno, 0)} €/anno</dd>
+        <dt>Durata</dt><dd>${durata(o.durata_mesi)}</dd>
+        <dt>Valida fino al</dt><dd>${dataIt(o.scadenza)}</dd>
+        ${o.potenza_max_kw ? `<dt>Potenza</dt><dd>fino a ${o.potenza_max_kw} kW</dd>` : ''}
+      </dl>
+      <p>${o.condizioni ? esc(o.condizioni) : 'Nessuna condizione particolare: dettagli completi nella CTE.'}</p>
+      ${link ? `<a class="th-lo-cte" href="${href(link)}"${o.cte ? ' target="_blank" rel="noopener"' : ''}><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> ${o.cte ? 'Apri la CTE' : 'CTE del gestore'}</a>` : ''}
+      <button type="button" class="th-lo-less"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Torna all'offerta</button>`;
+  }
+
+  // Fronte della scheda: posizione, costo annuo e differenza cambiano col consumo.
+  function frontHtml(o, pos, costo, best, second) {
+    const u = UNITA[o.fornitura];
+    const scaduta = daysLeft(o.scadenza) < 0;
+    const isBest = best && o === best.o;
+    const diff = !state.consumo || scaduta || !best ? ''
+      : isBest ? (second ? `<div class="th-lo-diff is-best"><i class="fa-solid fa-piggy-bank" aria-hidden="true"></i> Risparmi ${euro(second.costo - costo, 0)} € l'anno sulla seconda</div>` : '')
+      : `<div class="th-lo-diff">+${euro(costo - best.costo, 0)} € l'anno rispetto alla prima</div>`;
+    return `<div class="th-lo-head"><div><b class="th-lo-g">${esc(o.gestore)}</b><span class="th-lo-o">${esc(o.offerta)}</span></div>
+        <span class="th-lo-rank" aria-label="Posizione ${pos}">${pos}</span></div>
+      <div class="th-lo-badges">${isBest ? '<span class="th-lo-badge is-best">Più conveniente</span>' : ''}${badge(o.scadenza)}</div>
+      <div class="th-lo-cost"><strong>${state.consumo > 0 ? `${euro(costo, 0)} €` : '—'}</strong><span>l'anno*</span></div>
+      ${diff || '<div class="th-lo-diff"></div>'}
+      <div class="th-lo-meta">${euro(o.prezzo, 4)} €/${u} · quota fissa ${euro(o.ccv_anno / 12)} €/mese</div>
+      <button type="button" class="th-lo-more">Condizioni e CTE <i class="fa-solid fa-rotate" aria-hidden="true"></i></button>`;
+  }
+
+  function makeCard(o) {
+    const el = document.createElement('article');
+    el.className = 'th-lo-card';
+    el.dataset.id = o.id;
+    el.innerHTML = `<div class="th-lo-inner"><div class="th-lo-face th-lo-front"></div><div class="th-lo-face th-lo-back" inert>${backHtml(o)}</div></div>`;
+    return el;
+  }
+
+  function flip(card, toBack) {
+    card.classList.toggle('is-flipped', toBack);
+    const front = card.querySelector('.th-lo-front');
+    const back = card.querySelector('.th-lo-back');
+    front.inert = toBack;
+    back.inert = !toBack;
+    (toBack ? back.querySelector('.th-lo-less') : front.querySelector('.th-lo-more'))?.focus({ preventScroll: true });
+  }
+
+  function setRangeFill() {
+    const p = Math.min(100, (state.consumo / Number(range.max)) * 100);
+    range.style.setProperty('--p', `${p}%`);
   }
 
   function render() {
-    const u = UNITA[state.f];
-    unit.textContent = u;
+    const key = `${state.f}-${state.c}-${state.scadute}`;
+    unit.textContent = UNITA[state.f];
+    setRangeFill();
+
     const all = data.offerte.filter(o => o.fornitura === state.f && o.cliente === state.c);
     const expired = all.filter(o => daysLeft(o.scadenza) < 0);
     const rows = (state.scadute ? all : all.filter(o => daysLeft(o.scadenza) >= 0))
       .map(o => ({ o, costo: o.prezzo * (state.consumo || 0) + o.ccv_anno }))
-      .sort((a, b) => a.costo - b.costo);
+      .sort((a, b) => (daysLeft(a.o.scadenza) < 0) - (daysLeft(b.o.scadenza) < 0) || a.costo - b.costo);
+    const valide = rows.filter(r => daysLeft(r.o.scadenza) >= 0);
+    const best = state.consumo > 0 ? valide[0] : null;
+    const second = best ? valide[1] : null;
 
     toggleN.textContent = expired.length ? `(${expired.length})` : '';
     toggle.parentElement.hidden = !expired.length;
 
-    const best = rows.find(r => daysLeft(r.o.scadenza) >= 0);
-    tbody.innerHTML = rows.map(({ o, costo }) => {
-      const link = o.cte || o.pagina;
-      const isBest = best && o === best.o && state.consumo > 0;
-      const diff = best && !isBest && state.consumo > 0 && daysLeft(o.scadenza) >= 0 ? `<small>+${euro(costo - best.costo, 0)} €</small>` : '';
-      return `<tr class="${daysLeft(o.scadenza) < 0 ? 'is-expired' : ''}${isBest ? ' is-best' : ''}">
-        <td><b>${esc(o.gestore)}</b> · ${esc(o.offerta)}${isBest ? ' <span class="th-lo-badge is-best">Più conveniente</span>' : ''}
-          ${o.condizioni ? `<br><small>${esc(o.condizioni)}</small>` : ''}
-          ${link ? `<br><a href="${href(link)}"${o.cte ? ' target="_blank" rel="noopener"' : ''}><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> ${o.cte ? 'Apri la CTE' : 'CTE del gestore'}</a>` : ''}</td>
-        <td data-l="Prezzo materia"><b>${euro(o.prezzo, 4)}</b> <small>€/${u}</small></td>
-        <td data-l="Quota fissa">${euro(o.ccv_anno / 12)} <small>€/mese</small><br><small>${euro(o.ccv_anno, 0)} €/anno</small></td>
-        <td data-l="Durata">${durata(o.durata_mesi)}</td>
-        <td data-l="Scadenza">${badge(o.scadenza)}</td>
-        <td data-l="Costo annuo">${state.consumo > 0 ? `<b>${euro(costo, 0)} €</b>${diff ? `<br>${diff}` : ''}` : '—'}</td>
-      </tr>`;
-    }).join('');
+    const sameSet = key === shownKey;
+    shownKey = key;
+
+    // FLIP: posizione prima del riordino…
+    const before = new Map();
+    if (sameSet && !QUIETO) cards.forEach((el, id) => before.set(id, el.getBoundingClientRect()));
+
+    if (!sameSet) { cards.clear(); grid.replaceChildren(); }
+    rows.forEach(({ o, costo }, i) => {
+      let el = cards.get(o.id);
+      if (!el) { el = makeCard(o); cards.set(o.id, el); }
+      el.classList.toggle('is-best', !!best && o === best.o);
+      el.classList.toggle('is-expired', daysLeft(o.scadenza) < 0);
+      el.querySelector('.th-lo-front').innerHTML = frontHtml(o, i + 1, costo, best, second);
+      grid.appendChild(el);
+    });
+
+    // …e scivolamento dalla vecchia posizione alla nuova.
+    if (!QUIETO) {
+      cards.forEach((el, id) => {
+        const a = before.get(id);
+        if (a) {
+          const b = el.getBoundingClientRect();
+          const dx = a.left - b.left, dy = a.top - b.top;
+          if (Math.abs(dx) > 1 || Math.abs(dy) > 1) {
+            el.getAnimations().forEach(x => x.cancel());
+            el.animate([{ transform: `translate(${dx}px,${dy}px)` }, { transform: 'none' }], { duration: 480, easing: 'cubic-bezier(.2,.8,.2,1)' });
+          }
+        } else if (!sameSet) {
+          const i = [...grid.children].indexOf(el);
+          el.animate([{ opacity: 0, transform: 'translateY(18px) scale(.97)' }, { opacity: 1, transform: 'none' }],
+            { duration: 420, delay: i * 70, easing: 'cubic-bezier(.2,.8,.2,1)', fill: 'backwards' });
+        }
+      });
+    }
 
     empty.hidden = rows.length > 0;
     empty.textContent = all.length
@@ -66,20 +156,39 @@
       : 'Nessuna offerta in listino per questa categoria.';
   }
 
+  function setConsumo(v, from) {
+    state.consumo = Math.max(0, Math.round(Number(v) || 0));
+    if (from !== 'input') input.value = state.consumo;
+    if (from !== 'range') range.value = Math.min(state.consumo, Number(range.max));
+    if (data) render();
+  }
+
   function setFilter(kind, value) {
     state[kind] = value;
     document.querySelectorAll(`[data-${kind}]`).forEach(b => b.classList.toggle('is-on', b.dataset[kind] === value));
-    state.consumo = CONSUMO_TIPICO[`${state.f}-${state.c}`];
-    input.value = state.consumo;
-    render();
+    const c = CONSUMO[`${state.f}-${state.c}`];
+    range.max = c.max;
+    range.step = c.step;
+    setConsumo(c.tipico);
   }
 
   document.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', () => setFilter('f', b.dataset.f)));
   document.querySelectorAll('[data-c]').forEach(b => b.addEventListener('click', () => setFilter('c', b.dataset.c)));
-  input.addEventListener('input', () => { state.consumo = Math.max(0, Number(input.value) || 0); if (data) render(); });
+  range.addEventListener('input', () => setConsumo(range.value, 'range'));
+  input.addEventListener('input', () => setConsumo(input.value, 'input'));
   toggle.addEventListener('change', () => { state.scadute = toggle.checked; render(); });
 
-  input.value = state.consumo;
+  // Tocchi la scheda (o il pulsante) e si gira; i link alla CTE si aprono normalmente.
+  grid.addEventListener('click', e => {
+    if (e.target.closest('a')) return;
+    const card = e.target.closest('.th-lo-card');
+    if (!card) return;
+    if (e.target.closest('.th-lo-less')) return flip(card, false);
+    if (e.target.closest('.th-lo-front')) flip(card, true);
+  });
+
+  range.min = 0;
+  setFilter('f', state.f);
   fetch(`data/listino-offerte.json?t=${Date.now()}`, { cache: 'no-store' })
     .then(r => r.json())
     .then(d => {

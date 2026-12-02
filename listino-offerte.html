@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Instrument+Sans:wght@400..700&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<link rel="stylesheet" href="tema.css?v=20261202a">
+<link rel="stylesheet" href="tema.css?v=20261202c">
 <script src="intro.js?v=20261202a"></script>
 <script src="utenti-ruoli.js?v=20261127a"></script>
 <script type="module" src="auth-guard.js?v=20261202a"></script>
@@ -18,7 +18,7 @@
 <main class="th-page" id="main">
 <nav class="th-crumbs" aria-label="Percorso"><a href="index.html">Home</a><a href="luce-gas.html">Luce e gas</a><span aria-current="page">Listino offerte</span></nav>
 <h1 class="th-title">Listino offerte</h1>
-<p class="th-lede">Le offerte luce e gas su cui lavora TOP HOUSE, a confronto. Inserisci il consumo del cliente per vedere quale costa meno in un anno.</p>
+<p class="th-lede">Le offerte luce e gas su cui lavora TOP HOUSE, a confronto. Sposta il cursore sul consumo del cliente: le offerte si mettono in ordine da quella che costa meno in un anno. Tocca una scheda per vedere condizioni e CTE.</p>
 <div class="th-cable" aria-hidden="true"></div>
 
 <div class="th-lo-bar">
@@ -30,20 +30,20 @@
     <button type="button" data-c="residenziale" class="is-on">Residenziale</button>
     <button type="button" data-c="business">Business</button>
   </div>
-  <label class="th-lo-cons"><span>Consumo annuo</span><input type="number" min="0" step="50" inputmode="numeric" aria-describedby="loUnit"><b id="loUnit">kWh</b></label>
 </div>
 
-<div class="th-ix-table-wrap">
-  <table class="th-ix-table th-lo-table">
-    <thead><tr><th>Gestore e offerta</th><th>Prezzo materia</th><th>Quota fissa</th><th>Durata</th><th>Scadenza</th><th>Costo annuo*</th></tr></thead>
-    <tbody></tbody>
-  </table>
+<div class="th-lo-cons">
+  <span id="loConsLbl">Consumo annuo del cliente</span>
+  <input type="range" class="th-lo-range" aria-labelledby="loConsLbl">
+  <label class="th-lo-num"><input type="number" min="0" step="50" inputmode="numeric" aria-labelledby="loConsLbl"><b id="loUnit">kWh</b></label>
 </div>
+
+<div class="th-lo-grid"></div>
 <p class="th-lo-empty" hidden></p>
 <label class="th-lo-toggle"><input type="checkbox" id="loScadute"> Mostra anche le offerte scadute <span id="loScaduteN"></span></label>
 <p class="th-ix-note th-lo-note"></p>
 </main>
 <script src="layout.js?v=20261202a"></script>
-<script src="listino-offerte.js?v=20261202a"></script>
+<script src="listino-offerte.js?v=20261202c"></script>
 </body>
 </html>
