@@ -142,7 +142,8 @@ function readBase64(file) {
 
 function isModelProblem(error) {
   const msg = String(error?.message || error).toLowerCase();
-  return /not found|is not supported|unsupported model|404|no longer available|deprecated|retired/.test(msg);
+  // Modello inesistente/ritirato oppure momentaneamente sovraccarico: in entrambi i casi si prova il successivo.
+  return /not found|is not supported|unsupported model|\[404|no longer available|deprecated|retired|high demand|overloaded|unavailable|\[500|\[503/.test(msg);
 }
 
 export function friendlyError(error) {
