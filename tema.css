@@ -600,3 +600,36 @@ a.th-gauge:hover .th-gauge-more i{transform:translateX(3px)}
   .th-lo-grid{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){.th-lo-inner{transition:none}.th-lo-badge.is-today{animation:none}}
+
+/* Home: tessere vive (tessere-vive.js) — luce che segue il mouse e icone che si muovono */
+.th-sec.is-in{animation:none}
+.th-sec--big.is-in{animation:th-drift 8s ease-in-out infinite alternate}
+.th-sec{transition:transform .35s var(--ease),box-shadow .25s}
+.th-sec::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(220px circle at var(--mx,50%) var(--my,50%),rgba(247,148,29,.16),transparent 70%)}
+.th-sec--big::after{background:radial-gradient(320px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.26),transparent 70%)}
+.th-sec:hover::after{opacity:1}
+.th-sec i::before{display:inline-block}
+@media (hover:hover){
+  .th-sec:hover .fa-bolt::before{animation:thv-flick .7s 2}
+  .th-sec:hover .fa-solar-panel::before,.th-sec:hover .fa-umbrella::before,.th-sec:hover .fa-scale-balanced::before{animation:thv-sway .9s ease-in-out 2}
+  .th-sec:hover .fa-fan::before{animation:thv-spin .9s linear infinite}
+  .th-sec:hover .fa-snowflake::before,.th-sec:hover .fa-star::before{animation:thv-spin 2.4s linear infinite}
+  .th-sec:hover .fa-phone::before{animation:thv-ring .8s ease-in-out 2}
+  .th-sec:hover .fa-charging-station::before,.th-sec:hover .fa-shield-halved::before{animation:thv-pop .7s ease-in-out 2}
+  .th-sec:hover .fa-fire-burner::before{animation:thv-flame .5s ease-in-out infinite alternate}
+  .th-sec:hover .fa-droplet::before{animation:thv-drip .9s ease-in 2}
+  .th-sec:hover .fa-window-maximize::before,.th-sec:hover .fa-file-lines::before{animation:thv-pop .6s ease-in-out}
+  .th-sec:hover .fa-car::before{animation:thv-drive 1s ease-in-out 2}
+  .th-sec:hover .fa-wand-magic-sparkles::before{animation:thv-wave .8s ease-in-out 2}
+  .th-sec:hover .fa-graduation-cap::before{animation:thv-toss .8s ease-out}
+}
+@keyframes thv-flick{0%,100%{opacity:1}20%{opacity:.3}30%{opacity:1}55%{opacity:.5}65%{opacity:1}}
+@keyframes thv-sway{25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
+@keyframes thv-spin{to{transform:rotate(360deg)}}
+@keyframes thv-ring{0%,100%{transform:rotate(0)}15%,45%,75%{transform:rotate(-16deg)}30%,60%,90%{transform:rotate(16deg)}}
+@keyframes thv-pop{50%{transform:scale(1.28)}}
+@keyframes thv-flame{from{transform:scaleY(1) translateY(0)}to{transform:scaleY(1.15) translateY(-1px)}}
+@keyframes thv-drip{0%{transform:translateY(-6px);opacity:0}40%{opacity:1}70%{transform:translateY(2px)}100%{transform:none}}
+@keyframes thv-drive{0%,100%{transform:none}40%{transform:translateX(5px)}60%{transform:translateX(-3px)}}
+@keyframes thv-wave{25%{transform:rotate(-18deg)}75%{transform:rotate(10deg)}}
+@keyframes thv-toss{40%{transform:translateY(-8px) rotate(-12deg)}100%{transform:none}}
