@@ -633,3 +633,14 @@ a.th-gauge:hover .th-gauge-more i{transform:translateX(3px)}
 @keyframes thv-drive{0%,100%{transform:none}40%{transform:translateX(5px)}60%{transform:translateX(-3px)}}
 @keyframes thv-wave{25%{transform:rotate(-18deg)}75%{transform:rotate(10deg)}}
 @keyframes thv-toss{40%{transform:translateY(-8px) rotate(-12deg)}100%{transform:none}}
+
+/* anteprima dei file al passaggio del mouse (anteprima-file.js) */
+.th-pv{position:fixed;z-index:80;width:230px;padding:8px;background:var(--surface);border-radius:var(--r-md);box-shadow:0 4px 10px rgba(40,22,14,.10),0 22px 50px rgba(40,22,14,.22);pointer-events:none;opacity:0;transform:translateY(8px) scale(.96);transform-origin:left center;transition:opacity .2s,transform .25s var(--ease)}
+.th-pv.is-on{opacity:1;transform:none}
+.th-pv-page{min-height:120px;border-radius:8px;overflow:hidden;background:var(--paper);border:1px solid var(--line);display:grid;place-items:center}
+.th-pv-page img{display:block;width:100%;height:auto;max-height:330px;object-fit:contain;animation:th-rise .35s var(--ease) both}
+.th-pv-page .th-pv-wait{width:54px;margin:60px auto;animation:th-bob 1s ease-in-out infinite}
+.th-pv.is-loading .th-pv-page{min-height:300px;background:linear-gradient(100deg,var(--paper) 30%,#fff 50%,var(--paper) 70%) 0 0/300% 100%;animation:thv-shimmer 1.2s linear infinite}
+@keyframes thv-shimmer{to{background-position:-150% 0}}
+.th-pv-cap{padding:7px 4px 1px;font-size:12.5px;font-weight:600;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.th-pv,.th-pv-page img{transition:none;animation:none}}

@@ -375,6 +375,7 @@
         list.appendChild(li);
       });
       firstPaint = false;
+      loadPreview();
     }
 
     function row(file, admin) {
@@ -386,6 +387,7 @@
       const li = document.createElement('li');
       li.className = 'th-file' + (highlight.has(file.name) ? ' is-new' : '');
       li.dataset.name = file.name;
+      if (!video) li.dataset.src = raw;
       const fav = favObject(file);
       const isFav = window.TOPHOUSE_PDF?.isFavorite(fav);
       li.innerHTML = `
@@ -584,6 +586,15 @@
       e.preventDefault(); depth = 0; overlay.classList.remove('is-on');
       target()._thDrop?.(e.dataTransfer.files);
     });
+  }
+
+  // ------------------------------------------------------------------ anteprima dei file al passaggio del mouse
+  function loadPreview() {
+    if (document.querySelector('script[data-th-anteprima]')) return;
+    const sc = document.createElement('script');
+    sc.src = `${ROOT}anteprima-file.js?v=20261202a`;
+    sc.dataset.thAnteprima = '1';
+    document.head.appendChild(sc);
   }
 
   // ------------------------------------------------------------------ conteggi sugli elenchi
