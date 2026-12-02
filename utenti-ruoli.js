@@ -20,7 +20,9 @@ window.USER_ROLES = {
   "massialtamarea@gmail.com": "venditore",
   "mick302001@gmail.com": "venditore",
   "sapinomichela@gmail.com": "venditore",
-  "dodibianco.th@gmail.com": "venditore" // Domenico Bianco
+  "dodibianco.th@gmail.com": "venditore", // Domenico Bianco
+  "amministrazione@newenergyto.info": "venditore", // Luca Gullace – New Energy Broker
+  "info@vainetwork.it": "venditore" // Daniel Tetto – Vai Network
 };
 
 // Accessi limitati: un venditore con un profilo qui sotto vede SOLO i gestori del profilo
