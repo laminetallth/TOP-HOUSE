@@ -120,6 +120,19 @@
     "GreenWorld"
    ]
   },
+  "engie": {
+   "offerte": {
+    "business-gas": 4,
+    "business-luce": 3,
+    "residenziale-gas": 3,
+    "residenziale-luce": 5
+   },
+   "prossima_scadenza": "2026-12-16",
+   "partner": [
+    "GreenWorld",
+    "PromUp"
+   ]
+  },
   "estra": {
    "offerte": {
     "business-gas": 1,

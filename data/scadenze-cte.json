@@ -6229,6 +6229,193 @@
    "scade": "2025-06-30",
    "testo": "validità dal 23/04/2024 al 30/06/2025"
   },
+  "documenti/engie/cte/business/eFix P4 gas.pdf": {
+   "scade": "2026-12-16",
+   "testo": "valida dal 03/12/2026 al 16/12/2026",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "gas",
+     "prezzo": 0.84,
+     "testo": "Corrispettivo per il consumo 0,84000 €/Smc"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "Corrispettivo Annuo 180,00 €/anno"
+  },
+  "documenti/engie/cte/business/eFix P4 luce.pdf": {
+   "scade": "2026-12-16",
+   "testo": "valida dal 03/12/2026 al 16/12/2026",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "luce"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "Corrispettivo Annuo (Pfix) 180,00 €/anno"
+  },
+  "documenti/engie/cte/business/eFlex P3 gas.pdf": {
+   "scade": "2026-12-16",
+   "testo": "valida dal 19/11/2026 al 16/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas",
+     "spread": 0.1,
+     "testo_spread": "PSVDA + 0,10000 €/Smc"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "Corrispettivo Annuo 180,00 €/anno"
+  },
+  "documenti/engie/cte/business/eFlex P3 luce.pdf": {
+   "scade": "2026-12-16",
+   "testo": "valida dal 19/11/2026 al 16/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.0118,
+     "testo_spread": "PUN Index GME + 0,0118"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "Corrispettivo Annuo 180,00 €/anno"
+  },
+  "documenti/engie/cte/business/eFlex P4 Gas.pdf": {
+   "scade": "2026-12-16",
+   "testo": "valida dal 19/11/2026 al 16/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas",
+     "spread": 0.12,
+     "testo_spread": "PSVDA + 0,12000 €/Smc"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "Corrispettivo Annuo 180,00 €/anno"
+  },
+  "documenti/engie/cte/business/eFlex P4 Luce.pdf": {
+   "scade": "2026-12-16",
+   "testo": "valida dal 19/11/2026 al 16/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.0146,
+     "testo_spread": "PUN Index GME + 0,0146"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "Corrispettivo Annuo 180,00 €/anno"
+  },
+  "documenti/engie/cte/business/eflex P2 gas.pdf": {
+   "scade": "2026-12-16",
+   "testo": "valida dal 19/11/2026 al 16/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas",
+     "spread": 0.08,
+     "testo_spread": "PSVDA + 0,08000 €/Smc"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "Corrispettivo Annuo 180,00 €/anno"
+  },
+  "documenti/engie/cte/residenziale/Extra Energia Luce.pdf": {
+   "scade": "2026-12-16",
+   "testo": "valida dal 19/11/2026 al 16/12/2026",
+   "prezzi": [
+    {
+     "f": "luce"
+    }
+   ],
+   "ccv": 260.0,
+   "testo_ccv": "Corrispettivo Annuo 260,00 €/anno"
+  },
+  "documenti/engie/cte/residenziale/Non Solo VedoChiaroSmile gas.pdf": {
+   "scade": "2026-12-16",
+   "testo": "valida dal 19/11/2026 al 16/12/2026",
+   "prezzi": [
+    {
+     "f": "gas"
+    }
+   ],
+   "ccv": 144.0,
+   "testo_ccv": "Corrispettivo Annuo 144,00 €/anno"
+  },
+  "documenti/engie/cte/residenziale/Non Solo VedoChiaroSmile luce.pdf": {
+   "scade": "2026-12-16",
+   "testo": "valida dal 19/11/2026 al 16/12/2026",
+   "prezzi": [
+    {
+     "f": "luce"
+    }
+   ],
+   "ccv": 144.0,
+   "testo_ccv": "Corrispettivo Annuo 144,00 €/anno"
+  },
+  "documenti/engie/cte/residenziale/NonSolo Resti&Risparmia.pdf": {
+   "scade": "2026-12-16",
+   "testo": "valida dal 03/12/2026 al 16/12/2026",
+   "prezzi": [
+    {
+     "f": "luce"
+    },
+    {
+     "f": "gas"
+    }
+   ],
+   "ccv": 156.0,
+   "testo_ccv": "Corrispettivo Annuo 156,00 €/anno"
+  },
+  "documenti/engie/cte/residenziale/Resti&Risparmia Gas.pdf": {
+   "scade": "2026-12-16",
+   "testo": "valida dal 03/12/2026 al 16/12/2026",
+   "prezzi": [
+    {
+     "f": "gas"
+    }
+   ],
+   "ccv": 156.0,
+   "testo_ccv": "Corrispettivo Annuo 156,00 €/anno"
+  },
+  "documenti/engie/cte/residenziale/Resti&Risparmia Luce.pdf": {
+   "scade": "2026-12-16",
+   "testo": "valida dal 03/12/2026 al 16/12/2026",
+   "prezzi": [
+    {
+     "f": "luce"
+    }
+   ],
+   "ccv": 156.0,
+   "testo_ccv": "Corrispettivo Annuo 156,00 €/anno"
+  },
+  "documenti/engie/cte/residenziale/VedoChiaroSmile Gas.pdf": {
+   "scade": "2026-12-16",
+   "testo": "valida dal 19/11/2026 al 16/12/2026",
+   "prezzi": [
+    {
+     "f": "gas"
+    }
+   ],
+   "ccv": 144.0,
+   "testo_ccv": "Corrispettivo Annuo 144,00 €/anno"
+  },
+  "documenti/engie/cte/residenziale/VedoChiaroSmile Luce.pdf": {
+   "scade": "2026-12-16",
+   "testo": "valida dal 19/11/2026 al 16/12/2026",
+   "prezzi": [
+    {
+     "f": "luce"
+    }
+   ],
+   "ccv": 144.0,
+   "testo_ccv": "Corrispettivo Annuo 144,00 €/anno"
+  },
   "documenti/estra/cte/business/ESTRA TREND GAS - IMPRESA novembre.pdf": {
    "scade": "2026-12-14",
    "testo": "Valida dal 12/11/2026 al 14/12/2026",
