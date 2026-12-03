@@ -3464,36 +3464,6 @@
     "size": 17565
    }
   ],
-  "documenti/engie/cte/business": [
-   {
-    "name": "eFix Gas P4.pdf",
-    "size": 128456
-   },
-   {
-    "name": "eFix Luce P4.pdf",
-    "size": 148041
-   },
-   {
-    "name": "eFlex Gas P2.pdf",
-    "size": 170488
-   },
-   {
-    "name": "eFlex Gas P3.pdf",
-    "size": 170939
-   },
-   {
-    "name": "eFlex Gas P4.pdf",
-    "size": 170822
-   },
-   {
-    "name": "eFlex Luce P3.pdf",
-    "size": 185531
-   },
-   {
-    "name": "eFlex Luce P4.pdf",
-    "size": 185418
-   }
-  ],
   "documenti/engie/cte/residenziale": [
    {
     "name": "Allegato tecnico PiùBenessere_def.pdf",
@@ -3506,38 +3476,6 @@
    {
     "name": "Allegato tecnico PiùSalute_def.pdf",
     "size": 161816
-   },
-   {
-    "name": "Extra Luce.pdf",
-    "size": 197679
-   },
-   {
-    "name": "Non Solo VedoChiaroSmile GAS Solo Stellar.pdf",
-    "size": 175352
-   },
-   {
-    "name": "NonSolo Resti&Risparmia Solo Stellar.pdf",
-    "size": 166595
-   },
-   {
-    "name": "NonSolo VedoChiaroSmile LUCE Solo Stellar.pdf",
-    "size": 198875
-   },
-   {
-    "name": "Resti&Risparmia Gas.pdf",
-    "size": 145347
-   },
-   {
-    "name": "Resti&Risparmia Luce.pdf",
-    "size": 166580
-   },
-   {
-    "name": "VedoChiaroSmile Gas.pdf",
-    "size": 173699
-   },
-   {
-    "name": "VedoChiaroSmile Luce.pdf",
-    "size": 195830
    }
   ],
   "documenti/engie/modulistica": [
