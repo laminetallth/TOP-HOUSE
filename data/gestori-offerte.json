@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-04",
  "gestori": {
   "a2a": {
    "offerte": {
@@ -97,25 +97,25 @@
   },
   "enel-digital": {
    "offerte": {
-    "business-gas": 2,
-    "business-luce": 2,
+    "business-gas": 1,
+    "business-luce": 1,
     "residenziale-gas": 2,
-    "residenziale-luce": 3
+    "residenziale-luce": 2
    },
-   "prossima_scadenza": "2026-12-03",
+   "prossima_scadenza": "2026-12-16",
    "partner": [
     "PromUp"
    ]
   },
   "enel-tablet": {
    "offerte": {
-    "business-gas": 6,
-    "business-luce": 5,
+    "business-gas": 3,
+    "business-luce": 2,
     "condominio-gas": 2,
-    "residenziale-gas": 3,
-    "residenziale-luce": 4
+    "residenziale-gas": 2,
+    "residenziale-luce": 1
    },
-   "prossima_scadenza": "2026-12-03",
+   "prossima_scadenza": null,
    "partner": [
     "GreenWorld"
    ]
@@ -212,10 +212,10 @@
    "offerte": {
     "business-gas": 3,
     "business-luce": 1,
-    "residenziale-gas": 7,
-    "residenziale-luce": 5
+    "residenziale-gas": 5,
+    "residenziale-luce": 3
    },
-   "prossima_scadenza": "2026-12-03",
+   "prossima_scadenza": "2026-12-15",
    "partner": [
     "BWC"
    ]
