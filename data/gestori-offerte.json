@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04",
+ "aggiornato": "2026-12-07",
  "gestori": {
   "a2a": {
    "offerte": {
@@ -23,12 +23,12 @@
   },
   "audax": {
    "offerte": {
-    "business-gas": 9,
-    "business-luce": 22,
+    "business-gas": 5,
+    "business-luce": 21,
     "residenziale-gas": 4,
     "residenziale-luce": 4
    },
-   "prossima_scadenza": "2027-01-31",
+   "prossima_scadenza": "2026-12-09",
    "partner": [
     "GreenWorld",
     "PromUp"
@@ -37,10 +37,13 @@
   "axpo": {
    "offerte": {
     "business-gas": 12,
-    "business-luce": 38,
-    "condominio-luce": 2
+    "business-luce": 19,
+    "condominio-gas": 1,
+    "condominio-luce": 1,
+    "residenziale-gas": 15,
+    "residenziale-luce": 15
    },
-   "prossima_scadenza": null,
+   "prossima_scadenza": "2026-12-10",
    "partner": [
     "PromUp"
    ]
@@ -86,21 +89,35 @@
   },
   "edison": {
    "offerte": {
-    "business-gas": 1,
-    "business-luce": 1,
-    "residenziale-gas": 1
+    "business-gas": 20,
+    "business-luce": 17,
+    "condominio-gas": 19,
+    "condominio-luce": 14,
+    "residenziale-gas": 22,
+    "residenziale-luce": 6
    },
-   "prossima_scadenza": null,
+   "prossima_scadenza": "2026-12-09",
    "partner": [
+    "PromUp"
+   ]
+  },
+  "enel-corporate": {
+   "offerte": {
+    "business-gas": 10,
+    "business-luce": 36
+   },
+   "prossima_scadenza": "2026-12-08",
+   "partner": [
+    "GreenWorld",
     "PromUp"
    ]
   },
   "enel-digital": {
    "offerte": {
-    "business-gas": 1,
-    "business-luce": 1,
+    "business-gas": 2,
+    "business-luce": 2,
     "residenziale-gas": 2,
-    "residenziale-luce": 2
+    "residenziale-luce": 3
    },
    "prossima_scadenza": "2026-12-16",
    "partner": [
@@ -146,12 +163,13 @@
   },
   "fastweb-energia": {
    "offerte": {
-    "business-gas": 1,
-    "business-luce": 1,
-    "residenziale-gas": 2,
+    "business-gas": 3,
+    "business-luce": 3,
+    "condominio-luce": 2,
+    "residenziale-gas": 3,
     "residenziale-luce": 3
    },
-   "prossima_scadenza": "2027-01-11",
+   "prossima_scadenza": "2026-12-17",
    "partner": [
     "PromUp"
    ]
@@ -198,8 +216,10 @@
   },
   "magis": {
    "offerte": {
-    "business-gas": 4,
-    "business-luce": 10,
+    "business-gas": 7,
+    "business-luce": 13,
+    "condominio-gas": 3,
+    "condominio-luce": 3,
     "residenziale-gas": 6,
     "residenziale-luce": 6
    },
@@ -250,6 +270,19 @@
    "prossima_scadenza": "2027-01-06",
    "partner": [
     "GreenWorld"
+   ]
+  },
+  "sorgenia": {
+   "offerte": {
+    "business-gas": 12,
+    "business-luce": 6,
+    "residenziale-gas": 2,
+    "residenziale-luce": 6
+   },
+   "prossima_scadenza": "2026-12-14",
+   "partner": [
+    "GreenWorld",
+    "PromUp"
    ]
   },
   "stream": {
