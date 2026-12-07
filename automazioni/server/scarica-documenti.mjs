@@ -105,7 +105,12 @@ async function promup() {
         elenco.push(`bacheca.txt, ${link.length} link`);
         // Allegati dei post indicati in PROMUP_POST (parte del titolo, separati da "|")
         const cerca = (process.env.PROMUP_POST || "").split("|").map((s) => s.trim()).filter(Boolean);
-        const tutti = await page.evaluate(() => [...document.querySelectorAll("a")].map((a) => ({ testo: a.innerText.trim(), href: a.href, blocco: (a.parentElement && a.parentElement.parentElement ? a.parentElement.parentElement.innerText : "").replace(/\s+/g, " ").slice(0, 200) })));
+        const leggiLink = () => page.evaluate(() => [...document.querySelectorAll("a")].map((a) => ({ testo: a.innerText.trim(), href: a.href, blocco: (a.parentElement && a.parentElement.parentElement ? a.parentElement.parentElement.innerText : "").replace(/\s+/g, " ").slice(0, 200) })));
+        const tutti = await leggiLink();
+        // Elenco completo degli allegati (docs.php): tutti i post, non solo gli ultimi 3 della home
+        await page.goto("https://promup.sharework.it/web/docs.php", { waitUntil: "networkidle", timeout: 60000 }).catch(() => {});
+        fs.writeFileSync(path.join(USCITA, "promup", "allegati.txt"), await page.evaluate(() => document.body.innerText));
+        for (const l of await leggiLink()) if (!tutti.some((t) => t.href === l.href)) tutti.push(l);
         fs.writeFileSync(path.join(USCITA, "promup", "tutti-link.json"), JSON.stringify(tutti.map((l) => ({ ...l, href: l.href.split("?")[0] + (l.href.includes("?") ? "?…" : "") })), null, 1));
         for (const c of cerca) {
             const l = tutti.find((x) => /VEDI TUTTO/i.test(x.testo) && x.blocco.toUpperCase().includes(c.toUpperCase()));
