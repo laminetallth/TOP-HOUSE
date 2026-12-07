@@ -113,6 +113,18 @@ async function promup() {
         for (const l of await leggiLink()) if (!tutti.some((t) => t.href === l.href)) tutti.push(l);
         fs.writeFileSync(path.join(USCITA, "promup", "tutti-link.json"), JSON.stringify(tutti.map((l) => ({ ...l, href: l.href.split("?")[0] + (l.href.includes("?") ? "?…" : "") })), null, 1));
         for (const c of cerca) {
+            // Link diretto a un allegato (es. "Titolo=>https://promup.sharework.it/web/upload/docs/123.zip")
+            const diretto = c.match(/^(.*?)=>(https:\/\/promup\.sharework\.it\/\S+)$/);
+            if (diretto) {
+                const r = await page.request.get(diretto[2], { timeout: 120000 });
+                const cart = path.join(USCITA, "promup", diretto[1].replace(/[^\w .-]+/g, "_"));
+                fs.mkdirSync(cart, { recursive: true });
+                const b = await r.body();
+                const nome = decodeURIComponent(diretto[2].split("?")[0].split("/").pop());
+                if (r.ok()) { fs.writeFileSync(path.join(cart, nome), b); elenco.push(`${diretto[1]}/${nome} | ${b.length}`); }
+                else elenco.push(`${diretto[1]}: HTTP ${r.status()}`);
+                continue;
+            }
             const l = tutti.find((x) => /VEDI TUTTO/i.test(x.testo) && x.blocco.toUpperCase().includes(c.toUpperCase()));
             if (!l) { elenco.push(`post non trovato: ${c}`); continue; }
             await page.goto(l.href, { waitUntil: "networkidle", timeout: 60000 }).catch(() => {});
