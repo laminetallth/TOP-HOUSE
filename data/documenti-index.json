@@ -91,71 +91,71 @@
   "documenti/agn-energia/cte/business": [
    {
     "name": "AGN_CONDOMINIO_BRONZO_001488ESVFL01XXAGNECONDOBRONZO26.pdf",
-    "size": 611924
+    "size": 610304
    },
    {
     "name": "AGN_CONDOMINIO_BRONZO_001488GSVML01XXAGNGCONDOBRONZO26.pdf",
-    "size": 608076
+    "size": 608134
    },
    {
     "name": "AGN_CONDOMINIO_DIAMANTE_001488ESVFL01XXAGNECONDODIAMANTE.pdf",
-    "size": 611876
+    "size": 610285
    },
    {
     "name": "AGN_CONDOMINIO_DIAMANTE_001488GSVML01XXAGNGCONDODIAMANTE.pdf",
-    "size": 608059
+    "size": 608145
    },
    {
     "name": "AGN_CONDOMINIO_GOLD_001488ESVFL01XXAGNECONDOGOLD2026.pdf",
-    "size": 611931
+    "size": 610315
    },
    {
     "name": "AGN_CONDOMINIO_GOLD_001488GSVML01XXAGNGCONDOGOLD2026.pdf",
-    "size": 608076
+    "size": 608153
    },
    {
     "name": "AGN_CONDOMINIO_PLATINO_001488ESVFL01XXAGNECONDOPLAT2026.pdf",
-    "size": 611931
+    "size": 610301
    },
    {
     "name": "AGN_CONDOMINIO_PLATINO_001488GSVML01XXAGNGCONDOPLAT2026.pdf",
-    "size": 608085
+    "size": 608159
    },
    {
     "name": "AGN_CONDOMINIO_SEMPLICE_001488ESVFL01XXAGNECONDOSEMPLICE.pdf",
-    "size": 611893
+    "size": 610280
    },
    {
     "name": "AGN_CONDOMINIO_SEMPLICE_001488GSVML01XXAGNGCONDOSEMPLICE.pdf",
-    "size": 608080
+    "size": 608133
    },
    {
     "name": "AGN_CONDOMINIO_SILVER_001488ESVFL01XXAGNECONDOSILVER26.pdf",
-    "size": 611951
+    "size": 610274
    },
    {
     "name": "AGN_CONDOMINIO_SILVER_001488GSVML01XXAGNGCONDOSILVER26.pdf",
-    "size": 608095
+    "size": 608162
    },
    {
     "name": "AGN_CONDOMINIO_SUPER_001488ESVFL01XXAGNECONDOSUPER026.pdf",
-    "size": 611922
+    "size": 610276
    },
    {
     "name": "AGN_CONDOMINIO_SUPER_001488GSVML01XXAGNGCONDOSUPER026.pdf",
-    "size": 608086
+    "size": 608157
    },
    {
-    "name": "CODICI PRODOTTO GAS PSV OTTOBRE 2026 (1).xlsx",
-    "size": 19755
+    "name": "CODICI PRODOTTO GAS PSV DICEMBRE 2026.xlsx",
+    "size": 12401
    },
    {
-    "name": "CODICI PRODOTTO POWER PUN OTTOBRE 2026 (1).xlsx",
-    "size": 17143
+    "name": "CODICI PRODOTTO POWER PUN DICEMBRE 2026.xlsx",
+    "size": 9938
    },
    {
-    "name": "Power MGP Prices (average) Grid 20260930.xlsx",
-    "size": 16679
+    "name": "Power MGP Prices (average) Grid 20261105.xlsx",
+    "size": 9470
    }
   ],
   "documenti/agn-energia/modulistica": [
@@ -187,145 +187,145 @@
   "documenti/alperia/cte/business": [
    {
     "name": "CTE_Alperia Gas Condoindex Latemar_ITA_.pdf",
-    "size": 82537
+    "size": 82519
    },
    {
     "name": "CTE_Alperia Gas Condoindex Sciliar_ITA_.pdf",
-    "size": 82256
+    "size": 82509
    },
    {
     "name": "CTE_Alperia Gas Index Braies_ITA_.pdf",
-    "size": 83072
+    "size": 83035
    },
    {
     "name": "CTE_Alperia Gas Index Caldaro_ITA_.pdf",
-    "size": 82367
+    "size": 82626
    },
    {
     "name": "CTE_Alperia Gas Index Carezza_ITA_.pdf",
-    "size": 82819
+    "size": 82799
    },
    {
     "name": "CTE_Alperia Gas Index Neves_ITA_.pdf",
-    "size": 82886
+    "size": 82870
    },
    {
     "name": "CTE_Alperia Gas Index Vernago_ITA_.pdf",
-    "size": 82835
+    "size": 82819
    },
    {
     "name": "CTE_Alperia Power Condoindex Catinaccio_ITA_.pdf",
-    "size": 86334
+    "size": 86318
    },
    {
     "name": "CTE_Alperia Power Condoindex Latemar_ITA_.pdf",
-    "size": 86435
+    "size": 86422
    },
    {
     "name": "CTE_Alperia Power Condoindex Ortles_ITA_.pdf",
-    "size": 86333
+    "size": 86315
    },
    {
     "name": "CTE_Alperia Power Condoindex Sciliar_ITA_.pdf",
-    "size": 86330
+    "size": 86315
+   },
+   {
+    "name": "CTE_Alperia Power Eco Neves_ITA_.pdf",
+    "size": 83342
    },
    {
     "name": "CTE_Alperia Power Index Braies_ITA_.pdf",
-    "size": 86830
+    "size": 86820
    },
    {
     "name": "CTE_Alperia Power Index Caldaro_ITA_.pdf",
-    "size": 86598
+    "size": 86590
    },
    {
     "name": "CTE_Alperia Power Index Carezza_ITA_.pdf",
-    "size": 86628
+    "size": 86614
    },
    {
     "name": "CTE_Alperia Power Index Neves_ITA_.pdf",
-    "size": 87207
+    "size": 87204
    },
    {
     "name": "CTE_Alperia Power Index Vernago_ITA_.pdf",
-    "size": 86730
+    "size": 86723
    }
   ],
   "documenti/alperia/cte/residenziale": [
    {
     "name": "CTE_Alperia Gas Home Clear_ITA_.pdf",
-    "size": 80443
+    "size": 80550
    },
    {
     "name": "CTE_Alperia Gas Home Digital_ITA_.pdf",
-    "size": 81124
+    "size": 81013
    },
    {
     "name": "CTE_Alperia Gas Home Premium_ITA_.pdf",
-    "size": 80442
+    "size": 80703
    },
    {
     "name": "CTE_Alperia Gas Home Pro_ITA_.pdf",
-    "size": 80643
+    "size": 80904
    },
    {
     "name": "CTE_Alperia Gas Home Pure_ITA_.pdf",
-    "size": 80541
+    "size": 80647
    },
    {
     "name": "CTE_Alperia Gas Home Standard_ITA_.pdf",
-    "size": 80321
+    "size": 80425
    },
    {
     "name": "CTE_Alperia Gas Home Start_ITA_.pdf",
-    "size": 80544
-   },
-   {
-    "name": "CTE_Alperia Gas Smile Clear_ITA_.pdf",
-    "size": 80291
+    "size": 80802
    },
    {
     "name": "CTE_Alperia Home Clear_ITA_.pdf",
-    "size": 83273
+    "size": 83263
    },
    {
     "name": "CTE_Alperia Home Digital_ITA_.pdf",
-    "size": 83822
+    "size": 83817
    },
    {
     "name": "CTE_Alperia Home Plus Fix_ITA_.pdf",
-    "size": 382026
+    "size": 382016
    },
    {
     "name": "CTE_Alperia Home Pro_ITA_.pdf",
-    "size": 83459
+    "size": 83449
    },
    {
     "name": "CTE_Alperia Home Pure_ITA_.pdf",
-    "size": 83410
+    "size": 83409
    },
    {
     "name": "CTE_Alperia Home Standard_ITA_.pdf",
-    "size": 83670
+    "size": 83660
    },
    {
     "name": "CTE_Alperia Home Start_ITA_.pdf",
-    "size": 83659
+    "size": 83653
    },
    {
     "name": "CTE_Alperia Smile Clear_ITA_.pdf",
-    "size": 80493
+    "size": 80531
    },
    {
     "name": "CTE_Alperia Smile Premium_ITA_.pdf",
-    "size": 80767
+    "size": 80769
    },
    {
     "name": "CTE_Alperia Smile Safety_ITA_.pdf",
-    "size": 81083
+    "size": 81088
    },
    {
     "name": "CTE_Alperia Smile Standard_ITA_.pdf",
-    "size": 80559
+    "size": 80567
    },
    {
     "name": "Domestico_EE_GAS_DichiarazioneSostitutivaCertificazione_Art46_edit.pdf",
@@ -1492,130 +1492,130 @@
   ],
   "documenti/cogeme/cte/business": [
    {
-    "name": "Connettiamoci 11_da 50 Mwh a 75 Mwh.pdf",
+    "name": "Connettiamoci 11_da 50 Mwh a 75 Mwh - LUCE.pdf",
     "size": 154880
    },
    {
-    "name": "Connettiamoci 15 da 25 MWh a 50 MWh.pdf",
+    "name": "Connettiamoci 15 da 25 MWh a 50 MWh - LUCE.pdf",
     "size": 155493
    },
    {
-    "name": "Connettiamoci 19_da 8.500 a 25.000 KWh.pdf",
+    "name": "Connettiamoci 19_da 8.500 a 25.000 KWh - LUCE.pdf",
     "size": 155992
    },
    {
-    "name": "Connettiamoci 9 _da 75 Mwh a 100 Mwh.pdf",
+    "name": "Connettiamoci 9 _da 75 Mwh a 100 Mwh - LUCE.pdf",
     "size": 155806
    },
    {
-    "name": "Connettiamoci BASE 3 fasce altri usi_fino 8.500 kwh.pdf",
+    "name": "Connettiamoci BASE 3 fasce altri usi_fino 8.500 kwh - LUCE.pdf",
     "size": 153727
    },
    {
-    "name": "Connettiamoci gas 10_da 6001 a 8000 Smc.pdf",
+    "name": "Connettiamoci gas 10_da 6001 a 8000 Smc - GAS.pdf",
     "size": 150317
    },
    {
-    "name": "Connettiamoci gas 11_da 3001 a 6000 Smc.pdf",
+    "name": "Connettiamoci gas 11_da 3001 a 6000 Smc - GAS.pdf",
     "size": 149817
    },
    {
-    "name": "Connettiamoci gas 12_da1501 a 3000 Smc.pdf",
+    "name": "Connettiamoci gas 12_da1501 a 3000 Smc - GAS.pdf",
     "size": 150356
    },
    {
-    "name": "Connettiamoci Gas 9_ da 8001 a 30.000 Smc.pdf",
+    "name": "Connettiamoci Gas 9_ da 8001 a 30.000 Smc - GAS.pdf",
     "size": 151255
    },
    {
-    "name": "Connettiamoci gas Base.pdf",
+    "name": "Connettiamoci gas Base - GAS.pdf",
     "size": 150131
    },
    {
-    "name": "Connettiamoci PLus F3_da 50 Mwh a 75 Mwh.pdf",
+    "name": "Connettiamoci PLus F3_da 50 Mwh a 75 Mwh - LUCE.pdf",
     "size": 154845
    },
    {
-    "name": "Connettiamoci Plus F4 da 75 Mwh a 100 Mwh.pdf",
+    "name": "Connettiamoci Plus F4 da 75 Mwh a 100 Mwh - LUCE.pdf",
     "size": 155051
    },
    {
-    "name": "EE_AU1026_2_3F_FIX_A.pdf",
-    "size": 154382
+    "name": "EE_AU1226_1_3F_FIX_A.pdf",
+    "size": 154648
    },
    {
-    "name": "EE_AU1026_2_M_FIX_A.pdf",
-    "size": 153533
+    "name": "EE_AU1226_1_M_FIX_A.pdf",
+    "size": 153563
    },
    {
-    "name": "GA_AU1026_2_FIX_A.pdf",
-    "size": 149179
+    "name": "GA_AU1226_1_FIX_A.pdf",
+    "size": 149425
    },
    {
-    "name": "Partnership Altri Usi (2).pdf",
-    "size": 154137
-   },
-   {
-    "name": "Partnership Altri Usi.pdf",
+    "name": "Partnership Altri Usi - GAS.pdf",
     "size": 151288
    },
    {
-    "name": "Zero Spread Altri usi (2).pdf",
-    "size": 154097
+    "name": "Partnership Altri Usi - LUCE.pdf",
+    "size": 154137
    },
    {
-    "name": "Zero Spread Altri Usi.pdf",
+    "name": "Zero Spread Altri Usi - GAS.pdf",
     "size": 149864
+   },
+   {
+    "name": "Zero Spread Altri usi - LUCE.pdf",
+    "size": 154097
    }
   ],
   "documenti/cogeme/cte/residenziale": [
    {
-    "name": "Affezioniamoci domestico.pdf",
+    "name": "Affezioniamoci domestico - GAS.pdf",
     "size": 149827
    },
    {
-    "name": "Affezioniamoci Premium domestico.pdf",
-    "size": 153992
-   },
-   {
-    "name": "Affezioniamoci premium.pdf",
+    "name": "Affezioniamoci premium - GAS.pdf",
     "size": 150587
    },
    {
-    "name": "Affezioniamoci_domestico.pdf",
+    "name": "Affezioniamoci Premium domestico - LUCE.pdf",
+    "size": 153992
+   },
+   {
+    "name": "Affezioniamoci_domestico - LUCE.pdf",
     "size": 152992
    },
    {
-    "name": "EE_DM1026_2_3F_FIX_A.pdf",
-    "size": 156605
+    "name": "EE_DM1226_1_3F_FIX_A.pdf",
+    "size": 156751
    },
    {
-    "name": "EE_DM1026_2_M_FIX_A.pdf",
-    "size": 155794
+    "name": "EE_DM1226_1_M_FIX_A.pdf",
+    "size": 155879
    },
    {
-    "name": "GA_DM1026_2_FIX_A.pdf",
-    "size": 151030
+    "name": "GA_DM1226_1_FIX_A.pdf",
+    "size": 150758
    },
    {
-    "name": "Partnership Domestico (2).pdf",
-    "size": 154785
-   },
-   {
-    "name": "Partnership Domestico.pdf",
+    "name": "Partnership Domestico - GAS.pdf",
     "size": 150169
    },
    {
-    "name": "Zero Spread Domestico 1.pdf",
+    "name": "Partnership Domestico - LUCE.pdf",
+    "size": 154785
+   },
+   {
+    "name": "Zero Spread Domestico - LUCE.pdf",
+    "size": 154857
+   },
+   {
+    "name": "Zero Spread Domestico 1 - GAS.pdf",
     "size": 150607
    },
    {
-    "name": "Zero Spread Domestico 2.pdf",
+    "name": "Zero Spread Domestico 2 - GAS.pdf",
     "size": 150956
-   },
-   {
-    "name": "Zero Spread Domestico.pdf",
-    "size": 154857
    }
   ],
   "documenti/cogeme/modulistica": [
@@ -1803,333 +1803,505 @@
   "documenti/duferco/cte/business": [
    {
     "name": "FIX_BUSINESS_ADAGIO_24_MESI.pdf",
-    "size": 244135
+    "size": 244316
    },
    {
     "name": "FIX_BUSINESS_ALLEGRO_24_MESI.pdf",
-    "size": 243796
+    "size": 243987
    },
    {
     "name": "FIX_BUSINESS_ALLEGRO_PLUS_24_MESI.pdf",
-    "size": 244041
+    "size": 244232
    },
    {
     "name": "FIX_BUSINESS_ANDANTE_24_MESI.pdf",
-    "size": 244154
+    "size": 244342
    },
    {
     "name": "FIX_BUSINESS_ANDANTE_PLUS_24_MESI.pdf",
-    "size": 244395
+    "size": 244594
    },
    {
     "name": "FIX_BUSINESS_SUPER_ADAGIO_24_MESI.pdf",
-    "size": 244585
+    "size": 244774
    },
    {
     "name": "FIX_BUSINESS_VIVACE_24_MESI.pdf",
-    "size": 244040
+    "size": 244223
    },
    {
     "name": "FIX_BUSINESS_VIVACE_PLUS_24_MESI.pdf",
-    "size": 244042
+    "size": 244237
    },
    {
     "name": "FIX_BUSINESS_VIVACISSIMA_PLUS_24_MESI.pdf",
-    "size": 244736
+    "size": 244925
    },
    {
-    "name": "FLEX_BUSINESS_ADAGIO.pdf",
+    "name": "FLEX_BUSINESS_ADAGIO - GAS MENSILE.pdf",
+    "size": 167197
+   },
+   {
+    "name": "FLEX_BUSINESS_ADAGIO - GAS TRIMESTRALE.pdf",
+    "size": 167197
+   },
+   {
+    "name": "FLEX_BUSINESS_ADAGIO - LUCE MENSILE.pdf",
     "size": 188258
    },
    {
-    "name": "FLEX_BUSINESS_ALLEGRO.pdf",
+    "name": "FLEX_BUSINESS_ADAGIO - LUCE TRIMESTRALE.pdf",
+    "size": 188258
+   },
+   {
+    "name": "FLEX_BUSINESS_ALLEGRO - GAS MENSILE.pdf",
+    "size": 167311
+   },
+   {
+    "name": "FLEX_BUSINESS_ALLEGRO - GAS TRIMESTRALE.pdf",
+    "size": 167311
+   },
+   {
+    "name": "FLEX_BUSINESS_ALLEGRO - LUCE MENSILE.pdf",
     "size": 188409
    },
    {
-    "name": "FLEX_BUSINESS_ALLEGRO_PLUS.pdf",
+    "name": "FLEX_BUSINESS_ALLEGRO - LUCE TRIMESTRALE.pdf",
+    "size": 188409
+   },
+   {
+    "name": "FLEX_BUSINESS_ALLEGRO_PLUS - GAS MENSILE.pdf",
+    "size": 167551
+   },
+   {
+    "name": "FLEX_BUSINESS_ALLEGRO_PLUS - GAS TRIMESTRALE.pdf",
+    "size": 167551
+   },
+   {
+    "name": "FLEX_BUSINESS_ALLEGRO_PLUS - LUCE MENSILE.pdf",
     "size": 188551
    },
    {
-    "name": "FLEX_BUSINESS_ANDANTE (2).pdf",
+    "name": "FLEX_BUSINESS_ANDANTE - GAS MENSILE.pdf",
     "size": 167552
    },
    {
-    "name": "FLEX_BUSINESS_ANDANTE.pdf",
+    "name": "FLEX_BUSINESS_ANDANTE - GAS TRIMESTRALE.pdf",
+    "size": 167552
+   },
+   {
+    "name": "FLEX_BUSINESS_ANDANTE - LUCE MENSILE.pdf",
     "size": 188757
    },
    {
-    "name": "FLEX_BUSINESS_ANDANTE_LIGHT (2).pdf",
+    "name": "FLEX_BUSINESS_ANDANTE - LUCE TRIMESTRALE.pdf",
+    "size": 188757
+   },
+   {
+    "name": "FLEX_BUSINESS_ANDANTE_LIGHT - GAS MENSILE.pdf",
     "size": 167289
    },
    {
-    "name": "FLEX_BUSINESS_ANDANTE_LIGHT.pdf",
+    "name": "FLEX_BUSINESS_ANDANTE_LIGHT - GAS TRIMESTRALE.pdf",
+    "size": 167289
+   },
+   {
+    "name": "FLEX_BUSINESS_ANDANTE_LIGHT - LUCE MENSILE.pdf",
     "size": 188543
    },
    {
-    "name": "FLEX_BUSINESS_ANDANTE_PLUS.pdf",
+    "name": "FLEX_BUSINESS_ANDANTE_LIGHT - LUCE TRIMESTRALE.pdf",
+    "size": 188543
+   },
+   {
+    "name": "FLEX_BUSINESS_ANDANTE_PLUS - LUCE MENSILE.pdf",
     "size": 188654
    },
    {
-    "name": "FLEX_BUSINESS_ENTRY_ (2).pdf",
+    "name": "FLEX_BUSINESS_ANDANTE_PLUS - LUCE TRIMESTRALE.pdf",
+    "size": 188654
+   },
+   {
+    "name": "FLEX_BUSINESS_ENTRY_ - GAS MENSILE.pdf",
     "size": 169553
    },
    {
-    "name": "FLEX_BUSINESS_ENTRY_.pdf",
+    "name": "FLEX_BUSINESS_ENTRY_ - GAS TRIMESTRALE.pdf",
+    "size": 169553
+   },
+   {
+    "name": "FLEX_BUSINESS_ENTRY_ - LUCE MENSILE.pdf",
     "size": 188355
    },
    {
-    "name": "FLEX_BUSINESS_MILLENNIAL.pdf",
+    "name": "FLEX_BUSINESS_ENTRY_ - LUCE TRIMESTRALE.pdf",
+    "size": 188355
+   },
+   {
+    "name": "FLEX_BUSINESS_MILLENNIAL - LUCE MENSILE.pdf",
     "size": 188554
    },
    {
-    "name": "FLEX_BUSINESS_NEXTGEN.pdf",
+    "name": "FLEX_BUSINESS_MILLENNIAL - LUCE TRIMESTRALE.pdf",
+    "size": 188554
+   },
+   {
+    "name": "FLEX_BUSINESS_NEXTGEN - LUCE MENSILE.pdf",
     "size": 188612
    },
    {
-    "name": "FLEX_BUSINESS_NEXTGEN_LIGHT.pdf",
+    "name": "FLEX_BUSINESS_NEXTGEN - LUCE TRIMESTRALE.pdf",
+    "size": 188612
+   },
+   {
+    "name": "FLEX_BUSINESS_NEXTGEN_LIGHT - LUCE MENSILE.pdf",
     "size": 188632
    },
    {
-    "name": "FLEX_BUSINESS_PREMIUM_ONE.pdf",
+    "name": "FLEX_BUSINESS_NEXTGEN_LIGHT - LUCE TRIMESTRALE.pdf",
+    "size": 188632
+   },
+   {
+    "name": "FLEX_BUSINESS_PREMIUM_ONE - LUCE MENSILE.pdf",
     "size": 188495
    },
    {
-    "name": "FLEX_BUSINESS_PREMIUM_ONE_LIGHT.pdf",
+    "name": "FLEX_BUSINESS_PREMIUM_ONE - LUCE TRIMESTRALE.pdf",
+    "size": 188495
+   },
+   {
+    "name": "FLEX_BUSINESS_PREMIUM_ONE_LIGHT - LUCE MENSILE.pdf",
     "size": 188547
    },
    {
-    "name": "FLEX_BUSINESS_PREMIUM_TWO.pdf",
+    "name": "FLEX_BUSINESS_PREMIUM_ONE_LIGHT - LUCE TRIMESTRALE.pdf",
+    "size": 188547
+   },
+   {
+    "name": "FLEX_BUSINESS_PREMIUM_TWO - LUCE MENSILE.pdf",
     "size": 188571
    },
    {
-    "name": "FLEX_BUSINESS_PREMIUM_TWO_LIGHT.pdf",
+    "name": "FLEX_BUSINESS_PREMIUM_TWO - LUCE TRIMESTRALE.pdf",
+    "size": 188571
+   },
+   {
+    "name": "FLEX_BUSINESS_PREMIUM_TWO_LIGHT - LUCE MENSILE.pdf",
     "size": 188608
    },
    {
-    "name": "FLEX_BUSINESS_SUPER_ADAGIO (2).pdf",
+    "name": "FLEX_BUSINESS_PREMIUM_TWO_LIGHT - LUCE TRIMESTRALE.pdf",
+    "size": 188608
+   },
+   {
+    "name": "FLEX_BUSINESS_SUPER_ADAGIO - GAS MENSILE.pdf",
     "size": 167326
    },
    {
-    "name": "FLEX_BUSINESS_SUPER_ADAGIO.pdf",
+    "name": "FLEX_BUSINESS_SUPER_ADAGIO - GAS TRIMESTRALE.pdf",
+    "size": 167326
+   },
+   {
+    "name": "FLEX_BUSINESS_SUPER_ADAGIO - LUCE MENSILE.pdf",
     "size": 188290
    },
    {
-    "name": "FLEX_BUSINESS_VIVACE (2).pdf",
+    "name": "FLEX_BUSINESS_SUPER_ADAGIO - LUCE TRIMESTRALE.pdf",
+    "size": 188290
+   },
+   {
+    "name": "FLEX_BUSINESS_VIVACE - GAS MENSILE.pdf",
     "size": 167309
    },
    {
-    "name": "FLEX_BUSINESS_VIVACE.pdf",
+    "name": "FLEX_BUSINESS_VIVACE - GAS TRIMESTRALE.pdf",
+    "size": 167309
+   },
+   {
+    "name": "FLEX_BUSINESS_VIVACE - LUCE MENSILE.pdf",
     "size": 188492
    },
    {
-    "name": "FLEX_BUSINESS_VIVACE_LIGHT (2).pdf",
+    "name": "FLEX_BUSINESS_VIVACE - LUCE TRIMESTRALE.pdf",
+    "size": 188492
+   },
+   {
+    "name": "FLEX_BUSINESS_VIVACE_LIGHT - GAS MENSILE.pdf",
     "size": 167294
    },
    {
-    "name": "FLEX_BUSINESS_VIVACE_LIGHT.pdf",
+    "name": "FLEX_BUSINESS_VIVACE_LIGHT - GAS TRIMESTRALE.pdf",
+    "size": 167294
+   },
+   {
+    "name": "FLEX_BUSINESS_VIVACE_LIGHT - LUCE MENSILE.pdf",
     "size": 188540
    },
    {
-    "name": "FLEX_BUSINESS_VIVACE_PLUS (2).pdf",
+    "name": "FLEX_BUSINESS_VIVACE_LIGHT - LUCE TRIMESTRALE.pdf",
+    "size": 188540
+   },
+   {
+    "name": "FLEX_BUSINESS_VIVACE_PLUS - GAS MENSILE.pdf",
     "size": 167407
    },
    {
-    "name": "FLEX_BUSINESS_VIVACE_PLUS.pdf",
+    "name": "FLEX_BUSINESS_VIVACE_PLUS - GAS TRIMESTRALE.pdf",
+    "size": 167407
+   },
+   {
+    "name": "FLEX_BUSINESS_VIVACE_PLUS - LUCE MENSILE.pdf",
     "size": 188897
    },
    {
-    "name": "FLEX_BUSINESS_VIVACISSIMA_PLUS.pdf",
+    "name": "FLEX_BUSINESS_VIVACE_PLUS - LUCE TRIMESTRALE.pdf",
+    "size": 188897
+   },
+   {
+    "name": "FLEX_BUSINESS_VIVACISSIMA_PLUS - LUCE MENSILE.pdf",
     "size": 188343
    },
    {
-    "name": "FLEX_BUSINESS_VIVACISSIMA_PLUS_LIGHT.pdf",
+    "name": "FLEX_BUSINESS_VIVACISSIMA_PLUS - LUCE TRIMESTRALE.pdf",
+    "size": 188343
+   },
+   {
+    "name": "FLEX_BUSINESS_VIVACISSIMA_PLUS_LIGHT - LUCE MENSILE.pdf",
     "size": 188694
    },
    {
-    "name": "FLEX_CONDOMINI_GIOVE (2).pdf",
+    "name": "FLEX_BUSINESS_VIVACISSIMA_PLUS_LIGHT - LUCE TRIMESTRALE.pdf",
+    "size": 188694
+   },
+   {
+    "name": "FLEX_CONDOMINI_GIOVE - GAS.pdf",
     "size": 166784
    },
    {
-    "name": "FLEX_CONDOMINI_GIOVE.pdf",
+    "name": "FLEX_CONDOMINI_GIOVE - LUCE.pdf",
     "size": 188394
    },
    {
-    "name": "FLEX_CONDOMINI_MARTE (2).pdf",
+    "name": "FLEX_CONDOMINI_LUNA - GAS.pdf",
+    "size": 166807
+   },
+   {
+    "name": "FLEX_CONDOMINI_MARTE - GAS.pdf",
     "size": 166676
    },
    {
-    "name": "FLEX_CONDOMINI_MARTE.pdf",
+    "name": "FLEX_CONDOMINI_MARTE - LUCE.pdf",
     "size": 188393
    },
    {
-    "name": "FLEX_CONDOMINI_MERCURIO (2).pdf",
+    "name": "FLEX_CONDOMINI_MERCURIO - GAS.pdf",
     "size": 166608
    },
    {
-    "name": "FLEX_CONDOMINI_MERCURIO.pdf",
+    "name": "FLEX_CONDOMINI_MERCURIO - LUCE.pdf",
     "size": 188428
    },
    {
-    "name": "FLEX_CONDOMINI_NETTUNO.pdf",
+    "name": "FLEX_CONDOMINI_NETTUNO - GAS.pdf",
     "size": 166680
    },
    {
-    "name": "FLEX_CONDOMINI_SATURNO (2).pdf",
+    "name": "FLEX_CONDOMINI_NETTUNO - LUCE.pdf",
+    "size": 188432
+   },
+   {
+    "name": "FLEX_CONDOMINI_PLUTONE - LUCE.pdf",
+    "size": 188281
+   },
+   {
+    "name": "FLEX_CONDOMINI_SATURNO - GAS.pdf",
     "size": 166681
    },
    {
-    "name": "FLEX_CONDOMINI_SATURNO.pdf",
+    "name": "FLEX_CONDOMINI_SATURNO - LUCE.pdf",
     "size": 188426
    },
    {
-    "name": "FLEX_CONDOMINI_TERRA (2).pdf",
+    "name": "FLEX_CONDOMINI_SOLE - GAS.pdf",
+    "size": 167058
+   },
+   {
+    "name": "FLEX_CONDOMINI_TERRA - GAS.pdf",
     "size": 166603
    },
    {
-    "name": "FLEX_CONDOMINI_TERRA.pdf",
+    "name": "FLEX_CONDOMINI_TERRA - LUCE.pdf",
     "size": 188396
    },
    {
-    "name": "FLEX_CONDOMINI_URANO (2).pdf",
+    "name": "FLEX_CONDOMINI_URANO - GAS.pdf",
     "size": 167031
    },
    {
-    "name": "FLEX_CONDOMINI_URANO.pdf",
+    "name": "FLEX_CONDOMINI_URANO - LUCE.pdf",
     "size": 188391
    },
    {
-    "name": "FLEX_CONDOMINI_VENERE.pdf",
+    "name": "FLEX_CONDOMINI_VENERE - GAS.pdf",
+    "size": 166613
+   },
+   {
+    "name": "FLEX_CONDOMINI_VENERE - LUCE.pdf",
     "size": 188392
    },
    {
-    "name": "FLEX_FAMILY_MICRO (2).pdf",
-    "size": 509405
+    "name": "FLEX_FAMILY_MICRO - GAS.pdf",
+    "size": 509400
    },
    {
-    "name": "FLEX_FAMILY_MICRO.pdf",
-    "size": 527971
+    "name": "FLEX_FAMILY_MICRO - LUCE.pdf",
+    "size": 528024
    }
   ],
   "documenti/duferco/cte/residenziale": [
    {
     "name": "EVERGREEN_FIX_24_MESI.pdf",
-    "size": 607331
+    "size": 611235
    },
    {
     "name": "FIX_FAMILY_CUN_1_24_MESI.pdf",
-    "size": 621462
+    "size": 625576
    },
    {
     "name": "FIX_FAMILY_CUN_2_24_MESI.pdf",
-    "size": 621486
+    "size": 625595
    },
    {
     "name": "FIX_FAMILY_CUN_3_24_MESI.pdf",
-    "size": 621477
+    "size": 625588
    },
    {
     "name": "FIX_FAMILY_CUN_4_24_MESI.pdf",
-    "size": 621466
+    "size": 625578
    },
    {
     "name": "FIX_FAMILY_SEMPRE_ZERO_L_24_MESI.pdf",
-    "size": 621661
+    "size": 625733
    },
    {
     "name": "FIX_FAMILY_SEMPRE_ZERO_M_24_MESI.pdf",
-    "size": 621667
+    "size": 625757
    },
    {
     "name": "FIX_FAMILY_SEMPRE_ZERO_S_24_MESI.pdf",
-    "size": 621751
+    "size": 625851
    },
    {
     "name": "FIX_FAMILY_SEMPRE_ZERO_XS_24_MESI.pdf",
-    "size": 621678
+    "size": 625791
    },
    {
-    "name": "FLEX_FAMILY_BLUES.pdf",
-    "size": 530205
+    "name": "FLEX_FAMILY_BLUES - GAS.pdf",
+    "size": 509762
    },
    {
-    "name": "FLEX_FAMILY_COUNTRY.pdf",
-    "size": 529861
+    "name": "FLEX_FAMILY_BLUES - LUCE.pdf",
+    "size": 530250
    },
    {
-    "name": "FLEX_FAMILY_JAZZ (2).pdf",
-    "size": 509479
+    "name": "FLEX_FAMILY_COUNTRY - LUCE.pdf",
+    "size": 529915
    },
    {
-    "name": "FLEX_FAMILY_JAZZ.pdf",
-    "size": 530277
+    "name": "FLEX_FAMILY_JAZZ - GAS.pdf",
+    "size": 509484
    },
    {
-    "name": "FLEX_FAMILY_NEW_AGE.pdf",
-    "size": 529925
+    "name": "FLEX_FAMILY_JAZZ - LUCE.pdf",
+    "size": 530324
    },
    {
-    "name": "FLEX_FAMILY_POP (2).pdf",
+    "name": "FLEX_FAMILY_NEW_AGE - GAS.pdf",
+    "size": 509482
+   },
+   {
+    "name": "FLEX_FAMILY_NEW_AGE - LUCE.pdf",
+    "size": 529954
+   },
+   {
+    "name": "FLEX_FAMILY_POP - GAS.pdf",
+    "size": 509400
+   },
+   {
+    "name": "FLEX_FAMILY_POP - LUCE.pdf",
+    "size": 530233
+   },
+   {
+    "name": "FLEX_FAMILY_RAP - GAS.pdf",
     "size": 509398
    },
    {
-    "name": "FLEX_FAMILY_POP.pdf",
-    "size": 530182
+    "name": "FLEX_FAMILY_RAP - LUCE.pdf",
+    "size": 530235
    },
    {
-    "name": "FLEX_FAMILY_RAP (2).pdf",
-    "size": 509397
-   },
-   {
-    "name": "FLEX_FAMILY_RAP.pdf",
-    "size": 530184
-   },
-   {
-    "name": "FLEX_FAMILY_ROCK (2).pdf",
+    "name": "FLEX_FAMILY_ROCK - GAS.pdf",
     "size": 509742
    },
    {
-    "name": "FLEX_FAMILY_ROCK.pdf",
-    "size": 530492
+    "name": "FLEX_FAMILY_ROCK - LUCE.pdf",
+    "size": 530540
    },
    {
-    "name": "FLEX_FAMILY_SEMPRE_ZERO_L.pdf",
-    "size": 530468
+    "name": "FLEX_FAMILY_SEMPRE_ZERO_L - GAS.pdf",
+    "size": 510121
    },
    {
-    "name": "FLEX_FAMILY_SEMPRE_ZERO_M (2).pdf",
+    "name": "FLEX_FAMILY_SEMPRE_ZERO_L - LUCE.pdf",
+    "size": 530520
+   },
+   {
+    "name": "FLEX_FAMILY_SEMPRE_ZERO_L_CLIMA_CARE - GAS.pdf",
+    "size": 516563
+   },
+   {
+    "name": "FLEX_FAMILY_SEMPRE_ZERO_L_CLIMA_CARE - LUCE.pdf",
+    "size": 536293
+   },
+   {
+    "name": "FLEX_FAMILY_SEMPRE_ZERO_M - GAS.pdf",
+    "size": 510134
+   },
+   {
+    "name": "FLEX_FAMILY_SEMPRE_ZERO_M - LUCE.pdf",
+    "size": 530522
+   },
+   {
+    "name": "FLEX_FAMILY_SEMPRE_ZERO_M_CLIMA_CARE - GAS.pdf",
+    "size": 516560
+   },
+   {
+    "name": "FLEX_FAMILY_SEMPRE_ZERO_M_CLIMA_CARE - LUCE.pdf",
+    "size": 536658
+   },
+   {
+    "name": "FLEX_FAMILY_SEMPRE_ZERO_S - GAS.pdf",
+    "size": 510119
+   },
+   {
+    "name": "FLEX_FAMILY_SEMPRE_ZERO_S - LUCE.pdf",
+    "size": 530529
+   },
+   {
+    "name": "FLEX_FAMILY_SEMPRE_ZERO_XS - GAS.pdf",
     "size": 510130
    },
    {
-    "name": "FLEX_FAMILY_SEMPRE_ZERO_M.pdf",
-    "size": 530474
+    "name": "FLEX_FAMILY_SEMPRE_ZERO_XS - LUCE.pdf",
+    "size": 530884
    },
    {
-    "name": "FLEX_FAMILY_SEMPRE_ZERO_S (2).pdf",
-    "size": 510120
-   },
-   {
-    "name": "FLEX_FAMILY_SEMPRE_ZERO_S.pdf",
-    "size": 530469
-   },
-   {
-    "name": "FLEX_FAMILY_SEMPRE_ZERO_XS.pdf",
-    "size": 530832
-   },
-   {
-    "name": "FLEX_FAMILY_SOUL.pdf",
-    "size": 530102
+    "name": "FLEX_FAMILY_SOUL - LUCE.pdf",
+    "size": 530151
    },
    {
     "name": "LISTINO PRATICHE 2026.pdf",
     "size": 143493
-   },
-   {
-    "name": "PIANETA_BLU_FLEX (2).pdf",
-    "size": 502101
-   },
-   {
-    "name": "PIANETA_BLU_FLEX.pdf",
-    "size": 520924
    }
   ],
   "documenti/duferco/modulistica": [
@@ -2992,120 +3164,80 @@
   ],
   "documenti/enel-tablet/cte/business": [
    {
-    "name": "20260914_Panoramica_Portafoglio_Micro_Small_Business_16.09-01.10_V2.pdf",
-    "size": 414825
+    "name": "Enel Flex Business Gas_26WR16CQ_Consultazione_ML_KitSwaBusCteTgif.pdf",
+    "size": 75835
    },
    {
-    "name": "ENEL BUSINESS Ore Happy 12-15_26WR14AO_Consultazione_ML_KitSwaBusCteSeixt.pdf",
-    "size": 81885
+    "name": "Enel Flex Business Start Gas_26WR16CT_Consultazione_ML_KitSwaBusCteTgif.pdf",
+    "size": 76307
    },
    {
-    "name": "Enel Flex Business Gas_26WR14AI_Consultazione_ML_KitSwaBusCteTgif.pdf",
-    "size": 75788
+    "name": "Enel Flex Business Start Gas_26WR16CT_Vendita_ML_KitSwaBusCteTgif.pdf",
+    "size": 90287
    },
    {
-    "name": "Enel Flex Business Start Gas_26WR12AN_Consultazione_ML_KitSwaBusCteTgif.pdf",
-    "size": 76309
+    "name": "Enel_Business_Luce_26WR16GC_Vendita_ML_KitSwaBusCteSo.pdf",
+    "size": 91108
    },
    {
-    "name": "Enel Flex Business Start Gas_26WR14AI_Consultazione_ML_KitSwaBusCteTgif.pdf",
-    "size": 76363
+    "name": "ENEL_BUSINESS_Ore_ Happy_12-15_26WR15N_Consultazione_ML_KitSwaBusCteSeixt.pdf",
+    "size": 81979
    },
    {
-    "name": "Enel Flex Business Start Gas_26WR14AI_Vendita_ML_KitSwaBusCteTgif.pdf",
-    "size": 90341
+    "name": "Enel_Business_Super_Luce_26WR15N_Consultazione_ML_KitSwaBusCteSov.pdf",
+    "size": 77603
    },
    {
-    "name": "Enel Flex Control Business Gas_26WR14BA_Consultazione_ML_KitSwaBusCteTgif.pdf",
-    "size": 101845
+    "name": "Enel_Condominio_Gas_26WR16AS_Consultazione_ML_KitSwaBusCteGib.pdf",
+    "size": 74655
    },
    {
-    "name": "Enel Flex Control Business Gas_26WR14BA_Vendita_ML_KitSwaBusCteTgif.pdf",
-    "size": 137272
+    "name": "Enel_Condominio_Luce_26WR15AB_Consultazione_ML_KitSwaBusCteGl.pdf",
+    "size": 78202
    },
    {
-    "name": "Enel_Condominio_Gas_26WR14AT_Consultazione_ML_KitSwaBusCteGib.pdf",
-    "size": 92054
+    "name": "Enel_Fix_Business_Gas_26WR16BA_Consultazione_ML_KitSwaBusCteGig.pdf",
+    "size": 75156
    },
    {
-    "name": "Enel_Condominio_Luce_26WR14AN_Consultazione_ML_KitSwaBusCteGl.pdf",
-    "size": 78197
+    "name": "Enel_Fix_Business_Luce_26WR16GB_Consultazione_ML_KitSwaBusCteSov.pdf",
+    "size": 77201
    },
    {
-    "name": "Enel_Fix_Business_Gas_26WR14AS_Consultazione_ML_KitSwaBusCteGig.pdf",
-    "size": 75158
+    "name": "Enel_Fix_Business_Start_Gas_26WR16AS_Consultazione_ML_KitSwaBusCteGig.pdf",
+    "size": 73982
    },
    {
-    "name": "Enel_Fix_Business_Luce_26WR13AD_Consultazione_ML_KitSwaBusCteSov.pdf",
-    "size": 76570
-   },
-   {
-    "name": "Enel_Fix_Business_Start_Gas_26WR14AS_Consultazione_ML_KitSwaBusCteGig.pdf",
-    "size": 73986
-   },
-   {
-    "name": "Enel_Fix_Business_Start_Gas_26WR14AS_Vendita_ML_KitSwaBusCteGig.pdf",
+    "name": "Enel_Fix_Business_Start_Gas_26WR16AS_Vendita_ML_KitSwaBusCteGig.pdf",
     "size": 87951
    },
    {
-    "name": "Enel_Fix_Business_Start_Luce_26WR14AO_Consultazione_ML_KitSwaBusCteSo.pdf",
-    "size": 77652
+    "name": "Enel_Fix_Business_Start_Luce_26WR16AY_Consultazione_ML_KitSwaBusCteSo.pdf",
+    "size": 77689
    },
    {
-    "name": "Enel_Fix_Business_Start_Luce_26WR14AO_Vendita_ML_KitSwaBusCteSo.pdf",
-    "size": 91606
+    "name": "Enel_Fix_Business_Start_Luce_26WR16AY_Vendita_ML_KitSwaBusCteSo.pdf",
+    "size": 91642
    },
    {
-    "name": "ENEL_FLEX_BOX_26WR14AM_Vendita_ML_KitSwaBusCteEfif.pdf",
-    "size": 97248
+    "name": "ENEL_FLEX_BOX_26WR16CZ_Consultazione_ML_KitSwaBusCteEfif.pdf",
+    "size": 83218
    },
    {
-    "name": "Enel_Flex_Control_Business_Luce_26WR14AM_Consultazione_ML_KitSwaBusCteEfif.pdf",
-    "size": 81750
+    "name": "ENEL_FLEX_BOX_26WR16CZ_Vendita_ML_KitSwaBusCteEfif.pdf",
+    "size": 97190
    },
    {
-    "name": "Enel_Flex_Control_Business_Luce_26WR14AM_Vendita_ML_KitSwaBusCteEfif.pdf",
-    "size": 95718
+    "name": "EnelFlexBusinessLuce3F_26WR16GE_Consultazione_ML_KitSwaBusCteEfif.pdf",
+    "size": 82785
    },
    {
-    "name": "EnelBusinessLuce_26WR14AO_Vendita_ML_KitSwaBusCteSo.pdf",
-    "size": 91130
+    "name": "EnelFlexBusinessLuce3F_26WR16GE_Vendita_ML_KitSwaBusCteEfif.pdf",
+    "size": 96756
    },
    {
-    "name": "EnelBusinessSuperLuce_26WR14AO_Consultazione_ML_KitSwaBusCteSov.pdf",
-    "size": 77855
-   },
-   {
-    "name": "EnelBusinessSuperLuce_26WR14AO_Vendita_ML_KitSwaBusCteSov.pdf",
-    "size": 91812
-   },
-   {
-    "name": "EnelFlexBusinessLuce3F_26WR12AI_Consultazione_ML_KitSwaBusCteEfif.pdf",
-    "size": 82729
-   },
-   {
-    "name": "EnelFlexBusinessLuce3F_26WR14AM_Consultazione_ML_KitSwaBusCteEfif.pdf",
-    "size": 82894
-   },
-   {
-    "name": "EnelFlexBusinessLuce3F_26WR14AM_Vendita_ML_KitSwaBusCteEfif.pdf",
-    "size": 96864
-   },
-   {
-    "name": "INFO PER OFFERTE RES E MICROBUSINESS.pdf",
-    "size": 174493
-   },
-   {
-    "name": "Offerte Business B2C wave 23ott_12nov.pdf",
-    "size": 425220
-   },
-   {
-    "name": "OFFERTE BUSINESS DAL 16 SETT AL 01 OTTOBRE.pptx",
-    "size": 2144453
-   },
-   {
-    "name": "Panoramica Portafoglio Micro e Small Business 23.10 - 12.11.pdf",
-    "size": 674035
+    "name": "Panoramica Portafoglio Micro e Small Business 01.12 - 16.12 (1).pdf",
+    "size": 608549
    }
   ],
   "documenti/enel-tablet/cte/residenziale": [
@@ -3114,80 +3246,40 @@
     "size": 179697
    },
    {
-    "name": "Enel Ufficio Ore Happy_26WR14AO_Consultazione_ML_KitSwaBusCteSeixt.pdf",
-    "size": 130317
+    "name": "Enel_Flex_Gas_26WR16CP_Consultazione_ML_RedKitSwaResCteElgp.pdf",
+    "size": 121605
    },
    {
-    "name": "Enel_Community_Edition_26WR12BI_Consultazione_ML_RedKitSwaResCteComEn.pdf",
-    "size": 190689
+    "name": "Enel_Flex_Gas_26WR16CP_Vendita_ML_RedKitSwaResCteElgp.pdf",
+    "size": 128388
    },
    {
-    "name": "Enel_Community_Edition_26WR13T_Consultazione_ML_RedKitSwaResCteComEn.pdf",
-    "size": 191190
+    "name": "ENEL_FLEX_GAS_SARDEGNA_26WR16CE_Consultazione_ML_RedKitSwaResCteIndG.pdf",
+    "size": 123539
    },
    {
-    "name": "ENEL_FIX_WOW_GAS_26WR13Z_Consultazione_ML_RedKitSwaResCteElg.pdf",
-    "size": 120346
+    "name": "ENEL_FLEX_LUCE_26WR16CM_Consultazione_ML_RedKitSwaResCteIndPT.pdf",
+    "size": 198011
    },
    {
-    "name": "ENEL_FLASH_SUPER_LUCE_26WR13B_Consultazione_ML_RedKitSwaResCteCl.pdf",
-    "size": 197249
+    "name": "ENEL_FLEX_LUCE_26WR16CM_Vendita_ML_RedKitSwaResCteIndPT.pdf",
+    "size": 204931
    },
    {
-    "name": "ENEL_FLEX_BOX_26WR14AM_Consultazione_ML_KitSwaBusCteEfif.pdf",
-    "size": 83273
+    "name": "Enel_Gas_e_Giga_26WR16AO_Consultazione_ML_RedKitSwaResCteGg.pdf",
+    "size": 129516
    },
    {
-    "name": "Enel_Flex_Control_Gas_26WR12AC_Consultazione_ML_RedKitSwaResCteIndG360.pdf",
-    "size": 121374
+    "name": "Enel_Luce_e_Giga_26WR16WA_Consultazione_ML_RedKitSwaResCteSctb.pdf",
+    "size": 217099
    },
    {
-    "name": "Enel_Flex_Gas_26WR14AC_Consultazione_ML_RedKitSwaResCteElgp.pdf",
-    "size": 120453
+    "name": "Enel_Ufficio_Ore_Happy_26WR15N_Consultazione_ML_KitSwaBusCteSeixt.pdf",
+    "size": 81069
    },
    {
-    "name": "ENEL_FLEX_LUCE_26WR14X_Consultazione_ML_RedKitSwaResCteIndPT.pdf",
-    "size": 196315
-   },
-   {
-    "name": "ENEL_FLEX_LUCE_26WR14X_Vendita_ML_RedKitSwaResCteIndPT.pdf",
-    "size": 203239
-   },
-   {
-    "name": "Enel_Gas_e_Giga_26WR13Z_Consultazione_ML_RedKitSwaResCteGg.pdf",
-    "size": 132243
-   },
-   {
-    "name": "Enel_Gas_e_Giga_26WR14AG_Consultazione_ML_RedKitSwaResCteGg.pdf",
-    "size": 131927
-   },
-   {
-    "name": "Enel_Luce_e_Giga_26WR13T_Consultazione_ML_RedKitSwaResCteSctb.pdf",
-    "size": 206220
-   },
-   {
-    "name": "Enel_Luce_e_Giga_26WR14V_Consultazione_ML_RedKitSwaResCteSctb.pdf",
-    "size": 218481
-   },
-   {
-    "name": "ENEL_UFFICIO_ORE_HAPPY___CTE_Consultazione_v1.pdf",
-    "size": 79950
-   },
-   {
-    "name": "ENEL_WOW_GAS_26WR14AG_Consultazione_ML_RedKitSwaResCteElg.pdf",
-    "size": 123088
-   },
-   {
-    "name": "Enel_WOW_Luce_26WR14V_Consultazione_ML_RedKitSwaResCteEmF.pdf",
-    "size": 197302
-   },
-   {
-    "name": "Offerte Consumer B2C wave 23_ott 12_nov.pdf",
-    "size": 624101
-   },
-   {
-    "name": "Portafoglio Offerte e Prodotti - Wave 16.09 -01.10 (1)_removed.pdf",
-    "size": 403966
+    "name": "Manuale operativo Inserimento Offerte Wow.pdf",
+    "size": 2137121
    },
    {
     "name": "Regolamento-Open-Fiber-la-scelta-che-ti-premia_v5.pdf",
@@ -4397,51 +4489,51 @@
   "documenti/gestori/vivienergia/cte/residenziale": [
    {
     "name": "VIVIfull_gas.pdf",
-    "size": 221744
+    "size": 222496
    },
    {
     "name": "VIVIfull_luce.pdf",
-    "size": 269922
+    "size": 270285
    },
    {
     "name": "VIVIleggero Market Gas.pdf",
-    "size": 221741
+    "size": 222181
    },
    {
     "name": "VIVIleggero market luce.pdf",
-    "size": 269989
+    "size": 270335
    },
    {
     "name": "VIVIprice Gas.pdf",
-    "size": 217560
+    "size": 217770
    },
    {
     "name": "VIVIprice Luce.pdf",
-    "size": 272492
+    "size": 272819
    },
    {
     "name": "VIVIup Basic Gas.pdf",
-    "size": 222644
+    "size": 222850
    },
    {
     "name": "VIVIup Basic Luce.pdf",
-    "size": 269450
+    "size": 269541
    },
    {
     "name": "VIVIup Light Gas.pdf",
-    "size": 222412
+    "size": 222595
    },
    {
     "name": "VIVIup Light Luce.pdf",
-    "size": 269470
+    "size": 269813
    },
    {
     "name": "VIVIup Super Gas.pdf",
-    "size": 222403
+    "size": 222574
    },
    {
     "name": "VIVIup Super Luce.pdf",
-    "size": 269458
+    "size": 269811
    }
   ],
   "documenti/gestori/vivienergia/modulistica": [
@@ -5104,12 +5196,12 @@
   ],
   "documenti/iren/cte/residenziale": [
    {
-    "name": "IREN 10 PER TRE GAS VARIABILE PSV 2023.pdf",
-    "size": 690377
+    "name": "IREN 10 PER TRE GAS VARIABILE NEW.pdf",
+    "size": 557792
    },
    {
-    "name": "IREN 10 PER TRE LUCE VARIABILE.pdf",
-    "size": 627799
+    "name": "IREN 10 PER TRE LUCE VARIABILE NEW.pdf",
+    "size": 628422
    },
    {
     "name": "IREN GAS FACILE FLEX TOP.pdf",
@@ -5960,32 +6052,20 @@
   ],
   "documenti/stream/cte-business": [
    {
-    "name": "EE_COMMUNITY_AU.pdf",
-    "size": 171269
+    "name": "COMMUNITY AU - scadenza 31-12-2026.pdf",
+    "size": 154482
    },
    {
-    "name": "EE_COMPANY_AU.pdf",
-    "size": 171139
+    "name": "COMPANY AU - scadenza 31-12-2026.pdf",
+    "size": 153669
    },
    {
-    "name": "EE_FAMILY AU.pdf",
-    "size": 171144
+    "name": "EE MEDIUM AU - scadenza 31-12-2026.pdf",
+    "size": 153839
    },
    {
-    "name": "EE_MEDIUM AU.pdf",
-    "size": 170688
-   },
-   {
-    "name": "EE_MEDIUM.pdf",
-    "size": 186061
-   },
-   {
-    "name": "EE_SMALL AU.pdf",
-    "size": 171450
-   },
-   {
-    "name": "EE_SMALL.pdf",
-    "size": 186987
+    "name": "FAMILY AU - scadenza 31-12-2026.pdf",
+    "size": 154705
    },
    {
     "name": "GAS_COMMUNITY_AU.pdf",
@@ -6000,10 +6080,6 @@
     "size": 150317
    },
    {
-    "name": "GAS_MEDIUM.pdf",
-    "size": 172542
-   },
-   {
     "name": "GAS_MEDIUM_AU.pdf",
     "size": 149904
    },
@@ -6012,22 +6088,30 @@
     "size": 150628
    },
    {
-    "name": "GAS_SMALL.pdf",
-    "size": 171246
+    "name": "SMALL AU - scadenza 31-12-2026.pdf",
+    "size": 154463
    }
   ],
   "documenti/stream/cte-residenziale": [
    {
-    "name": "EE_COMMUNITY.pdf",
-    "size": 186347
+    "name": "COMPANY - scadenza 31-12-2026.pdf",
+    "size": 201077
    },
    {
-    "name": "EE_COMPANY.pdf",
-    "size": 186484
+    "name": "EE_COMMUNITY - scadenza 31-12-2026.pdf",
+    "size": 200433
    },
    {
-    "name": "EE_FAMILY.pdf",
-    "size": 186473
+    "name": "EE_FAMILY - scadenza 31-12-2026.pdf",
+    "size": 200319
+   },
+   {
+    "name": "EE_MEDIUM - scadenza 31-12-2026.pdf",
+    "size": 200281
+   },
+   {
+    "name": "EE_SMALL_scadenza_31-12-2026.pdf",
+    "size": 175183
    },
    {
     "name": "GAS_COMMUNITY.pdf",
@@ -6040,6 +6124,14 @@
    {
     "name": "GAS_FAMILY.pdf",
     "size": 172028
+   },
+   {
+    "name": "GAS_MEDIUM.pdf",
+    "size": 172542
+   },
+   {
+    "name": "GAS_SMALL.pdf",
+    "size": 171246
    }
   ],
   "documenti/stream/modulistica": [
