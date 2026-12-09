@@ -68,6 +68,31 @@ async function gwdrive() {
         await login(page, { url: "https://gwdrive.it/", utente: segreto("GREENWORLD_USER"), password: segreto("GREENWORLD_PASSWORD") });
         await page.goto("https://gwdrive.it/commercial/files", { waitUntil: "domcontentloaded", timeout: 60000 });
         if (!/Categorie|I Miei File/i.test(await page.content())) { await fotoErrore(page, "gwdrive-login"); throw new Error("LOGIN_GWDRIVE: accesso non riuscito"); }
+        // Elenco completo (GW_FILE = "elenco"): visita tutte le cartelle e annota i file con la data
+        if ((process.env.GW_FILE || "").trim() === "elenco") {
+            const visti = new Set(), coda = [];
+            const leggi = async () => page.evaluate(() => ({
+                dirs: [...document.querySelectorAll("a[href*='/commercial/directory/']")].map((a) => ({ id: (a.href.match(/directory\/(\d+)/) || [])[1], n: a.innerText.trim().replace(/\s+/g, " ").slice(0, 80) })).filter((d) => d.id),
+                files: [...document.querySelectorAll(".file-item")].map((f) => f.innerText.trim().replace(/\s+/g, " ").slice(0, 200)),
+                titolo: (document.querySelector("h1,h2,h3,.breadcrumb") || {}).innerText || "",
+            }));
+            const r0 = await leggi();
+            for (const d of r0.dirs) if (!visti.has(d.id)) { visti.add(d.id); coda.push(d); }
+            const righe = [];
+            while (coda.length && visti.size < 600) {
+                const d = coda.shift();
+                await page.goto(`https://gwdrive.it/commercial/directory/${d.id}`, { waitUntil: "domcontentloaded", timeout: 60000 });
+                await page.waitForTimeout(800);
+                const r = await leggi();
+                righe.push(`## ${d.id} ${d.n} | ${r.titolo.replace(/\s+/g, " ").slice(0, 120)}`);
+                for (const f of r.files) righe.push(`   ${f}`);
+                for (const x of r.dirs) if (!visti.has(x.id)) { visti.add(x.id); coda.push(x); }
+            }
+            fs.mkdirSync(path.join(USCITA, "gwdrive"), { recursive: true });
+            fs.writeFileSync(path.join(USCITA, "gwdrive", "elenco-gw.txt"), righe.join("\n") + "\n");
+            elenco.push(`elenco-gw.txt, ${visti.size} cartelle`);
+            return elenco;
+        }
         const lista = JSON.parse(process.env.GW_FILE || "[]");
         for (const { dir, cerca } of lista) {
             await page.goto(`https://gwdrive.it/commercial/directory/${dir}`, { waitUntil: "domcontentloaded", timeout: 60000 });
