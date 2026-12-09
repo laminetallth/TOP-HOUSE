@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-09",
  "file": {
   "documenti/a2a/cte/business/A2A Start Pro Gas.pdf": {
    "scade": "2026-12-09",
@@ -4481,51 +4481,107 @@
     }
    ]
   },
-  "documenti/enel-corporate/cte/business/ENEL_FLEX_BUSINESS_GAS-AC___CTE_(AG_BUS)_v22.pdf": {
-   "scade": "2026-10-22",
-   "testo": "Valida per adesioni entro il 22/10/2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "gas",
-     "spread": 0.16,
-     "testo_spread": "Parametro α = 0,1600€/Smc"
-    }
-   ],
-   "ccv": 180.0,
-   "testo_ccv": "Corrispettivo annuo CCV gas 180€/PDR/anno"
-  },
-  "documenti/enel-corporate/cte/business/ENEL_FLEX_BUSINESS_LUCE-AC___CTE_(AG_BUS)_v29.pdf": {
-   "scade": "2026-10-22",
-   "testo": "Valida per adesioni entro il 22/10/2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "luce",
-     "spread": 0.02226,
-     "testo_spread": "Parametro α = 0,02226 €/kWh"
-    }
-   ],
-   "ccv": 156.0,
-   "testo_ccv": "Corrispettivo annuo CCV luce 156€/POD/anno"
-  },
-  "documenti/enel-corporate/cte/business/EnelFidelity24Pmi_26WB6_A_Vendita_ML_KitSwaBusCteSeif.pdf": {
-   "scade": "2026-12-08",
-   "testo": "Valida per adesioni dal 24/11/2026 al 08/12/2026",
+  "documenti/enel-corporate/cte/business/EnelFidelity24CorporateMT_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf": {
+   "scade": "2026-12-21",
+   "testo": "Valida per adesioni dal 09/12/2026 al 21/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.2123,
-     "testo": "monorari PFi = 0,21230 Euro/kWh"
+     "prezzo": 0.198,
+     "testo": "monorari PFi = 0,19800 Euro/kWh"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "Corrispettivo annuo CCV Luce 180 Euro/POD/anno"
+  },
+  "documenti/enel-corporate/cte/business/EnelFidelity24ImpresaMT_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf": {
+   "scade": "2026-12-21",
+   "testo": "Valida per adesioni dal 09/12/2026 al 21/12/2026",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "luce",
+     "prezzo": 0.2013,
+     "testo": "monorari PFi = 0,20130 Euro/kWh"
     }
    ],
    "ccv": 144.0,
    "testo_ccv": "Corrispettivo annuo CCV Luce 144 Euro/POD/anno"
   },
-  "documenti/enel-corporate/cte/business/EnelFidelity36Pmi_26WB6_A_Vendita_ML_KitSwaBusCteSeif.pdf": {
-   "scade": "2026-12-08",
-   "testo": "Valida per adesioni dal 24/11/2026 al 08/12/2026",
+  "documenti/enel-corporate/cte/business/EnelFidelity24Impresa_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf": {
+   "scade": "2026-12-21",
+   "testo": "Valida per adesioni dal 09/12/2026 al 21/12/2026",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "luce",
+     "prezzo": 0.2013,
+     "testo": "monorari PFi = 0,20130 Euro/kWh"
+    }
+   ],
+   "ccv": 144.0,
+   "testo_ccv": "Corrispettivo annuo CCV Luce 144 Euro/POD/anno"
+  },
+  "documenti/enel-corporate/cte/business/EnelFidelity24Pmi_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf": {
+   "scade": "2026-12-21",
+   "testo": "Valida per adesioni dal 09/12/2026 al 21/12/2026",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "luce",
+     "prezzo": 0.2101,
+     "testo": "monorari PFi = 0,21010 Euro/kWh"
+    }
+   ],
+   "ccv": 144.0,
+   "testo_ccv": "Corrispettivo annuo CCV Luce 144 Euro/POD/anno"
+  },
+  "documenti/enel-corporate/cte/business/EnelFidelity36CorporateMT_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf": {
+   "scade": "2026-12-21",
+   "testo": "Valida per adesioni dal 09/12/2026 al 21/12/2026",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "luce",
+     "prezzo": 0.1892,
+     "testo": "monorari PFi = 0,18920 Euro/kWh"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "Corrispettivo annuo CCV Luce 180 Euro/POD/anno"
+  },
+  "documenti/enel-corporate/cte/business/EnelFidelity36ImpresaMT_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf": {
+   "scade": "2026-12-21",
+   "testo": "Valida per adesioni dal 09/12/2026 al 21/12/2026",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "luce",
+     "prezzo": 0.1958,
+     "testo": "monorari PFi = 0,19580 Euro/kWh"
+    }
+   ],
+   "ccv": 144.0,
+   "testo_ccv": "Corrispettivo annuo CCV Luce 144 Euro/POD/anno"
+  },
+  "documenti/enel-corporate/cte/business/EnelFidelity36Impresa_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf": {
+   "scade": "2026-12-21",
+   "testo": "Valida per adesioni dal 09/12/2026 al 21/12/2026",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "luce",
+     "prezzo": 0.1958,
+     "testo": "monorari PFi = 0,19580 Euro/kWh"
+    }
+   ],
+   "ccv": 144.0,
+   "testo_ccv": "Corrispettivo annuo CCV Luce 144 Euro/POD/anno"
+  },
+  "documenti/enel-corporate/cte/business/EnelFidelity36Pmi_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf": {
+   "scade": "2026-12-21",
+   "testo": "Valida per adesioni dal 09/12/2026 al 21/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -4537,9 +4593,20 @@
    "ccv": 144.0,
    "testo_ccv": "Corrispettivo annuo CCV Luce 144 Euro/POD/anno"
   },
-  "documenti/enel-corporate/cte/business/EnelMix_26WB6_A_Vendita_ML_KitSwaBusCteAsi.pdf": {
-   "scade": "2026-12-08",
-   "testo": "Valida per adesioni dal 24/11/2026 al 08/12/2026",
+  "documenti/enel-corporate/cte/business/EnelMixCorporate_26WB6_B_Vendita_ML_KitSwaBusCteAsi.pdf": {
+   "scade": "2026-12-21",
+   "testo": "Valida per adesioni dal 09/12/2026 al 21/12/2026",
+   "prezzi": [
+    {
+     "f": "luce"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "Corrispettivo annuo CCV Luce 180 Euro/POD/anno"
+  },
+  "documenti/enel-corporate/cte/business/EnelMix_26WB6_B_Vendita_ML_KitSwaBusCteAsi.pdf": {
+   "scade": "2026-12-21",
+   "testo": "Valida per adesioni dal 09/12/2026 al 21/12/2026",
    "prezzi": [
     {
      "f": "luce"
@@ -4679,23 +4746,37 @@
    "ccv": 192.0,
    "testo_ccv": "Corrispettivo annuo CCV Luce 192 Euro/POD/anno"
   },
-  "documenti/enel-corporate/cte/business/SoluzioneEnergiaImpresaGreen3F_26WB6_A_Vendita_ML_KitSwaBusCteSeif.pdf": {
-   "scade": "2026-12-08",
-   "testo": "Valida per adesioni dal 24/11/2026 al 08/12/2026",
+  "documenti/enel-corporate/cte/business/SoluzioneEnergiaImpresa3F_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf": {
+   "scade": "2026-12-21",
+   "testo": "Valida per adesioni dal 09/12/2026 al 21/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.2288,
-     "testo": "monorari PFi = 0,22880 Euro/kWh"
+     "prezzo": 0.2222,
+     "testo": "monorari PFi = 0,22220 Euro/kWh"
     }
    ],
    "ccv": 144.0,
    "testo_ccv": "Corrispettivo annuo CCV Luce 144 Euro/POD/anno"
   },
-  "documenti/enel-corporate/cte/business/SoluzioneEnergiaImpresaPmiGreen_26WB6_A_Vendita_ML_KitSwaBusCteSeif.pdf": {
-   "scade": "2026-12-08",
-   "testo": "Valida per adesioni dal 24/11/2026 al 08/12/2026",
+  "documenti/enel-corporate/cte/business/SoluzioneEnergiaImpresaGreen3F_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf": {
+   "scade": "2026-12-21",
+   "testo": "Valida per adesioni dal 09/12/2026 al 21/12/2026",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "luce",
+     "prezzo": 0.2244,
+     "testo": "monorari PFi = 0,22440 Euro/kWh"
+    }
+   ],
+   "ccv": 144.0,
+   "testo_ccv": "Corrispettivo annuo CCV Luce 144 Euro/POD/anno"
+  },
+  "documenti/enel-corporate/cte/business/SoluzioneEnergiaImpresaPmiGreen_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf": {
+   "scade": "2026-12-21",
+   "testo": "Valida per adesioni dal 09/12/2026 al 21/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -4707,9 +4788,9 @@
    "ccv": 144.0,
    "testo_ccv": "Corrispettivo annuo CCV Luce 144 Euro/POD/anno"
   },
-  "documenti/enel-corporate/cte/business/SoluzioneEnergiaImpresaPmi_26WB6_A_Vendita_ML_KitSwaBusCteSeif.pdf": {
-   "scade": "2026-12-08",
-   "testo": "Valida per adesioni dal 24/11/2026 al 08/12/2026",
+  "documenti/enel-corporate/cte/business/SoluzioneEnergiaImpresaPmi_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf": {
+   "scade": "2026-12-21",
+   "testo": "Valida per adesioni dal 09/12/2026 al 21/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -4721,29 +4802,57 @@
    "ccv": 144.0,
    "testo_ccv": "Corrispettivo annuo CCV Luce 144 Euro/POD/anno"
   },
-  "documenti/enel-corporate/cte/business/SoluzioneGasCorporateAC_26WB6_A_Vendita_ML_KitSwaBusCteSgid.pdf": {
-   "scade": "2026-12-08",
-   "testo": "Valida per adesioni dal 24/11/2026 al 08/12/2026",
+  "documenti/enel-corporate/cte/business/SoluzioneEnergiaImpresaSuper3F_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf": {
+   "scade": "2026-12-21",
+   "testo": "Valida per adesioni dal 09/12/2026 al 21/12/2026",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "luce",
+     "prezzo": 0.2178,
+     "testo": "monorari PFi = 0,21780 Euro/kWh"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "Corrispettivo annuo CCV Luce 180 Euro/POD/anno"
+  },
+  "documenti/enel-corporate/cte/business/SoluzioneEnergiaImpresaSuperGreen3F_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf": {
+   "scade": "2026-12-21",
+   "testo": "Valida per adesioni dal 09/12/2026 al 21/12/2026",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "luce",
+     "prezzo": 0.22,
+     "testo": "monorari PFi = 0,22000 Euro/kWh"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "Corrispettivo annuo CCV Luce 180 Euro/POD/anno"
+  },
+  "documenti/enel-corporate/cte/business/SoluzioneGasCorporateAC_26WB6_B_Vendita_ML_KitSwaBusCteSgid.pdf": {
+   "scade": "2026-12-21",
+   "testo": "Valida per adesioni dal 09/12/2026 al 21/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.89,
-     "testo": "Componente materia prima gas 0,8900 Euro/Smc"
+     "prezzo": 0.85,
+     "testo": "Componente materia prima gas 0,8500 Euro/Smc"
     }
    ],
    "ccv": 180.0,
    "testo_ccv": "Corrispettivo annuo CCV Gas 180 Euro/anno"
   },
-  "documenti/enel-corporate/cte/business/SoluzioneGasImpresaAC_26WB6_A_Vendita_ML_KitSwaBusCteSgid.pdf": {
-   "scade": "2026-12-08",
-   "testo": "Valida per adesioni dal 24/11/2026 al 08/12/2026",
+  "documenti/enel-corporate/cte/business/SoluzioneGasImpresaAC_26WB6_B_Vendita_ML_KitSwaBusCteSgid.pdf": {
+   "scade": "2026-12-21",
+   "testo": "Valida per adesioni dal 09/12/2026 al 21/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.92,
-     "testo": "Componente materia prima gas 0,9200 Euro/Smc"
+     "prezzo": 0.88,
+     "testo": "Componente materia prima gas 0,8800 Euro/Smc"
     }
    ],
    "ccv": 180.0,
