@@ -5856,49 +5856,51 @@
    "ccv": 156.0,
    "testo_ccv": "Quota fissa 156 €/POD/anno"
   },
-  "documenti/enel-tablet/cte/business/20260914_Panoramica_Portafoglio_Micro_Small_Business_16.09-01.10_V2.pdf": {
-   "prezzi": [
-    {
-     "f": "luce"
-    },
-    {
-     "f": "gas"
-    }
-   ],
-   "ccv": 192.0,
-   "testo_ccv": "CCV 16 €/mese"
-  },
-  "documenti/enel-tablet/cte/business/ENEL BUSINESS Ore Happy 12-15_26WR14AO_Consultazione_ML_KitSwaBusCteSeixt.pdf": {
-   "scade": "2026-11-12",
-   "testo": "Valida per adesioni entro il 12/11/2026",
+  "documenti/enel-tablet/cte/business/ENEL_BUSINESS_Ore_ Happy_12-15_26WR15N_Consultazione_ML_KitSwaBusCteSeixt.pdf": {
+   "scade": "2026-11-30",
+   "testo": "Valida per adesioni entro il 30/11/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.209,
-     "testo": "Componente energia 0,20900 €/kWh"
+     "prezzo": 0.234,
+     "testo": "Componente energia 0,23400 €/kWh"
     }
    ],
    "ccv": 192.0,
    "testo_ccv": "Corrispettivo annuo CCV luce 192€/POD/anno"
   },
-  "documenti/enel-tablet/cte/business/ENEL_FLEX_BOX_26WR14AM_Vendita_ML_KitSwaBusCteEfif.pdf": {
-   "scade": "2026-12-03",
-   "testo": "Valida per adesioni entro il 03/12/2026",
+  "documenti/enel-tablet/cte/business/ENEL_FLEX_BOX_26WR16CZ_Consultazione_ML_KitSwaBusCteEfif.pdf": {
+   "scade": "2027-01-11",
+   "testo": "Valida per adesioni entro il 11/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
      "f": "luce",
-     "spread": 0.041,
-     "testo_spread": "Parametro α = 0,04100 €/kWh"
+     "spread": 0.045,
+     "testo_spread": "Parametro α = 0,04500 €/kWh"
     }
    ],
    "ccv": 72.0,
    "testo_ccv": "Corrispettivo annuo CCV luce 72€/POD/anno"
   },
-  "documenti/enel-tablet/cte/business/Enel Flex Business Gas_26WR14AI_Consultazione_ML_KitSwaBusCteTgif.pdf": {
-   "scade": "2026-12-03",
-   "testo": "Valida per adesioni entro il 03/12/2026",
+  "documenti/enel-tablet/cte/business/ENEL_FLEX_BOX_26WR16CZ_Vendita_ML_KitSwaBusCteEfif.pdf": {
+   "scade": "2027-01-11",
+   "testo": "Valida per adesioni entro il 11/01/2027",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.045,
+     "testo_spread": "Parametro α = 0,04500 €/kWh"
+    }
+   ],
+   "ccv": 72.0,
+   "testo_ccv": "Corrispettivo annuo CCV luce 72€/POD/anno"
+  },
+  "documenti/enel-tablet/cte/business/Enel Flex Business Gas_26WR16CQ_Consultazione_ML_KitSwaBusCteTgif.pdf": {
+   "scade": "2027-01-11",
+   "testo": "Valida per adesioni entro il 11/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -5910,9 +5912,9 @@
    "ccv": 180.0,
    "testo_ccv": "Corrispettivo annuo CCV gas 180€/PDR/anno"
   },
-  "documenti/enel-tablet/cte/business/Enel Flex Business Start Gas_26WR12AN_Consultazione_ML_KitSwaBusCteTgif.pdf": {
-   "scade": "2026-10-22",
-   "testo": "Valida per adesioni entro il 22/10/2026",
+  "documenti/enel-tablet/cte/business/Enel Flex Business Start Gas_26WR16CT_Consultazione_ML_KitSwaBusCteTgif.pdf": {
+   "scade": "2027-01-11",
+   "testo": "Valida per adesioni entro il 11/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -5924,9 +5926,9 @@
    "ccv": 180.0,
    "testo_ccv": "Corrispettivo annuo CCV gas 180€/PDR/anno"
   },
-  "documenti/enel-tablet/cte/business/Enel Flex Business Start Gas_26WR14AI_Consultazione_ML_KitSwaBusCteTgif.pdf": {
-   "scade": "2026-12-03",
-   "testo": "Valida per adesioni entro il 03/12/2026",
+  "documenti/enel-tablet/cte/business/Enel Flex Business Start Gas_26WR16CT_Vendita_ML_KitSwaBusCteTgif.pdf": {
+   "scade": "2027-01-11",
+   "testo": "Valida per adesioni entro il 11/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -5938,135 +5940,65 @@
    "ccv": 180.0,
    "testo_ccv": "Corrispettivo annuo CCV gas 180€/PDR/anno"
   },
-  "documenti/enel-tablet/cte/business/Enel Flex Business Start Gas_26WR14AI_Vendita_ML_KitSwaBusCteTgif.pdf": {
-   "scade": "2026-12-03",
-   "testo": "Valida per adesioni entro il 03/12/2026",
+  "documenti/enel-tablet/cte/business/EnelFlexBusinessLuce3F_26WR16GE_Consultazione_ML_KitSwaBusCteEfif.pdf": {
+   "scade": "2027-01-11",
+   "testo": "Valida per adesioni entro il 11/01/2027",
    "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "gas",
-     "spread": 0.185,
-     "testo_spread": "Parametro α = 0,1850€/Smc"
-    }
-   ],
-   "ccv": 180.0,
-   "testo_ccv": "Corrispettivo annuo CCV gas 180€/PDR/anno"
-  },
-  "documenti/enel-tablet/cte/business/Enel Flex Control Business Gas_26WR14BA_Consultazione_ML_KitSwaBusCteTgif.pdf": {
-   "scade": "2026-11-12",
-   "testo": "Valida per adesioni entro il 12/11/2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "gas",
-     "spread": 0.38,
-     "testo_spread": "Parametro α = 0,3800€/Smc"
-    }
-   ],
-   "ccv": 444.0,
-   "testo_ccv": "Corrispettivo annuo CCV gas 444€/PDR/anno"
-  },
-  "documenti/enel-tablet/cte/business/Enel Flex Control Business Gas_26WR14BA_Vendita_ML_KitSwaBusCteTgif.pdf": {
-   "scade": "2026-11-12",
-   "testo": "Valida per adesioni entro il 12/11/2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "gas",
-     "spread": 0.38,
-     "testo_spread": "Parametro α = 0,3800€/Smc"
-    }
-   ],
-   "ccv": 444.0,
-   "testo_ccv": "Corrispettivo annuo CCV gas 444€/PDR/anno"
-  },
-  "documenti/enel-tablet/cte/business/EnelBusinessLuce_26WR14AO_Vendita_ML_KitSwaBusCteSo.pdf": {
-   "scade": "2026-11-12",
-   "testo": "Valida per adesioni entro il 12/11/2026",
-   "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.209,
-     "testo": "Componente energia 0,20900 €/kWh"
-    }
-   ],
-   "ccv": 180.0,
-   "testo_ccv": "Corrispettivo annuo CCV luce 180€/POD/anno"
-  },
-  "documenti/enel-tablet/cte/business/EnelBusinessSuperLuce_26WR14AO_Consultazione_ML_KitSwaBusCteSov.pdf": {
-   "scade": "2026-11-12",
-   "testo": "Valida per adesioni entro il 12/11/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "luce",
-     "prezzo": 0.1998,
-     "testo": "Componente energia 0,19980 €/kWh"
+     "spread": 0.02226,
+     "testo_spread": "Parametro α = 0,02226 €/kWh"
     }
    ],
    "ccv": 192.0,
    "testo_ccv": "Corrispettivo annuo CCV luce 192€/POD/anno"
   },
-  "documenti/enel-tablet/cte/business/EnelBusinessSuperLuce_26WR14AO_Vendita_ML_KitSwaBusCteSov.pdf": {
-   "scade": "2026-11-12",
-   "testo": "Valida per adesioni entro il 12/11/2026",
-   "tipo": "fisso",
+  "documenti/enel-tablet/cte/business/EnelFlexBusinessLuce3F_26WR16GE_Vendita_ML_KitSwaBusCteEfif.pdf": {
+   "scade": "2027-01-11",
+   "testo": "Valida per adesioni entro il 11/01/2027",
+   "tipo": "variabile",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.1998,
-     "testo": "Componente energia 0,19980 €/kWh"
+     "spread": 0.02226,
+     "testo_spread": "Parametro α = 0,02226 €/kWh"
     }
    ],
    "ccv": 192.0,
    "testo_ccv": "Corrispettivo annuo CCV luce 192€/POD/anno"
   },
-  "documenti/enel-tablet/cte/business/EnelFlexBusinessLuce3F_26WR12AI_Consultazione_ML_KitSwaBusCteEfif.pdf": {
-   "scade": "2026-10-22",
-   "testo": "Valida per adesioni entro il 22/10/2026",
-   "tipo": "variabile",
+  "documenti/enel-tablet/cte/business/Enel_Business_Luce_26WR16GC_Vendita_ML_KitSwaBusCteSo.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Valida per adesioni entro il 16/12/2026",
+   "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "spread": 0.02226,
-     "testo_spread": "Parametro α = 0,02226 €/kWh"
+     "prezzo": 0.239,
+     "testo": "Componente energia 0,23900 €/kWh"
     }
    ],
-   "ccv": 156.0,
-   "testo_ccv": "Corrispettivo annuo CCV luce 156€/POD/anno"
+   "ccv": 192.0,
+   "testo_ccv": "Corrispettivo annuo CCV luce 192€/POD/anno"
   },
-  "documenti/enel-tablet/cte/business/EnelFlexBusinessLuce3F_26WR14AM_Consultazione_ML_KitSwaBusCteEfif.pdf": {
-   "scade": "2026-12-03",
-   "testo": "Valida per adesioni entro il 03/12/2026",
-   "tipo": "variabile",
+  "documenti/enel-tablet/cte/business/Enel_Business_Super_Luce_26WR15N_Consultazione_ML_KitSwaBusCteSov.pdf": {
+   "scade": "2026-11-30",
+   "testo": "Valida per adesioni entro il 30/11/2026",
+   "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "spread": 0.02226,
-     "testo_spread": "Parametro α = 0,02226 €/kWh"
+     "prezzo": 0.2196,
+     "testo": "Componente energia 0,21960 €/kWh"
     }
    ],
-   "ccv": 156.0,
-   "testo_ccv": "Corrispettivo annuo CCV luce 156€/POD/anno"
+   "ccv": 192.0,
+   "testo_ccv": "Corrispettivo annuo CCV luce 192€/POD/anno"
   },
-  "documenti/enel-tablet/cte/business/EnelFlexBusinessLuce3F_26WR14AM_Vendita_ML_KitSwaBusCteEfif.pdf": {
-   "scade": "2026-12-03",
-   "testo": "Valida per adesioni entro il 03/12/2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "luce",
-     "spread": 0.02226,
-     "testo_spread": "Parametro α = 0,02226 €/kWh"
-    }
-   ],
-   "ccv": 156.0,
-   "testo_ccv": "Corrispettivo annuo CCV luce 156€/POD/anno"
-  },
-  "documenti/enel-tablet/cte/business/Enel_Condominio_Gas_26WR14AT_Consultazione_ML_KitSwaBusCteGib.pdf": {
-   "scade": "2026-11-12",
-   "testo": "Valida per adesioni entro il 12/11/2026",
+  "documenti/enel-tablet/cte/business/Enel_Condominio_Gas_26WR16AS_Consultazione_ML_KitSwaBusCteGib.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Valida per adesioni entro il 16/12/2026",
    "prezzi": [
     {
      "f": "gas"
@@ -6075,151 +6007,105 @@
    "ccv": 300.0,
    "testo_ccv": "Corrispettivo annuo CCV gas 300€/PDR/anno"
   },
-  "documenti/enel-tablet/cte/business/Enel_Condominio_Luce_26WR14AN_Consultazione_ML_KitSwaBusCteGl.pdf": {
-   "scade": "2026-11-12",
-   "testo": "Valida per adesioni entro il 12/11/2026",
+  "documenti/enel-tablet/cte/business/Enel_Condominio_Luce_26WR15AB_Consultazione_ML_KitSwaBusCteGl.pdf": {
+   "scade": "2026-11-30",
+   "testo": "Valida per adesioni entro il 30/11/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.222,
-     "testo": "Componente energia 0,22200 €/kWh"
+     "prezzo": 0.244,
+     "testo": "Componente energia 0,24400 €/kWh"
     }
    ],
    "ccv": 144.0,
    "testo_ccv": "Corrispettivo annuo CCV luce 144€/POD/anno"
   },
-  "documenti/enel-tablet/cte/business/Enel_Fix_Business_Gas_26WR14AS_Consultazione_ML_KitSwaBusCteGig.pdf": {
-   "scade": "2026-11-12",
-   "testo": "Valida per adesioni entro il 12/11/2026",
+  "documenti/enel-tablet/cte/business/Enel_Fix_Business_Gas_26WR16BA_Consultazione_ML_KitSwaBusCteGig.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Valida per adesioni entro il 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.98,
-     "testo": "Componente materia prima gas 0,9800€/Smc"
+     "prezzo": 1.09,
+     "testo": "Componente materia prima gas 1,0900€/Smc"
     }
    ],
    "ccv": 180.0,
    "testo_ccv": "Corrispettivo annuo CCV gas 180€/PDR/anno"
   },
-  "documenti/enel-tablet/cte/business/Enel_Fix_Business_Luce_26WR13AD_Consultazione_ML_KitSwaBusCteSov.pdf": {
-   "scade": "2026-10-22",
-   "testo": "Valida per adesioni entro il 22/10/2026",
+  "documenti/enel-tablet/cte/business/Enel_Fix_Business_Luce_26WR16GB_Consultazione_ML_KitSwaBusCteSov.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Valida per adesioni entro il 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.196,
-     "testo": "Componente energia 0,19600 €/kWh"
-    }
-   ],
-   "ccv": 180.0,
-   "testo_ccv": "Corrispettivo annuo CCV luce 180€/POD/anno"
-  },
-  "documenti/enel-tablet/cte/business/Enel_Fix_Business_Start_Gas_26WR14AS_Consultazione_ML_KitSwaBusCteGig.pdf": {
-   "scade": "2026-11-12",
-   "testo": "Valida per adesioni entro il 12/11/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "gas",
-     "prezzo": 0.98,
-     "testo": "Componente materia prima gas 0,9800€/Smc"
-    }
-   ],
-   "ccv": 180.0,
-   "testo_ccv": "Corrispettivo annuo CCV gas 180€/PDR/anno"
-  },
-  "documenti/enel-tablet/cte/business/Enel_Fix_Business_Start_Gas_26WR14AS_Vendita_ML_KitSwaBusCteGig.pdf": {
-   "scade": "2026-11-12",
-   "testo": "Valida per adesioni entro il 12/11/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "gas",
-     "prezzo": 0.98,
-     "testo": "Componente materia prima gas 0,9800€/Smc"
-    }
-   ],
-   "ccv": 180.0,
-   "testo_ccv": "Corrispettivo annuo CCV gas 180€/PDR/anno"
-  },
-  "documenti/enel-tablet/cte/business/Enel_Fix_Business_Start_Luce_26WR14AO_Consultazione_ML_KitSwaBusCteSo.pdf": {
-   "scade": "2026-11-12",
-   "testo": "Valida per adesioni entro il 12/11/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "luce",
-     "prezzo": 0.222,
-     "testo": "Componente energia 0,22200 €/kWh"
+     "prezzo": 0.239,
+     "testo": "Componente energia 0,23900 €/kWh"
     }
    ],
    "ccv": 192.0,
    "testo_ccv": "Corrispettivo annuo CCV luce 192€/POD/anno"
   },
-  "documenti/enel-tablet/cte/business/Enel_Fix_Business_Start_Luce_26WR14AO_Vendita_ML_KitSwaBusCteSo.pdf": {
-   "scade": "2026-11-12",
-   "testo": "Valida per adesioni entro il 12/11/2026",
+  "documenti/enel-tablet/cte/business/Enel_Fix_Business_Start_Gas_26WR16AS_Consultazione_ML_KitSwaBusCteGig.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Valida per adesioni entro il 16/12/2026",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "gas",
+     "prezzo": 1.09,
+     "testo": "Componente materia prima gas 1,0900€/Smc"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "Corrispettivo annuo CCV gas 180€/PDR/anno"
+  },
+  "documenti/enel-tablet/cte/business/Enel_Fix_Business_Start_Gas_26WR16AS_Vendita_ML_KitSwaBusCteGig.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Valida per adesioni entro il 16/12/2026",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "gas",
+     "prezzo": 1.09,
+     "testo": "Componente materia prima gas 1,0900€/Smc"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "Corrispettivo annuo CCV gas 180€/PDR/anno"
+  },
+  "documenti/enel-tablet/cte/business/Enel_Fix_Business_Start_Luce_26WR16AY_Consultazione_ML_KitSwaBusCteSo.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Valida per adesioni entro il 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.222,
-     "testo": "Componente energia 0,22200 €/kWh"
+     "prezzo": 0.254,
+     "testo": "Componente energia 0,25400 €/kWh"
     }
    ],
    "ccv": 192.0,
    "testo_ccv": "Corrispettivo annuo CCV luce 192€/POD/anno"
   },
-  "documenti/enel-tablet/cte/business/Enel_Flex_Control_Business_Luce_26WR14AM_Consultazione_ML_KitSwaBusCteEfif.pdf": {
-   "scade": "2026-11-12",
-   "testo": "Valida per adesioni entro il 12/11/2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "luce",
-     "spread": 0.029,
-     "testo_spread": "Parametro α = 0,02900 €/kWh"
-    }
-   ],
-   "ccv": 468.0,
-   "testo_ccv": "Corrispettivo annuo CCV luce 468€/POD/anno"
-  },
-  "documenti/enel-tablet/cte/business/Enel_Flex_Control_Business_Luce_26WR14AM_Vendita_ML_KitSwaBusCteEfif.pdf": {
-   "scade": "2026-11-12",
-   "testo": "Valida per adesioni entro il 12/11/2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "luce",
-     "spread": 0.029,
-     "testo_spread": "Parametro α = 0,02900 €/kWh"
-    }
-   ],
-   "ccv": 468.0,
-   "testo_ccv": "Corrispettivo annuo CCV luce 468€/POD/anno"
-  },
-  "documenti/enel-tablet/cte/business/INFO PER OFFERTE RES E MICROBUSINESS.pdf": {
-   "tipo": "fisso"
-  },
-  "documenti/enel-tablet/cte/business/Offerte Business B2C wave 23ott_12nov.pdf": {
+  "documenti/enel-tablet/cte/business/Enel_Fix_Business_Start_Luce_26WR16AY_Vendita_ML_KitSwaBusCteSo.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Valida per adesioni entro il 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.209,
-     "testo": "Prezzo energia: 0,209 €/kWh"
-    },
-    {
-     "f": "gas"
+     "prezzo": 0.254,
+     "testo": "Componente energia 0,25400 €/kWh"
     }
    ],
-   "ccv": 180.0,
-   "testo_ccv": "CCV: 15 € mese"
+   "ccv": 192.0,
+   "testo_ccv": "Corrispettivo annuo CCV luce 192€/POD/anno"
   },
-  "documenti/enel-tablet/cte/business/Panoramica Portafoglio Micro e Small Business 23.10 - 12.11.pdf": {
+  "documenti/enel-tablet/cte/business/Panoramica Portafoglio Micro e Small Business 01.12 - 16.12 (1).pdf": {
    "prezzi": [
     {
      "f": "luce"
@@ -6228,61 +6114,31 @@
      "f": "gas"
     }
    ],
-   "ccv": 192.0,
-   "testo_ccv": "CCV 16 €/mese"
+   "ccv": 144.0,
+   "testo_ccv": "CCV 12 €/mese"
   },
   "documenti/enel-tablet/cte/residenziale/DETTAGLI CTE ENEL ENERGIA.pdf": {
    "scade": "2024-05-27",
    "testo": "Validità Dal 05/04/2024 al 27/05/2024",
    "tipo": "fisso"
   },
-  "documenti/enel-tablet/cte/residenziale/ENEL_FIX_WOW_GAS_26WR13Z_Consultazione_ML_RedKitSwaResCteElg.pdf": {
-   "scade": "2026-10-22",
-   "testo": "Validità per adesioni entro il 22/10/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "gas",
-     "prezzo": 0.69,
-     "testo": "Prezzo Gas 0,6900 €/Smc"
-    }
-   ],
-   "ccv": 156.0,
-   "testo_ccv": "Quota fissa 156 €/PDR/anno"
-  },
-  "documenti/enel-tablet/cte/residenziale/ENEL_FLASH_SUPER_LUCE_26WR13B_Consultazione_ML_RedKitSwaResCteCl.pdf": {
-   "scade": "2026-10-22",
-   "testo": "Validità per adesioni entro il 22/10/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "luce",
-     "prezzo": 0.16779,
-     "testo": "Prezzo Luce 0,16779 €/kWh",
-     "scontato": 0.1594,
-     "testo_sconto": "5% · 1 di 4 72926 ML_RedKitSwaResCteCl Corrispettivi definiti dal venditore Condizioni tecnico economiche Enel Energia - Mercato libero dell'energia Casella Postale "
-    }
-   ],
-   "ccv": 144.0,
-   "testo_ccv": "Quota fissa 144 €/POD/anno"
-  },
-  "documenti/enel-tablet/cte/residenziale/ENEL_FLEX_BOX_26WR14AM_Consultazione_ML_KitSwaBusCteEfif.pdf": {
-   "scade": "2026-12-03",
-   "testo": "Valida per adesioni entro il 03/12/2026",
+  "documenti/enel-tablet/cte/residenziale/ENEL_FLEX_GAS_SARDEGNA_26WR16CE_Consultazione_ML_RedKitSwaResCteIndG.pdf": {
+   "scade": "2027-01-11",
+   "testo": "Validità per adesioni entro il 11/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
-     "f": "luce",
-     "spread": 0.041,
-     "testo_spread": "Parametro α = 0,04100 €/kWh"
+     "f": "gas",
+     "spread": 0.125,
+     "testo_spread": "PSV + α (0,1250 €/Smc"
     }
    ],
-   "ccv": 72.0,
-   "testo_ccv": "Corrispettivo annuo CCV luce 72€/POD/anno"
+   "ccv": 144.0,
+   "testo_ccv": "Quota fissa 144 €/PDR/anno"
   },
-  "documenti/enel-tablet/cte/residenziale/ENEL_FLEX_LUCE_26WR14X_Consultazione_ML_RedKitSwaResCteIndPT.pdf": {
-   "scade": "2026-12-03",
-   "testo": "Validità per adesioni entro il 03/12/2026",
+  "documenti/enel-tablet/cte/residenziale/ENEL_FLEX_LUCE_26WR16CM_Consultazione_ML_RedKitSwaResCteIndPT.pdf": {
+   "scade": "2027-01-11",
+   "testo": "Validità per adesioni entro il 11/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -6294,9 +6150,9 @@
    "ccv": 144.0,
    "testo_ccv": "Quota fissa 144 €/POD/anno"
   },
-  "documenti/enel-tablet/cte/residenziale/ENEL_FLEX_LUCE_26WR14X_Vendita_ML_RedKitSwaResCteIndPT.pdf": {
-   "scade": "2026-12-03",
-   "testo": "Validità per adesioni entro il 03/12/2026",
+  "documenti/enel-tablet/cte/residenziale/ENEL_FLEX_LUCE_26WR16CM_Vendita_ML_RedKitSwaResCteIndPT.pdf": {
+   "scade": "2027-01-11",
+   "testo": "Validità per adesioni entro il 11/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -6308,95 +6164,9 @@
    "ccv": 144.0,
    "testo_ccv": "Quota fissa 144 €/POD/anno"
   },
-  "documenti/enel-tablet/cte/residenziale/ENEL_UFFICIO_ORE_HAPPY___CTE_Consultazione_v1.pdf": {
-   "scade": "2026-10-01",
-   "testo": "Valida per adesioni entro il 01/10/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "luce",
-     "prezzo": 0.21,
-     "testo": "Componente energia 0,21000 €/kWh"
-    }
-   ],
-   "ccv": 192.0,
-   "testo_ccv": "Corrispettivo annuo CCV luce 192€/POD/anno"
-  },
-  "documenti/enel-tablet/cte/residenziale/ENEL_WOW_GAS_26WR14AG_Consultazione_ML_RedKitSwaResCteElg.pdf": {
-   "scade": "2026-11-12",
-   "testo": "Validità per adesioni entro il 12/11/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "gas",
-     "prezzo": 0.8,
-     "testo": "Prezzo Gas 0,8000 €/Smc",
-     "scontato": 0.76,
-     "testo_sconto": "5% · cuiti Visa, MasterCard, Maestro o American Express, è riconosciuto uno sconto pari al 5% del Prezzo Gas pieno di listino (valore dello sconto pari a 0,04000€/Sm"
-    }
-   ],
-   "ccv": 156.0,
-   "testo_ccv": "Quota fissa 156 €/PDR/anno"
-  },
-  "documenti/enel-tablet/cte/residenziale/Enel Ufficio Ore Happy_26WR14AO_Consultazione_ML_KitSwaBusCteSeixt.pdf": {
-   "scade": "2026-11-12",
-   "testo": "Valida per adesioni entro il 12/11/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "luce",
-     "prezzo": 0.222,
-     "testo": "Componente energia 0,22200 €/kWh"
-    }
-   ],
-   "ccv": 192.0,
-   "testo_ccv": "Corrispettivo annuo CCV luce 192€/POD/anno"
-  },
-  "documenti/enel-tablet/cte/residenziale/Enel_Community_Edition_26WR12BI_Consultazione_ML_RedKitSwaResCteComEn.pdf": {
-   "scade": "2026-10-01",
-   "testo": "Validità per adesioni entro il 01/10/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "luce",
-     "prezzo": 0.188,
-     "testo": "Prezzo Luce 0,18800 €/kWh"
-    }
-   ],
-   "ccv": 144.0,
-   "testo_ccv": "Quota fissa 144 €/POD/anno"
-  },
-  "documenti/enel-tablet/cte/residenziale/Enel_Community_Edition_26WR13T_Consultazione_ML_RedKitSwaResCteComEn.pdf": {
-   "scade": "2026-10-22",
-   "testo": "Validità per adesioni entro il 22/10/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "luce",
-     "prezzo": 0.189,
-     "testo": "Prezzo Luce 0,18900 €/kWh"
-    }
-   ],
-   "ccv": 144.0,
-   "testo_ccv": "Quota fissa 144 €/POD/anno"
-  },
-  "documenti/enel-tablet/cte/residenziale/Enel_Flex_Control_Gas_26WR12AC_Consultazione_ML_RedKitSwaResCteIndG360.pdf": {
-   "scade": "2026-10-01",
-   "testo": "Validità per adesioni entro il 01/10/2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "gas",
-     "spread": 0.11,
-     "testo_spread": "PSV + α (0,1100 €/Smc"
-    }
-   ],
-   "ccv": 180.0,
-   "testo_ccv": "Quota fissa 180 €/PDR/anno"
-  },
-  "documenti/enel-tablet/cte/residenziale/Enel_Flex_Gas_26WR14AC_Consultazione_ML_RedKitSwaResCteElgp.pdf": {
-   "scade": "2026-12-03",
-   "testo": "Validità per adesioni entro il 03/12/2026",
+  "documenti/enel-tablet/cte/residenziale/Enel_Flex_Gas_26WR16CP_Consultazione_ML_RedKitSwaResCteElgp.pdf": {
+   "scade": "2027-01-11",
+   "testo": "Validità per adesioni entro il 11/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -6408,116 +6178,65 @@
    "ccv": 144.0,
    "testo_ccv": "Quota fissa 144 €/PDR/anno"
   },
-  "documenti/enel-tablet/cte/residenziale/Enel_Gas_e_Giga_26WR13Z_Consultazione_ML_RedKitSwaResCteGg.pdf": {
-   "scade": "2026-10-22",
-   "testo": "Validità per adesioni entro il 22/10/2026",
+  "documenti/enel-tablet/cte/residenziale/Enel_Flex_Gas_26WR16CP_Vendita_ML_RedKitSwaResCteElgp.pdf": {
+   "scade": "2027-01-11",
+   "testo": "Validità per adesioni entro il 11/01/2027",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas",
+     "spread": 0.15,
+     "testo_spread": "PSV + α: 0,1500€/Smc"
+    }
+   ],
+   "ccv": 144.0,
+   "testo_ccv": "Quota fissa 144 €/PDR/anno"
+  },
+  "documenti/enel-tablet/cte/residenziale/Enel_Gas_e_Giga_26WR16AO_Consultazione_ML_RedKitSwaResCteGg.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità per adesioni entro il 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.8625,
-     "testo": "Prezzo Gas 0,8625 €/Smc",
-     "scontato": 0.69,
-     "testo_sconto": "15% + 5% · 1 di 4 Condizioni tecnico economiche Enel Energia - Mercato libero dell'energia Casella Postale 8080 - 85100 Potenza Sconti e/o Bonus SCONTO DUAL ENEL GAS: scon"
+     "prezzo": 0.9994,
+     "testo": "Prezzo Gas 0,9994 €/Smc",
+     "scontato": 0.84949,
+     "testo_sconto": "10% + 5% · 1 di 4 Condizioni tecnico economiche Enel Energia - Mercato libero dell'energia Casella Postale 8080 - 85100 Potenza SCONTO DUAL ENEL GAS: sconto del 10% sul Pr"
     }
    ],
    "ccv": 156.0,
    "testo_ccv": "Quota fissa 156 €/PDR/anno"
   },
-  "documenti/enel-tablet/cte/residenziale/Enel_Gas_e_Giga_26WR14AG_Consultazione_ML_RedKitSwaResCteGg.pdf": {
-   "scade": "2026-11-12",
-   "testo": "Validità per adesioni entro il 12/11/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "gas",
-     "prezzo": 0.9375,
-     "testo": "Prezzo Gas 0,9375 €/Smc",
-     "scontato": 0.75,
-     "testo_sconto": "15% + 5% · 1 di 4 Condizioni tecnico economiche Enel Energia - Mercato libero dell'energia Casella Postale 8080 - 85100 Potenza SCONTO DUAL ENEL GAS: sconto del 15% sul Pr"
-    }
-   ],
-   "ccv": 156.0,
-   "testo_ccv": "Quota fissa 156 €/PDR/anno"
-  },
-  "documenti/enel-tablet/cte/residenziale/Enel_Luce_e_Giga_26WR13T_Consultazione_ML_RedKitSwaResCteSctb.pdf": {
-   "scade": "2026-10-22",
-   "testo": "Validità per adesioni entro il 22/10/2026",
+  "documenti/enel-tablet/cte/residenziale/Enel_Luce_e_Giga_26WR16WA_Consultazione_ML_RedKitSwaResCteSctb.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità per adesioni entro il 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.211,
-     "testo": "Prezzo Luce 0,21100 €/kWh",
-     "scontato": 0.17935,
-     "testo_sconto": "10% + 5% · 1 di 5 72926 ML_RedKitSwaResCteSctb Corrispettivi definiti dal venditore Condizioni tecnico economiche Enel Energia - Mercato libero dell'energia Casella Postal"
+     "prezzo": 0.24999,
+     "testo": "Prezzo Luce 0,24999 €/kWh",
+     "scontato": 0.21249,
+     "testo_sconto": "10% + 5% · SCONTO DUAL ENEL LUCE: sconto del 10% sul Prezzo Luce (valore dello sconto pari a 0,02499 €/kWh), che determina un Prezzo Luce di 0"
     }
    ],
    "ccv": 156.0,
    "testo_ccv": "Quota fissa 156 €/POD/anno"
   },
-  "documenti/enel-tablet/cte/residenziale/Enel_Luce_e_Giga_26WR14V_Consultazione_ML_RedKitSwaResCteSctb.pdf": {
-   "scade": "2026-11-12",
-   "testo": "Validità per adesioni entro il 12/11/2026",
+  "documenti/enel-tablet/cte/residenziale/Enel_Ufficio_Ore_Happy_26WR15N_Consultazione_ML_KitSwaBusCteSeixt.pdf": {
+   "scade": "2026-11-30",
+   "testo": "Valida per adesioni entro il 30/11/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.2293,
-     "testo": "Prezzo Luce 0,22930 €/kWh",
-     "scontato": 0.1949,
-     "testo_sconto": "10% + 5% · SCONTO DUAL ENEL LUCE: sconto del 10% sul Prezzo Luce (valore dello sconto pari a 0,02293 €/kWh), che determina un Prezzo Luce di 0"
+     "prezzo": 0.244,
+     "testo": "Componente energia 0,24400 €/kWh"
     }
    ],
-   "ccv": 156.0,
-   "testo_ccv": "Quota fissa 156 €/POD/anno"
-  },
-  "documenti/enel-tablet/cte/residenziale/Enel_WOW_Luce_26WR14V_Consultazione_ML_RedKitSwaResCteEmF.pdf": {
-   "scade": "2026-11-12",
-   "testo": "Validità per adesioni entro il 12/11/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "luce",
-     "prezzo": 0.21042,
-     "testo": "Prezzo Luce 0,21042 €/kWh",
-     "scontato": 0.1999,
-     "testo_sconto": "5% · cuiti Visa, MasterCard, Maestro o American Express, è riconosciuto uno sconto pari al 5% del Prezzo Luce pieno di listino (valore dello sconto pari a 0,01052€/k"
-    }
-   ],
-   "ccv": 156.0,
-   "testo_ccv": "Quota fissa 156 €/POD/anno"
-  },
-  "documenti/enel-tablet/cte/residenziale/Offerte Consumer B2C wave 23_ott 12_nov.pdf": {
-   "prezzi": [
-    {
-     "f": "luce"
-    },
-    {
-     "f": "gas"
-    }
-   ],
-   "ccv": 156.0,
-   "testo_ccv": "CCV: 13 € mese",
-   "ccv_scontata": 132.12,
-   "testo_sconto_rid": "GA Fatturazione Mensile SE Già CLIENTE GAS O LO DIVENTA Prezzo : 0,206 €/kWh CCV: 13 € mese Blocco:24 mesi FIX MAINTREAM Prezzo : 0,2293 €/kWh CCV: 13 € mese Bl"
-  },
-  "documenti/enel-tablet/cte/residenziale/Portafoglio Offerte e Prodotti - Wave 16.09 -01.10 (1)_removed.pdf": {
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "luce",
-     "prezzo": 0.166,
-     "testo": "Prezzo LUCE per 2 anni 0,208 0,166 €/kWh"
-    },
-    {
-     "f": "gas",
-     "prezzo": 0.177,
-     "testo": "Prezzo Luce senza addebito diretto pari a 0,208 0,177€/Smc"
-    }
-   ],
-   "ccv": 156.0,
-   "testo_ccv": "Quota Fissa 13 €/mese"
+   "ccv": 192.0,
+   "testo_ccv": "Corrispettivo annuo CCV luce 192€/POD/anno"
   },
   "documenti/enel-tablet/cte/residenziale/Regolamento-Open-Fiber-la-scelta-che-ti-premia_v5.pdf": {
    "scade": "2025-06-30",
