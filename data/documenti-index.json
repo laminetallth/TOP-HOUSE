@@ -2548,28 +2548,48 @@
   ],
   "documenti/enel-corporate/cte/business": [
    {
-    "name": "20261124-RiepilogoCTE-AgCor.xlsx",
-    "size": 31405
+    "name": "20261209-RiepilogoCTE-AgCor.xlsx",
+    "size": 31865
    },
    {
-    "name": "ENEL_FLEX_BUSINESS_GAS-AC___CTE_(AG_BUS)_v22.pdf",
-    "size": 89817
+    "name": "EnelFidelity24CorporateMT_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf",
+    "size": 126707
    },
    {
-    "name": "ENEL_FLEX_BUSINESS_LUCE-AC___CTE_(AG_BUS)_v29.pdf",
-    "size": 96731
+    "name": "EnelFidelity24Impresa_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf",
+    "size": 160386
    },
    {
-    "name": "EnelFidelity24Pmi_26WB6_A_Vendita_ML_KitSwaBusCteSeif.pdf",
-    "size": 130707
+    "name": "EnelFidelity24ImpresaMT_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf",
+    "size": 129692
    },
    {
-    "name": "EnelFidelity36Pmi_26WB6_A_Vendita_ML_KitSwaBusCteSeif.pdf",
-    "size": 130948
+    "name": "EnelFidelity24Pmi_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf",
+    "size": 130639
    },
    {
-    "name": "EnelMix_26WB6_A_Vendita_ML_KitSwaBusCteAsi.pdf",
-    "size": 122517
+    "name": "EnelFidelity36CorporateMT_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf",
+    "size": 127086
+   },
+   {
+    "name": "EnelFidelity36Impresa_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf",
+    "size": 151064
+   },
+   {
+    "name": "EnelFidelity36ImpresaMT_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf",
+    "size": 129908
+   },
+   {
+    "name": "EnelFidelity36Pmi_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf",
+    "size": 130918
+   },
+   {
+    "name": "EnelMix_26WB6_B_Vendita_ML_KitSwaBusCteAsi.pdf",
+    "size": 171634
+   },
+   {
+    "name": "EnelMixCorporate_26WB6_B_Vendita_ML_KitSwaBusCteAsi.pdf",
+    "size": 173022
    },
    {
     "name": "EnelPUNtOrarioImpresa_26WB6_5_Vendita_ML_KitSwaBusCteEfv.pdf",
@@ -2628,24 +2648,36 @@
     "size": 514
    },
    {
-    "name": "SoluzioneEnergiaImpresaGreen3F_26WB6_A_Vendita_ML_KitSwaBusCteSeif.pdf",
-    "size": 109349
+    "name": "SoluzioneEnergiaImpresa3F_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf",
+    "size": 107975
    },
    {
-    "name": "SoluzioneEnergiaImpresaPmi_26WB6_A_Vendita_ML_KitSwaBusCteSeif.pdf",
-    "size": 108731
+    "name": "SoluzioneEnergiaImpresaGreen3F_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf",
+    "size": 109263
    },
    {
-    "name": "SoluzioneEnergiaImpresaPmiGreen_26WB6_A_Vendita_ML_KitSwaBusCteSeif.pdf",
-    "size": 110212
+    "name": "SoluzioneEnergiaImpresaPmi_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf",
+    "size": 167385
    },
    {
-    "name": "SoluzioneGasCorporateAC_26WB6_A_Vendita_ML_KitSwaBusCteSgid.pdf",
-    "size": 87632
+    "name": "SoluzioneEnergiaImpresaPmiGreen_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf",
+    "size": 168638
    },
    {
-    "name": "SoluzioneGasImpresaAC_26WB6_A_Vendita_ML_KitSwaBusCteSgid.pdf",
-    "size": 87486
+    "name": "SoluzioneEnergiaImpresaSuper3F_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf",
+    "size": 108458
+   },
+   {
+    "name": "SoluzioneEnergiaImpresaSuperGreen3F_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf",
+    "size": 109712
+   },
+   {
+    "name": "SoluzioneGasCorporateAC_26WB6_B_Vendita_ML_KitSwaBusCteSgid.pdf",
+    "size": 87798
+   },
+   {
+    "name": "SoluzioneGasImpresaAC_26WB6_B_Vendita_ML_KitSwaBusCteSgid.pdf",
+    "size": 87483
    },
    {
     "name": "Trend3FEnergiaImpresa_26WB6_5_Vendita_ML_KitSwaBusCteTseif.pdf",
