@@ -295,6 +295,16 @@
     "GreenWorld"
    ]
   },
+  "union": {
+   "offerte": {
+    "business-gas": 1,
+    "business-luce": 1,
+    "residenziale-gas": 1,
+    "residenziale-luce": 1
+   },
+   "prossima_scadenza": "2026-12-09",
+   "partner": []
+  },
   "unoenergy": {
    "offerte": {
     "business-gas": 9,
