@@ -11,12 +11,28 @@
    "prossima_scadenza": "2026-12-09",
    "partner": []
   },
+  "agn-energia": {
+   "offerte": {
+    "business-gas": 7,
+    "business-luce": 7,
+    "condominio-gas": 7,
+    "condominio-luce": 7
+   },
+   "prossima_scadenza": "2027-01-05",
+   "partner": [
+    "GreenWorld"
+   ]
+  },
   "alperia": {
    "offerte": {
-    "residenziale-gas": 1,
-    "residenziale-luce": 1
+    "business-gas": 7,
+    "business-luce": 10,
+    "condominio-gas": 2,
+    "condominio-luce": 4,
+    "residenziale-gas": 8,
+    "residenziale-luce": 12
    },
-   "prossima_scadenza": null,
+   "prossima_scadenza": "2026-12-10",
    "partner": [
     "GreenWorld"
    ]
@@ -63,24 +79,24 @@
   },
   "cogeme": {
    "offerte": {
-    "business-gas": 7,
-    "business-luce": 9,
-    "residenziale-gas": 5,
-    "residenziale-luce": 4
+    "business-gas": 8,
+    "business-luce": 11,
+    "residenziale-gas": 6,
+    "residenziale-luce": 6
    },
-   "prossima_scadenza": "2026-12-31",
+   "prossima_scadenza": "2026-12-15",
    "partner": [
     "GreenWorld"
    ]
   },
   "duferco": {
    "offerte": {
-    "business-gas": 14,
-    "business-luce": 27,
-    "condominio-gas": 7,
-    "condominio-luce": 7,
-    "residenziale-gas": 1,
-    "residenziale-luce": 1
+    "business-gas": 31,
+    "business-luce": 58,
+    "condominio-gas": 10,
+    "condominio-luce": 9,
+    "residenziale-gas": 22,
+    "residenziale-luce": 15
    },
    "prossima_scadenza": "2026-12-31",
    "partner": [
@@ -287,8 +303,10 @@
   },
   "stream": {
    "offerte": {
-    "business-gas": 7,
-    "residenziale-gas": 3
+    "business-gas": 5,
+    "business-luce": 5,
+    "residenziale-gas": 5,
+    "residenziale-luce": 5
    },
    "prossima_scadenza": "2026-12-31",
    "partner": [
@@ -328,6 +346,16 @@
    "prossima_scadenza": "2026-12-31",
    "partner": [
     "PromUp"
+   ]
+  },
+  "vivienergia": {
+   "offerte": {
+    "residenziale-gas": 6,
+    "residenziale-luce": 6
+   },
+   "prossima_scadenza": "2026-12-16",
+   "partner": [
+    "GreenWorld"
    ]
   }
  }

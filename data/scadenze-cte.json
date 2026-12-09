@@ -203,22 +203,22 @@
    "testo_ccv": "Corrispettivo annuo 135,00 €/POD/anno"
   },
   "documenti/agn-energia/cte/business/AGN_CONDOMINIO_BRONZO_001488ESVFL01XXAGNECONDOBRONZO26.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
+   "scade": "2027-01-05",
+   "testo": "richieste effettuate dal 05/12/2026 al 05/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
      "f": "luce",
-     "spread": 0.037423,
-     "testo_spread": "PUN_INDEX_GME * 1,100 + 0,037423 €/kWh"
+     "spread": 0.036749,
+     "testo_spread": "PUN_INDEX_GME * 1,100 + 0,036749 €/kWh"
     }
    ],
    "ccv": 280.0,
    "testo_ccv": "quota fissa commerciale) per un importo pari a 280,00 €/POD/anno"
   },
   "documenti/agn-energia/cte/business/AGN_CONDOMINIO_BRONZO_001488GSVML01XXAGNGCONDOBRONZO26.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
+   "scade": "2027-01-05",
+   "testo": "richieste effettuate entro il 05/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -231,22 +231,22 @@
    "testo_ccv": "quota fissa commerciale) per un importo pari a 280,00 €/PDR/Anno"
   },
   "documenti/agn-energia/cte/business/AGN_CONDOMINIO_DIAMANTE_001488ESVFL01XXAGNECONDODIAMANTE.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
+   "scade": "2027-01-05",
+   "testo": "richieste effettuate dal 05/12/2026 al 05/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
      "f": "luce",
-     "spread": 0.056123,
-     "testo_spread": "PUN_INDEX_GME * 1,100 + 0,056123 €/kWh"
+     "spread": 0.055449,
+     "testo_spread": "PUN_INDEX_GME * 1,100 + 0,055449 €/kWh"
     }
    ],
    "ccv": 780.0,
    "testo_ccv": "quota fissa commerciale) per un importo pari a 780,00 €/POD/anno"
   },
   "documenti/agn-energia/cte/business/AGN_CONDOMINIO_DIAMANTE_001488GSVML01XXAGNGCONDODIAMANTE.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
+   "scade": "2027-01-05",
+   "testo": "richieste effettuate entro il 05/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -259,22 +259,22 @@
    "testo_ccv": "quota fissa commerciale) per un importo pari a 660,00 €/PDR/Anno"
   },
   "documenti/agn-energia/cte/business/AGN_CONDOMINIO_GOLD_001488ESVFL01XXAGNECONDOGOLD2026.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
+   "scade": "2027-01-05",
+   "testo": "richieste effettuate dal 05/12/2026 al 05/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
      "f": "luce",
-     "spread": 0.045123,
-     "testo_spread": "PUN_INDEX_GME * 1,100 + 0,045123 €/kWh"
+     "spread": 0.044449,
+     "testo_spread": "PUN_INDEX_GME * 1,100 + 0,044449 €/kWh"
     }
    ],
    "ccv": 492.0,
    "testo_ccv": "quota fissa commerciale) per un importo pari a 492,00 €/POD/anno"
   },
   "documenti/agn-energia/cte/business/AGN_CONDOMINIO_GOLD_001488GSVML01XXAGNGCONDOGOLD2026.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
+   "scade": "2027-01-05",
+   "testo": "richieste effettuate entro il 05/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -287,22 +287,22 @@
    "testo_ccv": "quota fissa commerciale) per un importo pari a 492,00 €/PDR/Anno"
   },
   "documenti/agn-energia/cte/business/AGN_CONDOMINIO_PLATINO_001488ESVFL01XXAGNECONDOPLAT2026.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
+   "scade": "2027-01-05",
+   "testo": "richieste effettuate dal 05/12/2026 al 05/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
      "f": "luce",
-     "spread": 0.050623,
-     "testo_spread": "PUN_INDEX_GME * 1,100 + 0,050623 €/kWh"
+     "spread": 0.049949,
+     "testo_spread": "PUN_INDEX_GME * 1,100 + 0,049949 €/kWh"
     }
    ],
    "ccv": 660.0,
    "testo_ccv": "quota fissa commerciale) per un importo pari a 660,00 €/POD/anno"
   },
   "documenti/agn-energia/cte/business/AGN_CONDOMINIO_PLATINO_001488GSVML01XXAGNGCONDOPLAT2026.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
+   "scade": "2027-01-05",
+   "testo": "richieste effettuate entro il 05/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -315,22 +315,22 @@
    "testo_ccv": "quota fissa commerciale) per un importo pari a 660,00 €/PDR/Anno"
   },
   "documenti/agn-energia/cte/business/AGN_CONDOMINIO_SEMPLICE_001488ESVFL01XXAGNECONDOSEMPLICE.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
+   "scade": "2027-01-05",
+   "testo": "richieste effettuate dal 05/12/2026 al 05/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
      "f": "luce",
-     "spread": 0.023123,
-     "testo_spread": "PUN_INDEX_GME * 1,100 + 0,023123 €/kWh"
+     "spread": 0.022449,
+     "testo_spread": "PUN_INDEX_GME * 1,100 + 0,022449 €/kWh"
     }
    ],
    "ccv": 180.0,
    "testo_ccv": "quota fissa commerciale) per un importo pari a 180,00 €/POD/anno"
   },
   "documenti/agn-energia/cte/business/AGN_CONDOMINIO_SEMPLICE_001488GSVML01XXAGNGCONDOSEMPLICE.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
+   "scade": "2027-01-05",
+   "testo": "richieste effettuate entro il 05/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -343,22 +343,22 @@
    "testo_ccv": "quota fissa commerciale) per un importo pari a 180,00 €/PDR/Anno"
   },
   "documenti/agn-energia/cte/business/AGN_CONDOMINIO_SILVER_001488ESVFL01XXAGNECONDOSILVER26.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
+   "scade": "2027-01-05",
+   "testo": "richieste effettuate dal 05/12/2026 al 05/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
      "f": "luce",
-     "spread": 0.041823,
-     "testo_spread": "PUN_INDEX_GME * 1,100 + 0,041823 €/kWh"
+     "spread": 0.041149,
+     "testo_spread": "PUN_INDEX_GME * 1,100 + 0,041149 €/kWh"
     }
    ],
    "ccv": 380.0,
    "testo_ccv": "quota fissa commerciale) per un importo pari a 380,00 €/POD/anno"
   },
   "documenti/agn-energia/cte/business/AGN_CONDOMINIO_SILVER_001488GSVML01XXAGNGCONDOSILVER26.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
+   "scade": "2027-01-05",
+   "testo": "richieste effettuate entro il 05/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -371,22 +371,22 @@
    "testo_ccv": "quota fissa commerciale) per un importo pari a 380,00 €/PDR/Anno"
   },
   "documenti/agn-energia/cte/business/AGN_CONDOMINIO_SUPER_001488ESVFL01XXAGNECONDOSUPER026.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
+   "scade": "2027-01-05",
+   "testo": "richieste effettuate dal 05/12/2026 al 05/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
      "f": "luce",
-     "spread": 0.028623,
-     "testo_spread": "PUN_INDEX_GME * 1,100 + 0,028623 €/kWh"
+     "spread": 0.027949,
+     "testo_spread": "PUN_INDEX_GME * 1,100 + 0,027949 €/kWh"
     }
    ],
    "ccv": 180.0,
    "testo_ccv": "quota fissa commerciale) per un importo pari a 180,00 €/POD/anno"
   },
   "documenti/agn-energia/cte/business/AGN_CONDOMINIO_SUPER_001488GSVML01XXAGNGCONDOSUPER026.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
+   "scade": "2027-01-05",
+   "testo": "richieste effettuate entro il 05/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -399,8 +399,8 @@
    "testo_ccv": "quota fissa commerciale) per un importo pari a 180,00 €/PDR/Anno"
   },
   "documenti/alperia/cte/business/CTE_Alperia Gas Condoindex Latemar_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 01-04-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 01-04-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -413,8 +413,8 @@
    "testo_ccv": "commercializzazione vendita e servizi CVS fissa pari a 144,00 €/PDR/anno"
   },
   "documenti/alperia/cte/business/CTE_Alperia Gas Condoindex Sciliar_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 01-04-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 01-04-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -427,8 +427,8 @@
    "testo_ccv": "commercializzazione vendita e servizi CVS fissa pari a 102,00 €/PDR/anno"
   },
   "documenti/alperia/cte/business/CTE_Alperia Gas Index Braies_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 01-04-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 01-04-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -441,8 +441,8 @@
    "testo_ccv": "commercializzazione vendita e servizi CVS fissa pari a 149,00 €/PDR/anno"
   },
   "documenti/alperia/cte/business/CTE_Alperia Gas Index Caldaro_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 11-08-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 11-08-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -455,8 +455,8 @@
    "testo_ccv": "commercializzazione vendita e servizi CVS fissa pari a 132,00 €/PDR/anno"
   },
   "documenti/alperia/cte/business/CTE_Alperia Gas Index Carezza_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 01-04-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 01-04-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -469,8 +469,8 @@
    "testo_ccv": "commercializzazione vendita e servizi CVS fissa pari a 149,00 €/PDR/anno"
   },
   "documenti/alperia/cte/business/CTE_Alperia Gas Index Neves_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 01-04-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 01-04-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -483,8 +483,8 @@
    "testo_ccv": "commercializzazione vendita e servizi CVS fissa pari a 189,00 €/PDR/anno"
   },
   "documenti/alperia/cte/business/CTE_Alperia Gas Index Vernago_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 01-04-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 01-04-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -497,8 +497,8 @@
    "testo_ccv": "commercializzazione vendita e servizi CVS fissa pari a 149,00 €/PDR/anno"
   },
   "documenti/alperia/cte/business/CTE_Alperia Power Condoindex Catinaccio_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 01-04-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 01-04-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -511,8 +511,8 @@
    "testo_ccv": "commercializzazione vendita e servizi CVS fissa pari a 219,00 €/POD/anno"
   },
   "documenti/alperia/cte/business/CTE_Alperia Power Condoindex Latemar_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 01-04-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 01-04-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -525,8 +525,8 @@
    "testo_ccv": "commercializzazione vendita e servizi CVS fissa pari a 150,00 €/POD/anno"
   },
   "documenti/alperia/cte/business/CTE_Alperia Power Condoindex Ortles_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 01-04-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 01-04-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -539,8 +539,8 @@
    "testo_ccv": "commercializzazione vendita e servizi CVS fissa pari a 291,00 €/POD/anno"
   },
   "documenti/alperia/cte/business/CTE_Alperia Power Condoindex Sciliar_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 01-04-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 01-04-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -552,9 +552,20 @@
    "ccv": 60.0,
    "testo_ccv": "commercializzazione vendita e servizi CVS fissa pari a 60,00 €/POD/anno"
   },
+  "documenti/alperia/cte/business/CTE_Alperia Power Eco Neves_ITA_.pdf": {
+   "scade": "2026-12-10",
+   "testo": "valida dal 11-11-2026 al 10-12-2026",
+   "prezzi": [
+    {
+     "f": "luce"
+    }
+   ],
+   "ccv": 199.0,
+   "testo_ccv": "commercializzazione vendita e servizi” CVS, composta da una quota fissa pari a 199,00 €/POD/anno"
+  },
   "documenti/alperia/cte/business/CTE_Alperia Power Index Braies_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 01-04-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 01-04-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -567,8 +578,8 @@
    "testo_ccv": "commercializzazione vendita e servizi” CVS, composta da una quota fissa pari a 149,00 €/POD/anno"
   },
   "documenti/alperia/cte/business/CTE_Alperia Power Index Caldaro_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 11-08-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 11-08-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -581,8 +592,8 @@
    "testo_ccv": "commercializzazione vendita e servizi CVS fissa pari a 132,00 €/POD/anno"
   },
   "documenti/alperia/cte/business/CTE_Alperia Power Index Carezza_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 01-04-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 01-04-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -595,8 +606,8 @@
    "testo_ccv": "commercializzazione vendita e servizi CVS fissa pari a 149,00 €/POD/anno"
   },
   "documenti/alperia/cte/business/CTE_Alperia Power Index Neves_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 01-04-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 01-04-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -609,8 +620,8 @@
    "testo_ccv": "commercializzazione vendita e servizi” CVS, composta da una quota fissa pari a 199,00 €/POD/anno"
   },
   "documenti/alperia/cte/business/CTE_Alperia Power Index Vernago_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 01-04-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 01-04-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -623,36 +634,36 @@
    "testo_ccv": "commercializzazione vendita e servizi CVS fissa pari a 149,00 €/POD/anno"
   },
   "documenti/alperia/cte/residenziale/CTE_Alperia Gas Home Clear_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 01-04-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 11-11-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
      "f": "gas",
-     "spread": 0.08,
-     "testo_spread": "PSV + 0,0800 €/Sm3"
+     "spread": 0.05,
+     "testo_spread": "PSV + 0,0500 €/Sm3"
     }
    ],
    "ccv": 180.0,
    "testo_ccv": "Corrispettivo annuo (componente CVS fissa) 180,00 €/anno"
   },
   "documenti/alperia/cte/residenziale/CTE_Alperia Gas Home Digital_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 01-04-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 11-11-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
      "f": "gas",
-     "spread": 0.11,
-     "testo_spread": "PSV + 0,1100 €/Sm3"
+     "spread": 0.0,
+     "testo_spread": "PSV + 0,0000 €/Sm3"
     }
    ],
-   "ccv": 108.0,
-   "testo_ccv": "Corrispettivo annuo (componente CVS fissa) fino al 12° mese 108,00 €/anno"
+   "ccv": 144.0,
+   "testo_ccv": "Corrispettivo annuo (componente CVS fissa) 144,00 €/anno"
   },
   "documenti/alperia/cte/residenziale/CTE_Alperia Gas Home Premium_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 01-04-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 01-04-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -665,8 +676,8 @@
    "testo_ccv": "Corrispettivo annuo (componente CVS fissa) 180,00 €/anno"
   },
   "documenti/alperia/cte/residenziale/CTE_Alperia Gas Home Pro_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 01-04-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 01-04-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -679,36 +690,36 @@
    "testo_ccv": "Corrispettivo annuo (componente CVS fissa) 120,00 €/anno"
   },
   "documenti/alperia/cte/residenziale/CTE_Alperia Gas Home Pure_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 01-04-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 11-11-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
      "f": "gas",
-     "spread": 0.08,
-     "testo_spread": "PSV + 0,0800 €/Sm3"
+     "spread": 0.05,
+     "testo_spread": "PSV + 0,0500 €/Sm3"
     }
    ],
    "ccv": 90.0,
    "testo_ccv": "Corrispettivo annuo (componente CVS fissa) 90,00 €/anno"
   },
   "documenti/alperia/cte/residenziale/CTE_Alperia Gas Home Standard_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 01-04-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 11-11-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
      "f": "gas",
-     "spread": 0.12,
-     "testo_spread": "PSV + 0,1200 €/Sm3"
+     "spread": 0.05,
+     "testo_spread": "PSV + 0,0500 €/Sm3"
     }
    ],
-   "ccv": 108.0,
-   "testo_ccv": "Corrispettivo annuo (componente CVS fissa) 108,00 €/anno"
+   "ccv": 144.0,
+   "testo_ccv": "Corrispettivo annuo (componente CVS fissa) 144,00 €/anno"
   },
   "documenti/alperia/cte/residenziale/CTE_Alperia Gas Home Start_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 01-04-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 01-04-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -720,20 +731,9 @@
    "ccv": 72.0,
    "testo_ccv": "Corrispettivo annuo (componente CVS fissa) 72,00 €/anno"
   },
-  "documenti/alperia/cte/residenziale/CTE_Alperia Gas Smile Clear_ITA_.pdf": {
-   "scade": "2026-10-26",
-   "testo": "valida dal 22-09-2026 al 26-10-2026",
-   "prezzi": [
-    {
-     "f": "gas"
-    }
-   ],
-   "ccv": 144.0,
-   "testo_ccv": "Corrispettivo annuo (componente CVS fissa) 144,00 €/anno"
-  },
   "documenti/alperia/cte/residenziale/CTE_Alperia Home Clear_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 11-07-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 11-07-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -746,8 +746,8 @@
    "testo_ccv": "Corrispettivo annuo (componente CVS fissa) 181,00 €/anno"
   },
   "documenti/alperia/cte/residenziale/CTE_Alperia Home Digital_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 11-07-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 11-07-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -760,22 +760,22 @@
    "testo_ccv": "Corrispettivo annuo (componente CVS fissa) fino al 12° mese 109,00 €/anno"
   },
   "documenti/alperia/cte/residenziale/CTE_Alperia Home Plus Fix_ITA_.pdf": {
-   "scade": "2026-10-26",
-   "testo": "valida dal 11-10-2026 al 26-10-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 11-11-2026 al 10-12-2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.17985,
-     "testo": "Corrispettivo per il consumo (prezzo fisso) fino al 36° mese 0,17985 €/kWh"
+     "prezzo": 0.19998,
+     "testo": "Corrispettivo per il consumo (prezzo fisso) fino al 36° mese 0,19998 €/kWh"
     }
    ],
    "ccv": 180.0,
    "testo_ccv": "Corrispettivo annuo (componente CVS fissa) 180,00 €/anno"
   },
   "documenti/alperia/cte/residenziale/CTE_Alperia Home Pro_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 11-07-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 11-07-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -788,8 +788,8 @@
    "testo_ccv": "Corrispettivo annuo (componente CVS fissa) 121,00 €/anno"
   },
   "documenti/alperia/cte/residenziale/CTE_Alperia Home Pure_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 11-07-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 11-07-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -802,8 +802,8 @@
    "testo_ccv": "Corrispettivo annuo (componente CVS fissa) 145,00 €/anno"
   },
   "documenti/alperia/cte/residenziale/CTE_Alperia Home Standard_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 11-07-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 11-07-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -816,8 +816,8 @@
    "testo_ccv": "Corrispettivo annuo (componente CVS fissa) 109,00 €/anno"
   },
   "documenti/alperia/cte/residenziale/CTE_Alperia Home Start_ITA_.pdf": {
-   "scade": "2026-11-10",
-   "testo": "valida dal 11-07-2026 al 10-11-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 11-07-2026 al 10-12-2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -830,56 +830,56 @@
    "testo_ccv": "Corrispettivo annuo (componente CVS fissa) 73,00 €/anno"
   },
   "documenti/alperia/cte/residenziale/CTE_Alperia Smile Clear_ITA_.pdf": {
-   "scade": "2026-10-26",
-   "testo": "valida dal 11-10-2026 al 26-10-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 11-11-2026 al 10-12-2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.1793,
-     "testo": "Corrispettivo per il consumo (prezzo fisso) fino al 24° mese 0,17930 €/kWh"
+     "prezzo": 0.19998,
+     "testo": "Corrispettivo per il consumo (prezzo fisso) fino al 24° mese 0,19998 €/kWh"
     }
    ],
    "ccv": 145.0,
    "testo_ccv": "Corrispettivo annuo (componente CVS fissa) 145,00 €/anno"
   },
   "documenti/alperia/cte/residenziale/CTE_Alperia Smile Premium_ITA_.pdf": {
-   "scade": "2026-10-26",
-   "testo": "valida dal 11-10-2026 al 26-10-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 11-11-2026 al 10-12-2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.1991,
-     "testo": "Corrispettivo per il consumo (prezzo fisso) fino al 24° mese 0,19910 €/kWh"
+     "prezzo": 0.2189,
+     "testo": "Corrispettivo per il consumo (prezzo fisso) fino al 24° mese 0,21890 €/kWh"
     }
    ],
    "ccv": 157.0,
    "testo_ccv": "Corrispettivo annuo (componente CVS fissa) 157,00 €/anno"
   },
   "documenti/alperia/cte/residenziale/CTE_Alperia Smile Safety_ITA_.pdf": {
-   "scade": "2026-10-26",
-   "testo": "valida dal 11-10-2026 al 26-10-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 11-11-2026 al 10-12-2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.1595,
-     "testo": "Corrispettivo per il consumo (prezzo fisso) fino al 36° mese 0,15950 €/kWh"
+     "prezzo": 0.1694,
+     "testo": "Corrispettivo per il consumo (prezzo fisso) fino al 36° mese 0,16940 €/kWh"
     }
    ],
    "ccv": 109.0,
    "testo_ccv": "Corrispettivo annuo (componente CVS fissa) 109,00 €/anno"
   },
   "documenti/alperia/cte/residenziale/CTE_Alperia Smile Standard_ITA_.pdf": {
-   "scade": "2026-10-26",
-   "testo": "valida dal 11-10-2026 al 26-10-2026",
+   "scade": "2026-12-10",
+   "testo": "valida dal 11-11-2026 al 10-12-2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.1705,
-     "testo": "Corrispettivo per il consumo (prezzo fisso) fino al 24° mese 0,17050 €/kWh"
+     "prezzo": 0.1925,
+     "testo": "Corrispettivo per il consumo (prezzo fisso) fino al 24° mese 0,19250 €/kWh"
     }
    ],
    "ccv": 121.0,
@@ -2180,7 +2180,7 @@
    "ccv": 144.0,
    "testo_ccv": "Corrispettivo annuo 144,00 €/POD/anno"
   },
-  "documenti/cogeme/cte/business/Connettiamoci 11_da 50 Mwh a 75 Mwh.pdf": {
+  "documenti/cogeme/cte/business/Connettiamoci 11_da 50 Mwh a 75 Mwh - LUCE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2194,7 +2194,7 @@
    "ccv": 240.0,
    "testo_ccv": "CCV 20,00 €/POD/mese"
   },
-  "documenti/cogeme/cte/business/Connettiamoci 15 da 25 MWh a 50 MWh.pdf": {
+  "documenti/cogeme/cte/business/Connettiamoci 15 da 25 MWh a 50 MWh - LUCE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2208,7 +2208,7 @@
    "ccv": 240.0,
    "testo_ccv": "CCV 20,00 €/POD/mese"
   },
-  "documenti/cogeme/cte/business/Connettiamoci 19_da 8.500 a 25.000 KWh.pdf": {
+  "documenti/cogeme/cte/business/Connettiamoci 19_da 8.500 a 25.000 KWh - LUCE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2222,7 +2222,7 @@
    "ccv": 240.0,
    "testo_ccv": "CCV 20,00 €/POD/mese"
   },
-  "documenti/cogeme/cte/business/Connettiamoci 9 _da 75 Mwh a 100 Mwh.pdf": {
+  "documenti/cogeme/cte/business/Connettiamoci 9 _da 75 Mwh a 100 Mwh - LUCE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2236,7 +2236,7 @@
    "ccv": 240.0,
    "testo_ccv": "CCV 20,00 €/POD/mese"
   },
-  "documenti/cogeme/cte/business/Connettiamoci BASE 3 fasce altri usi_fino 8.500 kwh.pdf": {
+  "documenti/cogeme/cte/business/Connettiamoci BASE 3 fasce altri usi_fino 8.500 kwh - LUCE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2250,7 +2250,7 @@
    "ccv": 168.0,
    "testo_ccv": "CCV 14,00 €/POD/mese"
   },
-  "documenti/cogeme/cte/business/Connettiamoci Gas 9_ da 8001 a 30.000 Smc.pdf": {
+  "documenti/cogeme/cte/business/Connettiamoci Gas 9_ da 8001 a 30.000 Smc - GAS.pdf": {
    "scade": "2026-12-31",
    "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2262,7 +2262,7 @@
    "ccv": 240.0,
    "testo_ccv": "CCV 20,00 €/PDR/mese"
   },
-  "documenti/cogeme/cte/business/Connettiamoci PLus F3_da 50 Mwh a 75 Mwh.pdf": {
+  "documenti/cogeme/cte/business/Connettiamoci PLus F3_da 50 Mwh a 75 Mwh - LUCE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2276,7 +2276,7 @@
    "ccv": 240.0,
    "testo_ccv": "CCV 20,00 €/POD/mese"
   },
-  "documenti/cogeme/cte/business/Connettiamoci Plus F4 da 75 Mwh a 100 Mwh.pdf": {
+  "documenti/cogeme/cte/business/Connettiamoci Plus F4 da 75 Mwh a 100 Mwh - LUCE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2290,7 +2290,7 @@
    "ccv": 240.0,
    "testo_ccv": "CCV 20,00 €/POD/mese"
   },
-  "documenti/cogeme/cte/business/Connettiamoci gas 10_da 6001 a 8000 Smc.pdf": {
+  "documenti/cogeme/cte/business/Connettiamoci gas 10_da 6001 a 8000 Smc - GAS.pdf": {
    "scade": "2026-12-31",
    "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2302,7 +2302,7 @@
    "ccv": 240.0,
    "testo_ccv": "CCV 20,00 €/PDR/mese"
   },
-  "documenti/cogeme/cte/business/Connettiamoci gas 11_da 3001 a 6000 Smc.pdf": {
+  "documenti/cogeme/cte/business/Connettiamoci gas 11_da 3001 a 6000 Smc - GAS.pdf": {
    "scade": "2026-12-31",
    "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2314,7 +2314,7 @@
    "ccv": 240.0,
    "testo_ccv": "CCV 20,00 €/PDR/mese"
   },
-  "documenti/cogeme/cte/business/Connettiamoci gas 12_da1501 a 3000 Smc.pdf": {
+  "documenti/cogeme/cte/business/Connettiamoci gas 12_da1501 a 3000 Smc - GAS.pdf": {
    "scade": "2026-12-31",
    "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2326,7 +2326,7 @@
    "ccv": 240.0,
    "testo_ccv": "CCV 20,00 €/PDR/mese"
   },
-  "documenti/cogeme/cte/business/Connettiamoci gas Base.pdf": {
+  "documenti/cogeme/cte/business/Connettiamoci gas Base - GAS.pdf": {
    "scade": "2026-12-31",
    "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2338,49 +2338,61 @@
    "ccv": 168.0,
    "testo_ccv": "CCV 14,00 €/PDR/mese"
   },
-  "documenti/cogeme/cte/business/EE_AU1026_2_3F_FIX_A.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità dell'offerta: 16/10/2026 al 31/10/2026",
+  "documenti/cogeme/cte/business/EE_AU1226_1_3F_FIX_A.pdf": {
+   "scade": "2026-12-15",
+   "testo": "validità dell'offerta: 01/12/2026 al 15/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.224901,
-     "testo": "Componente energia F1: 0,224901 €/kWh"
+     "prezzo": 0.217861,
+     "testo": "Componente energia F1: 0,217861 €/kWh"
     }
    ],
    "ccv": 180.0,
    "testo_ccv": "Corrispettivo annuo 180,00 €/POD/anno"
   },
-  "documenti/cogeme/cte/business/EE_AU1026_2_M_FIX_A.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità dell'offerta: 16/10/2026 al 31/10/2026",
+  "documenti/cogeme/cte/business/EE_AU1226_1_M_FIX_A.pdf": {
+   "scade": "2026-12-15",
+   "testo": "validità dell'offerta: 01/12/2026 al 15/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.224681,
-     "testo": "Componente energia 0,224681 €/kWh"
+     "prezzo": 0.21574,
+     "testo": "Componente energia 0,21574 €/kWh"
     }
    ],
    "ccv": 180.0,
    "testo_ccv": "Corrispettivo annuo 180,00 €/POD/anno"
   },
-  "documenti/cogeme/cte/business/GA_AU1026_2_FIX_A.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità dell'offerta: 16/10/2026 al 31/10/2026",
+  "documenti/cogeme/cte/business/GA_AU1226_1_FIX_A.pdf": {
+   "scade": "2026-12-15",
+   "testo": "validità dell'offerta: 01/12/2026 al 15/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 1.1029,
-     "testo": "Componente gas 1,1029 €/Smc"
+     "prezzo": 0.8695,
+     "testo": "Componente gas 0,8695 €/Smc"
     }
    ],
    "ccv": 180.0,
    "testo_ccv": "Corrispettivo annuo 180,00 €/PDR/anno"
   },
-  "documenti/cogeme/cte/business/Partnership Altri Usi (2).pdf": {
+  "documenti/cogeme/cte/business/Partnership Altri Usi - GAS.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas"
+    }
+   ],
+   "ccv": 120.0,
+   "testo_ccv": "CCV 10,00 €/PDR/mese"
+  },
+  "documenti/cogeme/cte/business/Partnership Altri Usi - LUCE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2394,19 +2406,7 @@
    "ccv": 120.0,
    "testo_ccv": "CCV 10,00 €/POD/mese"
   },
-  "documenti/cogeme/cte/business/Partnership Altri Usi.pdf": {
-   "scade": "2026-12-31",
-   "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "gas"
-    }
-   ],
-   "ccv": 120.0,
-   "testo_ccv": "CCV 10,00 €/PDR/mese"
-  },
-  "documenti/cogeme/cte/business/Zero Spread Altri Usi.pdf": {
+  "documenti/cogeme/cte/business/Zero Spread Altri Usi - GAS.pdf": {
    "scade": "2026-12-31",
    "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2418,7 +2418,7 @@
    "ccv": 360.0,
    "testo_ccv": "Commercializzazione 30,00 €/PDR/mese"
   },
-  "documenti/cogeme/cte/business/Zero Spread Altri usi (2).pdf": {
+  "documenti/cogeme/cte/business/Zero Spread Altri usi - LUCE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2432,7 +2432,7 @@
    "ccv": 360.0,
    "testo_ccv": "CCV 30,00 €/POD/mese"
   },
-  "documenti/cogeme/cte/residenziale/Affezioniamoci Premium domestico.pdf": {
+  "documenti/cogeme/cte/residenziale/Affezioniamoci Premium domestico - LUCE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2446,7 +2446,7 @@
    "ccv": 168.0,
    "testo_ccv": "Corrispettivo annuo 168,00 €/POD/anno"
   },
-  "documenti/cogeme/cte/residenziale/Affezioniamoci domestico.pdf": {
+  "documenti/cogeme/cte/residenziale/Affezioniamoci domestico - GAS.pdf": {
    "scade": "2026-12-31",
    "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2458,7 +2458,7 @@
    "ccv": 144.0,
    "testo_ccv": "Corrispettivo annuo 144,00 €/PDR/anno"
   },
-  "documenti/cogeme/cte/residenziale/Affezioniamoci premium.pdf": {
+  "documenti/cogeme/cte/residenziale/Affezioniamoci premium - GAS.pdf": {
    "scade": "2026-12-31",
    "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2470,7 +2470,7 @@
    "ccv": 240.0,
    "testo_ccv": "Corrispettivo annuo 240,00 €/PDR/anno"
   },
-  "documenti/cogeme/cte/residenziale/Affezioniamoci_domestico.pdf": {
+  "documenti/cogeme/cte/residenziale/Affezioniamoci_domestico - LUCE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2484,49 +2484,61 @@
    "ccv": 144.0,
    "testo_ccv": "Corrispettivo annuo 144,00 €/POD/anno"
   },
-  "documenti/cogeme/cte/residenziale/EE_DM1026_2_3F_FIX_A.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità dell'offerta: 16/10/2026 al 31/10/2026",
+  "documenti/cogeme/cte/residenziale/EE_DM1226_1_3F_FIX_A.pdf": {
+   "scade": "2026-12-15",
+   "testo": "validità dell'offerta: 01/12/2026 al 15/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.2199,
-     "testo": "Corrispettivo per il consumo F1: 0,2199 €/kWh"
+     "prezzo": 0.20786,
+     "testo": "Corrispettivo per il consumo F1: 0,20786 €/kWh"
     }
    ],
-   "ccv": 168.0,
-   "testo_ccv": "Corrispettivo annuo 168,00 €/POD/anno"
+   "ccv": 180.0,
+   "testo_ccv": "Corrispettivo annuo 180,00 €/POD/anno"
   },
-  "documenti/cogeme/cte/residenziale/EE_DM1026_2_M_FIX_A.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità dell'offerta: 16/10/2026 al 31/10/2026",
+  "documenti/cogeme/cte/residenziale/EE_DM1226_1_M_FIX_A.pdf": {
+   "scade": "2026-12-15",
+   "testo": "validità dell'offerta: 01/12/2026 al 15/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.21968,
-     "testo": "Corrispettivo per il consumo 0,21968 €/kWh"
+     "prezzo": 0.20574,
+     "testo": "Corrispettivo per il consumo 0,20574 €/kWh"
     }
    ],
-   "ccv": 168.0,
-   "testo_ccv": "Corrispettivo annuo 168,00 €/POD/anno"
+   "ccv": 180.0,
+   "testo_ccv": "Corrispettivo annuo 180,00 €/POD/anno"
   },
-  "documenti/cogeme/cte/residenziale/GA_DM1026_2_FIX_A.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità dell'offerta: 16/10/2026 al 31/10/2026",
+  "documenti/cogeme/cte/residenziale/GA_DM1226_1_FIX_A.pdf": {
+   "scade": "2026-12-15",
+   "testo": "validità dell'offerta: 01/12/2026 al 15/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 1.0729,
-     "testo": "Corrispettivo per il consumo 1,0729 €/Smc"
+     "prezzo": 0.8395,
+     "testo": "Corrispettivo per il consumo 0,8395 €/Smc"
     }
    ],
-   "ccv": 168.0,
-   "testo_ccv": "Corrispettivo annuo 168,00 €/PDR/anno"
+   "ccv": 180.0,
+   "testo_ccv": "Corrispettivo annuo 180,00 €/PDR/anno"
   },
-  "documenti/cogeme/cte/residenziale/Partnership Domestico (2).pdf": {
+  "documenti/cogeme/cte/residenziale/Partnership Domestico - GAS.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas"
+    }
+   ],
+   "ccv": 120.0,
+   "testo_ccv": "Corrispettivo annuo 120,00 €/PDR/anno"
+  },
+  "documenti/cogeme/cte/residenziale/Partnership Domestico - LUCE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2540,43 +2552,7 @@
    "ccv": 120.0,
    "testo_ccv": "Corrispettivo annuo 120,00 €/POD/anno"
   },
-  "documenti/cogeme/cte/residenziale/Partnership Domestico.pdf": {
-   "scade": "2026-12-31",
-   "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "gas"
-    }
-   ],
-   "ccv": 120.0,
-   "testo_ccv": "Corrispettivo annuo 120,00 €/PDR/anno"
-  },
-  "documenti/cogeme/cte/residenziale/Zero Spread Domestico 1.pdf": {
-   "scade": "2026-12-31",
-   "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "gas"
-    }
-   ],
-   "ccv": 180.0,
-   "testo_ccv": "Corrispettivo annuo 180,00 €/PDR/anno"
-  },
-  "documenti/cogeme/cte/residenziale/Zero Spread Domestico 2.pdf": {
-   "scade": "2026-12-31",
-   "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "gas"
-    }
-   ],
-   "ccv": 276.0,
-   "testo_ccv": "Corrispettivo annuo 276,00 €/PDR/anno"
-  },
-  "documenti/cogeme/cte/residenziale/Zero Spread Domestico.pdf": {
+  "documenti/cogeme/cte/residenziale/Zero Spread Domestico - LUCE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2590,9 +2566,33 @@
    "ccv": 240.0,
    "testo_ccv": "Corrispettivo annuo 240,00 €/POD/anno"
   },
+  "documenti/cogeme/cte/residenziale/Zero Spread Domestico 1 - GAS.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "Corrispettivo annuo 180,00 €/PDR/anno"
+  },
+  "documenti/cogeme/cte/residenziale/Zero Spread Domestico 2 - GAS.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità dell'offerta: 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas"
+    }
+   ],
+   "ccv": 276.0,
+   "testo_ccv": "Corrispettivo annuo 276,00 €/PDR/anno"
+  },
   "documenti/duferco/cte/business/FIX_BUSINESS_ADAGIO_24_MESI.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -2603,8 +2603,8 @@
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
   "documenti/duferco/cte/business/FIX_BUSINESS_ALLEGRO_24_MESI.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -2615,8 +2615,8 @@
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
   "documenti/duferco/cte/business/FIX_BUSINESS_ALLEGRO_PLUS_24_MESI.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -2627,8 +2627,8 @@
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
   "documenti/duferco/cte/business/FIX_BUSINESS_ANDANTE_24_MESI.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -2639,8 +2639,8 @@
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
   "documenti/duferco/cte/business/FIX_BUSINESS_ANDANTE_PLUS_24_MESI.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -2651,8 +2651,8 @@
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
   "documenti/duferco/cte/business/FIX_BUSINESS_SUPER_ADAGIO_24_MESI.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -2663,8 +2663,8 @@
    "testo_ccv": "commercializzazione vendita QCV 144,00 €/POD/anno"
   },
   "documenti/duferco/cte/business/FIX_BUSINESS_VIVACE_24_MESI.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -2675,8 +2675,8 @@
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
   "documenti/duferco/cte/business/FIX_BUSINESS_VIVACE_PLUS_24_MESI.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -2687,8 +2687,8 @@
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
   "documenti/duferco/cte/business/FIX_BUSINESS_VIVACISSIMA_PLUS_24_MESI.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -2698,7 +2698,31 @@
    "ccv": 180.0,
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_ADAGIO.pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ADAGIO - GAS MENSILE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "COSTO FISSO ANNO 180,00 €/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ADAGIO - GAS TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "COSTO FISSO ANNO 180,00 €/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ADAGIO - LUCE MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2712,7 +2736,45 @@
    "ccv": 180.0,
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_ALLEGRO.pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ADAGIO - LUCE TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.03171,
+     "testo_spread": "PUNHH*(1+lambda) + 0,03171 €/kWh"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ALLEGRO - GAS MENSILE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "COSTO FISSO ANNO 180,00 €/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ALLEGRO - GAS TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "COSTO FISSO ANNO 180,00 €/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ALLEGRO - LUCE MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2726,7 +2788,45 @@
    "ccv": 180.0,
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_ALLEGRO_PLUS.pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ALLEGRO - LUCE TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.03611,
+     "testo_spread": "PUNHH*(1+lambda) + 0,03611 €/kWh"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ALLEGRO_PLUS - GAS MENSILE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas"
+    }
+   ],
+   "ccv": 216.0,
+   "testo_ccv": "COSTO FISSO ANNO 216,00 €/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ALLEGRO_PLUS - GAS TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas"
+    }
+   ],
+   "ccv": 216.0,
+   "testo_ccv": "COSTO FISSO ANNO 216,00 €/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ALLEGRO_PLUS - LUCE MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2740,7 +2840,7 @@
    "ccv": 180.0,
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_ANDANTE (2).pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ANDANTE - GAS MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2752,7 +2852,19 @@
    "ccv": 180.0,
    "testo_ccv": "COSTO FISSO ANNO 180,00 €/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_ANDANTE.pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ANDANTE - GAS TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "COSTO FISSO ANNO 180,00 €/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ANDANTE - LUCE MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2766,7 +2878,21 @@
    "ccv": 180.0,
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_ANDANTE_LIGHT (2).pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ANDANTE - LUCE TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.03391,
+     "testo_spread": "PUNHH*(1+lambda) + 0,03391 €/kWh"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ANDANTE_LIGHT - GAS MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2780,7 +2906,21 @@
    "ccv": 180.0,
    "testo_ccv": "COSTO FISSO ANNO 180,00 €/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_ANDANTE_LIGHT.pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ANDANTE_LIGHT - GAS TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas",
+     "spread": 0.06,
+     "testo_spread": "PSV + 0,06000"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "COSTO FISSO ANNO 180,00 €/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ANDANTE_LIGHT - LUCE MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2794,7 +2934,21 @@
    "ccv": 180.0,
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_ANDANTE_PLUS.pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ANDANTE_LIGHT - LUCE TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.0154,
+     "testo_spread": "PUNHH +0,01540 €/kWh"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ANDANTE_PLUS - LUCE MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2808,7 +2962,21 @@
    "ccv": 180.0,
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_ENTRY_ (2).pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ANDANTE_PLUS - LUCE TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.03941,
+     "testo_spread": "PUNHH*(1+lambda) + 0,03941 €/kWh"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ENTRY_ - GAS MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2820,7 +2988,19 @@
    "ccv": 192.0,
    "testo_ccv": "COSTO FISSO ANNO 192,00 €/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_ENTRY_.pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ENTRY_ - GAS TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas"
+    }
+   ],
+   "ccv": 192.0,
+   "testo_ccv": "COSTO FISSO ANNO 192,00 €/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ENTRY_ - LUCE MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2834,7 +3014,21 @@
    "ccv": 180.0,
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_MILLENNIAL.pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_ENTRY_ - LUCE TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.03281,
+     "testo_spread": "PUNHH*(1+lambda) + 0,03281 €/kWh"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_MILLENNIAL - LUCE MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2848,7 +3042,21 @@
    "ccv": 144.0,
    "testo_ccv": "commercializzazione vendita QCV 144,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_NEXTGEN.pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_MILLENNIAL - LUCE TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.04601,
+     "testo_spread": "PUNHH*(1+lambda) + 0,04601 €/kWh"
+    }
+   ],
+   "ccv": 144.0,
+   "testo_ccv": "commercializzazione vendita QCV 144,00 €/POD/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_NEXTGEN - LUCE MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2862,7 +3070,21 @@
    "ccv": 144.0,
    "testo_ccv": "commercializzazione vendita QCV 144,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_NEXTGEN_LIGHT.pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_NEXTGEN - LUCE TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.05481,
+     "testo_spread": "PUNHH*(1+lambda) + 0,05481 €/kWh"
+    }
+   ],
+   "ccv": 144.0,
+   "testo_ccv": "commercializzazione vendita QCV 144,00 €/POD/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_NEXTGEN_LIGHT - LUCE MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2876,7 +3098,21 @@
    "ccv": 144.0,
    "testo_ccv": "commercializzazione vendita QCV 144,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_PREMIUM_ONE.pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_NEXTGEN_LIGHT - LUCE TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.0308,
+     "testo_spread": "PUNHH +0,03080 €/kWh"
+    }
+   ],
+   "ccv": 144.0,
+   "testo_ccv": "commercializzazione vendita QCV 144,00 €/POD/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_PREMIUM_ONE - LUCE MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2890,7 +3126,21 @@
    "ccv": 180.0,
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_PREMIUM_ONE_LIGHT.pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_PREMIUM_ONE - LUCE TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.03171,
+     "testo_spread": "PUNHH*(1+lambda) + 0,03171 €/kWh"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_PREMIUM_ONE_LIGHT - LUCE MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2904,7 +3154,21 @@
    "ccv": 180.0,
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_PREMIUM_TWO.pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_PREMIUM_ONE_LIGHT - LUCE TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.0066,
+     "testo_spread": "PUNHH +0,00660 €/kWh"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_PREMIUM_TWO - LUCE MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2918,7 +3182,21 @@
    "ccv": 180.0,
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_PREMIUM_TWO_LIGHT.pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_PREMIUM_TWO - LUCE TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.03391,
+     "testo_spread": "PUNHH*(1+lambda) + 0,03391 €/kWh"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_PREMIUM_TWO_LIGHT - LUCE MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2932,7 +3210,21 @@
    "ccv": 180.0,
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_SUPER_ADAGIO (2).pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_PREMIUM_TWO_LIGHT - LUCE TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.0088,
+     "testo_spread": "PUNHH +0,00880 €/kWh"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_SUPER_ADAGIO - GAS MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2944,7 +3236,19 @@
    "ccv": 144.0,
    "testo_ccv": "COSTO FISSO ANNO 144,00 €/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_SUPER_ADAGIO.pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_SUPER_ADAGIO - GAS TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas"
+    }
+   ],
+   "ccv": 144.0,
+   "testo_ccv": "COSTO FISSO ANNO 144,00 €/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_SUPER_ADAGIO - LUCE MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2958,7 +3262,21 @@
    "ccv": 144.0,
    "testo_ccv": "commercializzazione vendita QCV 144,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACE (2).pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_SUPER_ADAGIO - LUCE TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.02951,
+     "testo_spread": "PUNHH*(1+lambda) + 0,02951 €/kWh"
+    }
+   ],
+   "ccv": 144.0,
+   "testo_ccv": "commercializzazione vendita QCV 144,00 €/POD/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACE - GAS MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2970,7 +3288,19 @@
    "ccv": 180.0,
    "testo_ccv": "COSTO FISSO ANNO 180,00 €/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACE.pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACE - GAS TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "COSTO FISSO ANNO 180,00 €/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACE - LUCE MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2984,7 +3314,21 @@
    "ccv": 180.0,
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACE_LIGHT (2).pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACE - LUCE TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.03941,
+     "testo_spread": "PUNHH*(1+lambda) + 0,03941 €/kWh"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACE_LIGHT - GAS MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -2998,7 +3342,21 @@
    "ccv": 180.0,
    "testo_ccv": "COSTO FISSO ANNO 180,00 €/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACE_LIGHT.pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACE_LIGHT - GAS TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas",
+     "spread": 0.1,
+     "testo_spread": "PSV + 0,10000"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "COSTO FISSO ANNO 180,00 €/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACE_LIGHT - LUCE MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -3012,7 +3370,21 @@
    "ccv": 180.0,
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACE_PLUS (2).pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACE_LIGHT - LUCE TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.0209,
+     "testo_spread": "PUNHH +0,02090 €/kWh"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACE_PLUS - GAS MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -3024,7 +3396,19 @@
    "ccv": 216.0,
    "testo_ccv": "COSTO FISSO ANNO 216,00 €/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACE_PLUS.pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACE_PLUS - GAS TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas"
+    }
+   ],
+   "ccv": 216.0,
+   "testo_ccv": "COSTO FISSO ANNO 216,00 €/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACE_PLUS - LUCE MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -3038,7 +3422,21 @@
    "ccv": 180.0,
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACISSIMA_PLUS.pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACE_PLUS - LUCE TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.04491,
+     "testo_spread": "PUNHH*(1+lambda) + 0,04491 €/kWh"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACISSIMA_PLUS - LUCE MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -3052,7 +3450,21 @@
    "ccv": 180.0,
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACISSIMA_PLUS_LIGHT.pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACISSIMA_PLUS - LUCE TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.04711,
+     "testo_spread": "PUNHH*(1+lambda) + 0,04711 €/kWh"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACISSIMA_PLUS_LIGHT - LUCE MENSILE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -3066,7 +3478,21 @@
    "ccv": 180.0,
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_CONDOMINI_GIOVE (2).pdf": {
+  "documenti/duferco/cte/business/FLEX_BUSINESS_VIVACISSIMA_PLUS_LIGHT - LUCE TRIMESTRALE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.0231,
+     "testo_spread": "PUNHH +0,02310 €/kWh"
+    }
+   ],
+   "ccv": 180.0,
+   "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_CONDOMINI_GIOVE - GAS.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -3080,7 +3506,7 @@
    "ccv": 108.0,
    "testo_ccv": "COSTO FISSO ANNO 108,00 €/anno"
   },
-  "documenti/duferco/cte/business/FLEX_CONDOMINI_GIOVE.pdf": {
+  "documenti/duferco/cte/business/FLEX_CONDOMINI_GIOVE - LUCE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -3094,7 +3520,21 @@
    "ccv": 240.0,
    "testo_ccv": "commercializzazione vendita QCV 240,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_CONDOMINI_MARTE (2).pdf": {
+  "documenti/duferco/cte/business/FLEX_CONDOMINI_LUNA - GAS.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas",
+     "spread": 0.07,
+     "testo_spread": "PSV + 0,07000"
+    }
+   ],
+   "ccv": 108.0,
+   "testo_ccv": "COSTO FISSO ANNO 108,00 €/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_CONDOMINI_MARTE - GAS.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -3108,7 +3548,7 @@
    "ccv": 108.0,
    "testo_ccv": "COSTO FISSO ANNO 108,00 €/anno"
   },
-  "documenti/duferco/cte/business/FLEX_CONDOMINI_MARTE.pdf": {
+  "documenti/duferco/cte/business/FLEX_CONDOMINI_MARTE - LUCE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -3122,7 +3562,7 @@
    "ccv": 210.0,
    "testo_ccv": "commercializzazione vendita QCV 210,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_CONDOMINI_MERCURIO (2).pdf": {
+  "documenti/duferco/cte/business/FLEX_CONDOMINI_MERCURIO - GAS.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -3136,7 +3576,7 @@
    "ccv": 108.0,
    "testo_ccv": "COSTO FISSO ANNO 108,00 €/anno"
   },
-  "documenti/duferco/cte/business/FLEX_CONDOMINI_MERCURIO.pdf": {
+  "documenti/duferco/cte/business/FLEX_CONDOMINI_MERCURIO - LUCE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -3150,7 +3590,7 @@
    "ccv": 120.0,
    "testo_ccv": "commercializzazione vendita QCV 120,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_CONDOMINI_NETTUNO.pdf": {
+  "documenti/duferco/cte/business/FLEX_CONDOMINI_NETTUNO - GAS.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -3164,7 +3604,35 @@
    "ccv": 108.0,
    "testo_ccv": "COSTO FISSO ANNO 108,00 €/anno"
   },
-  "documenti/duferco/cte/business/FLEX_CONDOMINI_SATURNO (2).pdf": {
+  "documenti/duferco/cte/business/FLEX_CONDOMINI_NETTUNO - LUCE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.044,
+     "testo_spread": "PUNHH +0,04400 €/kWh"
+    }
+   ],
+   "ccv": 420.0,
+   "testo_ccv": "commercializzazione vendita QCV 420,00 €/POD/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_CONDOMINI_PLUTONE - LUCE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.055,
+     "testo_spread": "PUNHH +0,05500 €/kWh"
+    }
+   ],
+   "ccv": 480.0,
+   "testo_ccv": "commercializzazione vendita QCV 480,00 €/POD/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_CONDOMINI_SATURNO - GAS.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -3178,7 +3646,7 @@
    "ccv": 108.0,
    "testo_ccv": "COSTO FISSO ANNO 108,00 €/anno"
   },
-  "documenti/duferco/cte/business/FLEX_CONDOMINI_SATURNO.pdf": {
+  "documenti/duferco/cte/business/FLEX_CONDOMINI_SATURNO - LUCE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -3192,7 +3660,21 @@
    "ccv": 300.0,
    "testo_ccv": "commercializzazione vendita QCV 300,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_CONDOMINI_TERRA (2).pdf": {
+  "documenti/duferco/cte/business/FLEX_CONDOMINI_SOLE - GAS.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas",
+     "spread": 0.05,
+     "testo_spread": "PSV + 0,05000"
+    }
+   ],
+   "ccv": 108.0,
+   "testo_ccv": "COSTO FISSO ANNO 108,00 €/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_CONDOMINI_TERRA - GAS.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -3206,7 +3688,7 @@
    "ccv": 108.0,
    "testo_ccv": "COSTO FISSO ANNO 108,00 €/anno"
   },
-  "documenti/duferco/cte/business/FLEX_CONDOMINI_TERRA.pdf": {
+  "documenti/duferco/cte/business/FLEX_CONDOMINI_TERRA - LUCE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -3220,7 +3702,7 @@
    "ccv": 180.0,
    "testo_ccv": "commercializzazione vendita QCV 180,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_CONDOMINI_URANO (2).pdf": {
+  "documenti/duferco/cte/business/FLEX_CONDOMINI_URANO - GAS.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -3234,7 +3716,7 @@
    "ccv": 108.0,
    "testo_ccv": "COSTO FISSO ANNO 108,00 €/anno"
   },
-  "documenti/duferco/cte/business/FLEX_CONDOMINI_URANO.pdf": {
+  "documenti/duferco/cte/business/FLEX_CONDOMINI_URANO - LUCE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -3248,7 +3730,21 @@
    "ccv": 360.0,
    "testo_ccv": "commercializzazione vendita QCV 360,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_CONDOMINI_VENERE.pdf": {
+  "documenti/duferco/cte/business/FLEX_CONDOMINI_VENERE - GAS.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas",
+     "spread": 0.12,
+     "testo_spread": "PSV + 0,12000"
+    }
+   ],
+   "ccv": 108.0,
+   "testo_ccv": "COSTO FISSO ANNO 108,00 €/anno"
+  },
+  "documenti/duferco/cte/business/FLEX_CONDOMINI_VENERE - LUCE.pdf": {
    "scade": "2026-12-31",
    "testo": "validità della CTE: dal 01/10/2026 al 31/12/2026",
    "tipo": "variabile",
@@ -3262,9 +3758,9 @@
    "ccv": 150.0,
    "testo_ccv": "commercializzazione vendita QCV 150,00 €/POD/anno"
   },
-  "documenti/duferco/cte/business/FLEX_FAMILY_MICRO (2).pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+  "documenti/duferco/cte/business/FLEX_FAMILY_MICRO - GAS.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -3274,9 +3770,9 @@
     }
    ]
   },
-  "documenti/duferco/cte/business/FLEX_FAMILY_MICRO.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+  "documenti/duferco/cte/business/FLEX_FAMILY_MICRO - LUCE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -3285,240 +3781,120 @@
      "testo_spread": "PUN Index GME orario + 0,01320 €/kWh"
     }
    ],
-   "ccv": 169.23,
-   "testo_ccv": "commercializzazione vendita 169,23 €/POD/anno"
+   "ccv": 169.11,
+   "testo_ccv": "commercializzazione vendita 169,11 €/POD/anno"
   },
   "documenti/duferco/cte/residenziale/EVERGREEN_FIX_24_MESI.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.72,
-     "testo": "Prezzo gas 0,72000 €/Smc"
+     "prezzo": 0.61,
+     "testo": "Prezzo gas 0,61000 €/Smc"
     }
    ]
   },
   "documenti/duferco/cte/residenziale/FIX_FAMILY_CUN_1_24_MESI.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.743,
-     "testo": "Prezzo gas 0,74300 €/Smc"
+     "prezzo": 0.628,
+     "testo": "Prezzo gas 0,62800 €/Smc"
     }
    ]
   },
   "documenti/duferco/cte/residenziale/FIX_FAMILY_CUN_2_24_MESI.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.739,
-     "testo": "Prezzo gas 0,73900 €/Smc"
+     "prezzo": 0.625,
+     "testo": "Prezzo gas 0,62500 €/Smc"
     }
    ]
   },
   "documenti/duferco/cte/residenziale/FIX_FAMILY_CUN_3_24_MESI.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.731,
-     "testo": "Prezzo gas 0,73100 €/Smc"
+     "prezzo": 0.619,
+     "testo": "Prezzo gas 0,61900 €/Smc"
     }
    ]
   },
   "documenti/duferco/cte/residenziale/FIX_FAMILY_CUN_4_24_MESI.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.745,
-     "testo": "Prezzo gas 0,74500 €/Smc"
+     "prezzo": 0.63,
+     "testo": "Prezzo gas 0,63000 €/Smc"
     }
    ]
   },
   "documenti/duferco/cte/residenziale/FIX_FAMILY_SEMPRE_ZERO_L_24_MESI.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.721,
-     "testo": "Prezzo gas 0,72100 €/Smc"
+     "prezzo": 0.61,
+     "testo": "Prezzo gas 0,61000 €/Smc"
     }
    ]
   },
   "documenti/duferco/cte/residenziale/FIX_FAMILY_SEMPRE_ZERO_M_24_MESI.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.732,
-     "testo": "Prezzo gas 0,73200 €/Smc"
+     "prezzo": 0.618,
+     "testo": "Prezzo gas 0,61800 €/Smc"
     }
    ]
   },
   "documenti/duferco/cte/residenziale/FIX_FAMILY_SEMPRE_ZERO_S_24_MESI.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.739,
-     "testo": "Prezzo gas 0,73900 €/Smc"
+     "prezzo": 0.625,
+     "testo": "Prezzo gas 0,62500 €/Smc"
     }
    ]
   },
   "documenti/duferco/cte/residenziale/FIX_FAMILY_SEMPRE_ZERO_XS_24_MESI.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.739,
-     "testo": "Prezzo gas 0,73900 €/Smc"
+     "prezzo": 0.625,
+     "testo": "Prezzo gas 0,62500 €/Smc"
     }
    ]
   },
-  "documenti/duferco/cte/residenziale/FLEX_FAMILY_BLUES.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "luce",
-     "spread": 0.0385,
-     "testo_spread": "PUN Index GME orario + 0,03850 €/kWh"
-    }
-   ],
-   "ccv": 175.23,
-   "testo_ccv": "commercializzazione vendita 175,23 €/POD/anno"
-  },
-  "documenti/duferco/cte/residenziale/FLEX_FAMILY_COUNTRY.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "luce",
-     "spread": 0.066,
-     "testo_spread": "PUN Index GME orario + 0,06600 €/kWh"
-    }
-   ],
-   "ccv": 97.23,
-   "testo_ccv": "commercializzazione vendita 97,23 €/POD/anno"
-  },
-  "documenti/duferco/cte/residenziale/FLEX_FAMILY_JAZZ (2).pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "gas",
-     "spread": 0.1,
-     "testo_spread": "PSV Day Ahead + 0,10000 €/Smc"
-    }
-   ]
-  },
-  "documenti/duferco/cte/residenziale/FLEX_FAMILY_JAZZ.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "luce",
-     "spread": 0.033,
-     "testo_spread": "PUN Index GME orario + 0,03300 €/kWh"
-    }
-   ],
-   "ccv": 133.23,
-   "testo_ccv": "commercializzazione vendita 133,23 €/POD/anno"
-  },
-  "documenti/duferco/cte/residenziale/FLEX_FAMILY_NEW_AGE.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "luce",
-     "spread": 0.0275,
-     "testo_spread": "PUN Index GME orario + 0,02750 €/kWh"
-    }
-   ],
-   "ccv": 97.23,
-   "testo_ccv": "commercializzazione vendita 97,23 €/POD/anno"
-  },
-  "documenti/duferco/cte/residenziale/FLEX_FAMILY_POP (2).pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "gas",
-     "spread": 0.1,
-     "testo_spread": "PSV Day Ahead + 0,10000 €/Smc"
-    }
-   ]
-  },
-  "documenti/duferco/cte/residenziale/FLEX_FAMILY_POP.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "luce",
-     "spread": 0.0275,
-     "testo_spread": "PUN Index GME orario + 0,02750 €/kWh"
-    }
-   ],
-   "ccv": 115.23,
-   "testo_ccv": "commercializzazione vendita 115,23 €/POD/anno"
-  },
-  "documenti/duferco/cte/residenziale/FLEX_FAMILY_RAP (2).pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "gas",
-     "spread": 0.1,
-     "testo_spread": "PSV Day Ahead + 0,10000 €/Smc"
-    }
-   ]
-  },
-  "documenti/duferco/cte/residenziale/FLEX_FAMILY_RAP.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "luce",
-     "spread": 0.033,
-     "testo_spread": "PUN Index GME orario + 0,03300 €/kWh"
-    }
-   ],
-   "ccv": 157.23,
-   "testo_ccv": "commercializzazione vendita 157,23 €/POD/anno"
-  },
-  "documenti/duferco/cte/residenziale/FLEX_FAMILY_ROCK (2).pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_BLUES - GAS.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -3528,9 +3904,9 @@
     }
    ]
   },
-  "documenti/duferco/cte/residenziale/FLEX_FAMILY_ROCK.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_BLUES - LUCE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -3539,92 +3915,12 @@
      "testo_spread": "PUN Index GME orario + 0,03850 €/kWh"
     }
    ],
-   "ccv": 175.23,
-   "testo_ccv": "commercializzazione vendita 175,23 €/POD/anno"
+   "ccv": 175.11,
+   "testo_ccv": "commercializzazione vendita 175,11 €/POD/anno"
   },
-  "documenti/duferco/cte/residenziale/FLEX_FAMILY_SEMPRE_ZERO_L.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "luce",
-     "spread": 0.0,
-     "testo_spread": "PUN Index GME orario + 0,00000 €/kWh"
-    }
-   ],
-   "ccv": 241.23,
-   "testo_ccv": "commercializzazione vendita 241,23 €/POD/anno"
-  },
-  "documenti/duferco/cte/residenziale/FLEX_FAMILY_SEMPRE_ZERO_M (2).pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "gas",
-     "spread": 0.0,
-     "testo_spread": "PSV Day Ahead + 0,00000 €/Smc"
-    }
-   ]
-  },
-  "documenti/duferco/cte/residenziale/FLEX_FAMILY_SEMPRE_ZERO_M.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "luce",
-     "spread": 0.0,
-     "testo_spread": "PUN Index GME orario + 0,00000 €/kWh"
-    }
-   ],
-   "ccv": 181.23,
-   "testo_ccv": "commercializzazione vendita 181,23 €/POD/anno"
-  },
-  "documenti/duferco/cte/residenziale/FLEX_FAMILY_SEMPRE_ZERO_S (2).pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "gas",
-     "spread": 0.0,
-     "testo_spread": "PSV Day Ahead + 0,00000 €/Smc"
-    }
-   ]
-  },
-  "documenti/duferco/cte/residenziale/FLEX_FAMILY_SEMPRE_ZERO_S.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "luce",
-     "spread": 0.0,
-     "testo_spread": "PUN Index GME orario + 0,00000 €/kWh"
-    }
-   ],
-   "ccv": 145.23,
-   "testo_ccv": "commercializzazione vendita 145,23 €/POD/anno"
-  },
-  "documenti/duferco/cte/residenziale/FLEX_FAMILY_SEMPRE_ZERO_XS.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "luce",
-     "spread": 0.0,
-     "testo_spread": "PUN Index GME orario + 0,00000 €/kWh"
-    }
-   ],
-   "ccv": 121.23,
-   "testo_ccv": "commercializzazione vendita 121,23 €/POD/anno"
-  },
-  "documenti/duferco/cte/residenziale/FLEX_FAMILY_SOUL.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_COUNTRY - LUCE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -3633,34 +3929,308 @@
      "testo_spread": "PUN Index GME orario + 0,06600 €/kWh"
     }
    ],
-   "ccv": 121.23,
-   "testo_ccv": "commercializzazione vendita 121,23 €/POD/anno"
+   "ccv": 97.11,
+   "testo_ccv": "commercializzazione vendita 97,11 €/POD/anno"
   },
-  "documenti/duferco/cte/residenziale/PIANETA_BLU_FLEX (2).pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_JAZZ - GAS.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "variabile",
    "prezzi": [
     {
      "f": "gas",
-     "spread": 0.07,
-     "testo_spread": "PSV Day Ahead + 0,07000 €/Smc"
+     "spread": 0.1,
+     "testo_spread": "PSV Day Ahead + 0,10000 €/Smc"
     }
    ]
   },
-  "documenti/duferco/cte/residenziale/PIANETA_BLU_FLEX.pdf": {
-   "scade": "2026-10-31",
-   "testo": "validità della CTE: OTTOBRE 2026",
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_JAZZ - LUCE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
    "tipo": "variabile",
    "prezzi": [
     {
      "f": "luce",
-     "spread": 0.0077,
-     "testo_spread": "PUN Index GME orario + 0,00770 €/kWh"
+     "spread": 0.033,
+     "testo_spread": "PUN Index GME orario + 0,03300 €/kWh"
     }
    ],
-   "ccv": 96.0,
-   "testo_ccv": "commercializzazione vendita 96,00 €/POD/anno"
+   "ccv": 133.11,
+   "testo_ccv": "commercializzazione vendita 133,11 €/POD/anno"
+  },
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_NEW_AGE - GAS.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas",
+     "spread": 0.1,
+     "testo_spread": "PSV Day Ahead + 0,10000 €/Smc"
+    }
+   ]
+  },
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_NEW_AGE - LUCE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.0275,
+     "testo_spread": "PUN Index GME orario + 0,02750 €/kWh"
+    }
+   ],
+   "ccv": 97.11,
+   "testo_ccv": "commercializzazione vendita 97,11 €/POD/anno"
+  },
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_POP - GAS.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas",
+     "spread": 0.1,
+     "testo_spread": "PSV Day Ahead + 0,10000 €/Smc"
+    }
+   ]
+  },
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_POP - LUCE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.0275,
+     "testo_spread": "PUN Index GME orario + 0,02750 €/kWh"
+    }
+   ],
+   "ccv": 115.11,
+   "testo_ccv": "commercializzazione vendita 115,11 €/POD/anno"
+  },
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_RAP - GAS.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas",
+     "spread": 0.1,
+     "testo_spread": "PSV Day Ahead + 0,10000 €/Smc"
+    }
+   ]
+  },
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_RAP - LUCE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.033,
+     "testo_spread": "PUN Index GME orario + 0,03300 €/kWh"
+    }
+   ],
+   "ccv": 157.11,
+   "testo_ccv": "commercializzazione vendita 157,11 €/POD/anno"
+  },
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_ROCK - GAS.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas",
+     "spread": 0.12,
+     "testo_spread": "PSV Day Ahead + 0,12000 €/Smc"
+    }
+   ]
+  },
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_ROCK - LUCE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.0385,
+     "testo_spread": "PUN Index GME orario + 0,03850 €/kWh"
+    }
+   ],
+   "ccv": 175.11,
+   "testo_ccv": "commercializzazione vendita 175,11 €/POD/anno"
+  },
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_SEMPRE_ZERO_L - GAS.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas",
+     "spread": 0.0,
+     "testo_spread": "PSV Day Ahead + 0,00000 €/Smc"
+    }
+   ]
+  },
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_SEMPRE_ZERO_L - LUCE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.0,
+     "testo_spread": "PUN Index GME orario + 0,00000 €/kWh"
+    }
+   ],
+   "ccv": 241.11,
+   "testo_ccv": "commercializzazione vendita 241,11 €/POD/anno"
+  },
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_SEMPRE_ZERO_L_CLIMA_CARE - GAS.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas",
+     "spread": 0.0,
+     "testo_spread": "PSV Day Ahead + 0,00000 €/Smc"
+    }
+   ]
+  },
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_SEMPRE_ZERO_L_CLIMA_CARE - LUCE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.0,
+     "testo_spread": "PUN Index GME orario + 0,00000 €/kWh"
+    }
+   ],
+   "ccv": 241.11,
+   "testo_ccv": "commercializzazione vendita 241,11 €/POD/anno"
+  },
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_SEMPRE_ZERO_M - GAS.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas",
+     "spread": 0.0,
+     "testo_spread": "PSV Day Ahead + 0,00000 €/Smc"
+    }
+   ]
+  },
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_SEMPRE_ZERO_M - LUCE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.0,
+     "testo_spread": "PUN Index GME orario + 0,00000 €/kWh"
+    }
+   ],
+   "ccv": 181.11,
+   "testo_ccv": "commercializzazione vendita 181,11 €/POD/anno"
+  },
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_SEMPRE_ZERO_M_CLIMA_CARE - GAS.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas",
+     "spread": 0.0,
+     "testo_spread": "PSV Day Ahead + 0,00000 €/Smc"
+    }
+   ]
+  },
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_SEMPRE_ZERO_M_CLIMA_CARE - LUCE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.0,
+     "testo_spread": "PUN Index GME orario + 0,00000 €/kWh"
+    }
+   ],
+   "ccv": 181.11,
+   "testo_ccv": "commercializzazione vendita 181,11 €/POD/anno"
+  },
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_SEMPRE_ZERO_S - GAS.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas",
+     "spread": 0.0,
+     "testo_spread": "PSV Day Ahead + 0,00000 €/Smc"
+    }
+   ]
+  },
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_SEMPRE_ZERO_S - LUCE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.0,
+     "testo_spread": "PUN Index GME orario + 0,00000 €/kWh"
+    }
+   ],
+   "ccv": 145.11,
+   "testo_ccv": "commercializzazione vendita 145,11 €/POD/anno"
+  },
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_SEMPRE_ZERO_XS - GAS.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas",
+     "spread": 0.0,
+     "testo_spread": "PSV Day Ahead + 0,00000 €/Smc"
+    }
+   ]
+  },
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_SEMPRE_ZERO_XS - LUCE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.0,
+     "testo_spread": "PUN Index GME orario + 0,00000 €/kWh"
+    }
+   ],
+   "ccv": 121.11,
+   "testo_ccv": "commercializzazione vendita 121,11 €/POD/anno"
+  },
+  "documenti/duferco/cte/residenziale/FLEX_FAMILY_SOUL - LUCE.pdf": {
+   "scade": "2026-12-31",
+   "testo": "validità della CTE: DICEMBRE 2026",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.066,
+     "testo_spread": "PUN Index GME orario + 0,06600 €/kWh"
+    }
+   ],
+   "ccv": 121.11,
+   "testo_ccv": "commercializzazione vendita 121,11 €/POD/anno"
   },
   "documenti/edison/cte/business/02 - CE_WORLD_BUSINESS_GAS.pdf": {
    "scade": "2026-12-09",
@@ -7204,8 +7774,8 @@
    "testo_ccv": "Commercializzazione Fissi (CCF) 136,32 Euro/POD/Anno"
   },
   "documenti/gestori/vivienergia/cte/residenziale/VIVIfull_gas.pdf": {
-   "scade": "2026-11-05",
-   "testo": "Validità Offerta: dal 08/10/26 al 05/11/26",
+   "scade": "2027-01-07",
+   "testo": "Validità Offerta: dal 04/12/26 al 07/01/27",
    "prezzi": [
     {
      "f": "gas"
@@ -7215,8 +7785,8 @@
    "testo_ccv": "Corrispettivo annuo 129,00 €/PdR/anno"
   },
   "documenti/gestori/vivienergia/cte/residenziale/VIVIfull_luce.pdf": {
-   "scade": "2026-11-05",
-   "testo": "Validità Offerta: dal 08/10/26 al 05/11/26",
+   "scade": "2027-01-07",
+   "testo": "Validità Offerta: dal 04/12/26 al 07/01/27",
    "prezzi": [
     {
      "f": "luce"
@@ -7226,8 +7796,8 @@
    "testo_ccv": "Corrispettivo annuo 129,00 €/POD/anno"
   },
   "documenti/gestori/vivienergia/cte/residenziale/VIVIleggero Market Gas.pdf": {
-   "scade": "2026-11-05",
-   "testo": "Validità Offerta: dal 08/10/26 al 05/11/26",
+   "scade": "2027-01-07",
+   "testo": "Validità Offerta: dal 04/12/26 al 07/01/27",
    "prezzi": [
     {
      "f": "gas"
@@ -7237,8 +7807,8 @@
    "testo_ccv": "Corrispettivo annuo 129,00 €/PdR/anno"
   },
   "documenti/gestori/vivienergia/cte/residenziale/VIVIleggero market luce.pdf": {
-   "scade": "2026-11-05",
-   "testo": "Validità Offerta: dal 08/10/26 al 05/11/26",
+   "scade": "2027-01-07",
+   "testo": "Validità Offerta: dal 04/12/26 al 07/01/27",
    "prezzi": [
     {
      "f": "luce"
@@ -7248,8 +7818,8 @@
    "testo_ccv": "Corrispettivo annuo 129,00 €/POD/anno"
   },
   "documenti/gestori/vivienergia/cte/residenziale/VIVIprice Gas.pdf": {
-   "scade": "2026-10-29",
-   "testo": "Validità Offerta: dal 23/10/26 al 29/10/26",
+   "scade": "2026-12-16",
+   "testo": "Validità Offerta: dal 04/12/26 al 16/12/26",
    "prezzi": [
     {
      "f": "gas"
@@ -7259,22 +7829,22 @@
    "testo_ccv": "Corrispettivo annuo 150,00 €/PdR/anno"
   },
   "documenti/gestori/vivienergia/cte/residenziale/VIVIprice Luce.pdf": {
-   "scade": "2026-10-29",
-   "testo": "Validità Offerta: dal 23/10/26 al 29/10/26",
+   "scade": "2026-12-16",
+   "testo": "Validità Offerta: dal 04/12/26 al 16/12/26",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.21,
-     "testo": "F0 = 0,2100 €/kWh"
+     "prezzo": 0.2061,
+     "testo": "F0 = 0,2061 €/kWh"
     }
    ],
    "ccv": 150.0,
    "testo_ccv": "Corrispettivo annuo 150,00 €/POD/anno"
   },
   "documenti/gestori/vivienergia/cte/residenziale/VIVIup Basic Gas.pdf": {
-   "scade": "2026-11-05",
-   "testo": "Validità Offerta: dal 08/10/26 al 05/11/26",
+   "scade": "2027-01-07",
+   "testo": "Validità Offerta: dal 04/12/26 al 07/01/27",
    "prezzi": [
     {
      "f": "gas"
@@ -7284,8 +7854,8 @@
    "testo_ccv": "Corrispettivo annuo 144,00 €/PdR/anno"
   },
   "documenti/gestori/vivienergia/cte/residenziale/VIVIup Basic Luce.pdf": {
-   "scade": "2026-11-05",
-   "testo": "Validità Offerta: dal 08/10/26 al 05/11/26",
+   "scade": "2027-01-07",
+   "testo": "Validità Offerta: dal 04/12/26 al 07/01/27",
    "prezzi": [
     {
      "f": "luce"
@@ -7295,8 +7865,8 @@
    "testo_ccv": "Corrispettivo annuo 144,00 €/POD/anno"
   },
   "documenti/gestori/vivienergia/cte/residenziale/VIVIup Light Gas.pdf": {
-   "scade": "2026-11-05",
-   "testo": "Validità Offerta: dal 08/10/26 al 05/11/26",
+   "scade": "2027-01-07",
+   "testo": "Validità Offerta: dal 04/12/26 al 07/01/27",
    "prezzi": [
     {
      "f": "gas"
@@ -7306,8 +7876,8 @@
    "testo_ccv": "Corrispettivo annuo 96,00 €/PdR/anno"
   },
   "documenti/gestori/vivienergia/cte/residenziale/VIVIup Light Luce.pdf": {
-   "scade": "2026-11-05",
-   "testo": "Validità Offerta: dal 08/10/26 al 05/11/26",
+   "scade": "2027-01-07",
+   "testo": "Validità Offerta: dal 04/12/26 al 07/01/27",
    "prezzi": [
     {
      "f": "luce"
@@ -7317,8 +7887,8 @@
    "testo_ccv": "Corrispettivo annuo 96,00 €/POD/anno"
   },
   "documenti/gestori/vivienergia/cte/residenziale/VIVIup Super Gas.pdf": {
-   "scade": "2026-11-05",
-   "testo": "Validità Offerta: dal 08/10/26 al 05/11/26",
+   "scade": "2027-01-07",
+   "testo": "Validità Offerta: dal 04/12/26 al 07/01/27",
    "prezzi": [
     {
      "f": "gas"
@@ -7328,8 +7898,8 @@
    "testo_ccv": "Corrispettivo annuo 192,00 €/PdR/anno"
   },
   "documenti/gestori/vivienergia/cte/residenziale/VIVIup Super Luce.pdf": {
-   "scade": "2026-11-05",
-   "testo": "Validità Offerta: dal 08/10/26 al 05/11/26",
+   "scade": "2027-01-07",
+   "testo": "Validità Offerta: dal 04/12/26 al 07/01/27",
    "prezzi": [
     {
      "f": "luce"
@@ -7938,9 +8508,9 @@
    "ccv": 180.0,
    "testo_ccv": "Costo fisso anno (escluse imposte e tasse) 180 €/anno"
   },
-  "documenti/iren/cte/residenziale/IREN 10 PER TRE GAS VARIABILE PSV 2023.pdf": {
+  "documenti/iren/cte/residenziale/IREN 10 PER TRE GAS VARIABILE NEW.pdf": {
    "scade": "2026-12-14",
-   "testo": "Adesioni valide dal 14/09/2026 al 14/12/2026",
+   "testo": "Adesioni valide dal 11/11/2026 al 14/12/2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -7952,9 +8522,9 @@
    "ccv": 80.6,
    "testo_ccv": "Quota fissa 80,60 €/anno"
   },
-  "documenti/iren/cte/residenziale/IREN 10 PER TRE LUCE VARIABILE.pdf": {
+  "documenti/iren/cte/residenziale/IREN 10 PER TRE LUCE VARIABILE NEW.pdf": {
    "scade": "2026-12-14",
-   "testo": "Adesioni valide dal 14/09/2026 al 14/12/2026",
+   "testo": "Adesioni valide dal 11/11/2026 al 14/12/2026",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -9391,9 +9961,9 @@
    "ccv": 144.0,
    "testo_ccv": "Corrispettivo annuo Corrispettivo per il servizio di commercializzazione: 144 €/POD/anno"
   },
-  "documenti/stream/cte-business/EE_COMMUNITY_AU.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
+  "documenti/stream/cte-business/COMMUNITY AU - scadenza 31-12-2026.pdf": {
+   "scade": "2026-12-31",
+   "testo": "richieste effettuate entro il 31/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -9401,9 +9971,9 @@
     }
    ]
   },
-  "documenti/stream/cte-business/EE_COMPANY_AU.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
+  "documenti/stream/cte-business/COMPANY AU - scadenza 31-12-2026.pdf": {
+   "scade": "2026-12-31",
+   "testo": "richieste effettuate entro il 31/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -9411,9 +9981,9 @@
     }
    ]
   },
-  "documenti/stream/cte-business/EE_FAMILY AU.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
+  "documenti/stream/cte-business/EE MEDIUM AU - scadenza 31-12-2026.pdf": {
+   "scade": "2026-12-31",
+   "testo": "richieste effettuate entro il 31/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -9421,53 +9991,15 @@
     }
    ]
   },
-  "documenti/stream/cte-business/EE_MEDIUM AU.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
+  "documenti/stream/cte-business/FAMILY AU - scadenza 31-12-2026.pdf": {
+   "scade": "2026-12-31",
+   "testo": "richieste effettuate entro il 31/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce"
     }
    ]
-  },
-  "documenti/stream/cte-business/EE_MEDIUM.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "luce",
-     "prezzo": 0.148687,
-     "testo": "Corrispettivo per il consumoM 0,148687 Euro/kWh"
-    }
-   ],
-   "ccv": 144.0,
-   "testo_ccv": "Corrispettivo annuo 12,000000 Euro/mese"
-  },
-  "documenti/stream/cte-business/EE_SMALL AU.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "luce"
-    }
-   ]
-  },
-  "documenti/stream/cte-business/EE_SMALL.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "luce",
-     "prezzo": 0.148687,
-     "testo": "Corrispettivo per il consumoM 0,148687 Euro/kWh"
-    }
-   ],
-   "ccv": 144.0,
-   "testo_ccv": "Corrispettivo annuo 12,000000 Euro/mese"
   },
   "documenti/stream/cte-business/GAS_COMMUNITY_AU.pdf": {
    "scade": "2026-12-31",
@@ -9505,18 +10037,6 @@
     }
    ]
   },
-  "documenti/stream/cte-business/GAS_MEDIUM.pdf": {
-   "scade": "2026-12-31",
-   "testo": "richieste effettuate entro il 31/12/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "gas",
-     "prezzo": 0.6,
-     "testo": "Corrispettivo Gas 0,600 Euro/Smc"
-    }
-   ]
-  },
   "documenti/stream/cte-business/GAS_MEDIUM_AU.pdf": {
    "scade": "2026-12-31",
    "testo": "richieste effettuate entro il 31/12/2026",
@@ -9541,21 +10061,19 @@
     }
    ]
   },
-  "documenti/stream/cte-business/GAS_SMALL.pdf": {
+  "documenti/stream/cte-business/SMALL AU - scadenza 31-12-2026.pdf": {
    "scade": "2026-12-31",
    "testo": "richieste effettuate entro il 31/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
-     "f": "gas",
-     "prezzo": 0.6,
-     "testo": "Corrispettivo Gas 0,600 Euro/Smc"
+     "f": "luce"
     }
    ]
   },
-  "documenti/stream/cte-residenziale/EE_COMMUNITY.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
+  "documenti/stream/cte-residenziale/COMPANY - scadenza 31-12-2026.pdf": {
+   "scade": "2026-12-31",
+   "testo": "richieste effettuate entro il 31/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -9567,9 +10085,9 @@
    "ccv": 144.0,
    "testo_ccv": "Corrispettivo annuo 12,000000 Euro/mese"
   },
-  "documenti/stream/cte-residenziale/EE_COMPANY.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
+  "documenti/stream/cte-residenziale/EE_COMMUNITY - scadenza 31-12-2026.pdf": {
+   "scade": "2026-12-31",
+   "testo": "richieste effettuate entro il 31/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -9581,9 +10099,37 @@
    "ccv": 144.0,
    "testo_ccv": "Corrispettivo annuo 12,000000 Euro/mese"
   },
-  "documenti/stream/cte-residenziale/EE_FAMILY.pdf": {
-   "scade": "2026-10-31",
-   "testo": "richieste effettuate entro il 31/10/2026",
+  "documenti/stream/cte-residenziale/EE_FAMILY - scadenza 31-12-2026.pdf": {
+   "scade": "2026-12-31",
+   "testo": "richieste effettuate entro il 31/12/2026",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "luce",
+     "prezzo": 0.148687,
+     "testo": "Corrispettivo per il consumoM 0,148687 Euro/kWh"
+    }
+   ],
+   "ccv": 144.0,
+   "testo_ccv": "Corrispettivo annuo 12,000000 Euro/mese"
+  },
+  "documenti/stream/cte-residenziale/EE_MEDIUM - scadenza 31-12-2026.pdf": {
+   "scade": "2026-12-31",
+   "testo": "richieste effettuate entro il 31/12/2026",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "luce",
+     "prezzo": 0.148687,
+     "testo": "Corrispettivo per il consumoM 0,148687 Euro/kWh"
+    }
+   ],
+   "ccv": 144.0,
+   "testo_ccv": "Corrispettivo annuo 12,000000 Euro/mese"
+  },
+  "documenti/stream/cte-residenziale/EE_SMALL_scadenza_31-12-2026.pdf": {
+   "scade": "2026-12-31",
+   "testo": "richieste effettuate entro il 31/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -9620,6 +10166,30 @@
    ]
   },
   "documenti/stream/cte-residenziale/GAS_FAMILY.pdf": {
+   "scade": "2026-12-31",
+   "testo": "richieste effettuate entro il 31/12/2026",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "gas",
+     "prezzo": 0.6,
+     "testo": "Corrispettivo Gas 0,600 Euro/Smc"
+    }
+   ]
+  },
+  "documenti/stream/cte-residenziale/GAS_MEDIUM.pdf": {
+   "scade": "2026-12-31",
+   "testo": "richieste effettuate entro il 31/12/2026",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "gas",
+     "prezzo": 0.6,
+     "testo": "Corrispettivo Gas 0,600 Euro/Smc"
+    }
+   ]
+  },
+  "documenti/stream/cte-residenziale/GAS_SMALL.pdf": {
    "scade": "2026-12-31",
    "testo": "richieste effettuate entro il 31/12/2026",
    "tipo": "fisso",
