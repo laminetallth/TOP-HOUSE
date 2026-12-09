@@ -221,10 +221,10 @@
   },
   "iren": {
    "offerte": {
-    "business-gas": 2,
-    "business-luce": 3,
-    "residenziale-gas": 4,
-    "residenziale-luce": 4
+    "business-gas": 1,
+    "business-luce": 1,
+    "residenziale-gas": 7,
+    "residenziale-luce": 9
    },
    "prossima_scadenza": "2026-12-14",
    "partner": [
