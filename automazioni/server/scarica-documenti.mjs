@@ -65,7 +65,8 @@ async function gwdrive() {
     const page = await context.newPage();
     const elenco = [];
     try {
-        await login(page, { url: "https://gwdrive.it/", utente: segreto("GREENWORLD_USER"), password: segreto("GREENWORLD_PASSWORD") });
+        await login(page, { url: "https://gwdrive.it/login", utente: process.env.GWDRIVE_USER || segreto("GREENWORLD_USER"), password: process.env.GWDRIVE_PASSWORD || segreto("GREENWORLD_PASSWORD") });
+        console.log("GW Drive dopo il login:", page.url(), (await page.evaluate(() => document.body.innerText)).replace(/\s+/g, " ").slice(0, 300));
         await page.goto("https://gwdrive.it/commercial/files", { waitUntil: "domcontentloaded", timeout: 60000 });
         if (!/Categorie|I Miei File/i.test(await page.content())) { await fotoErrore(page, "gwdrive-login"); throw new Error("LOGIN_GWDRIVE: accesso non riuscito"); }
         // Elenco completo (GW_FILE = "elenco"): visita tutte le cartelle e annota i file con la data

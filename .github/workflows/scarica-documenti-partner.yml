@@ -34,6 +34,8 @@ jobs:
           PROMUP_PASSWORD: ${{ secrets.PROMUP_PASSWORD }}
           GREENWORLD_USER: ${{ secrets.GREENWORLD_USER }}
           GREENWORLD_PASSWORD: ${{ secrets.GREENWORLD_PASSWORD }}
+          GWDRIVE_USER: ${{ secrets.GWDRIVE_USER }}
+          GWDRIVE_PASSWORD: ${{ secrets.GWDRIVE_PASSWORD }}
           GW_FILE: ${{ inputs.gw_file }}
           GDRIVE_FILE: ${{ inputs.gdrive_file }}
           PROMUP_POST: ${{ inputs.promup_post }}
