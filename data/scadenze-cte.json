@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-10",
  "file": {
   "documenti/a2a/cte/business/A2A Start Pro Gas.pdf": {
    "scade": "2026-12-09",
@@ -8837,32 +8837,9 @@
    "ccv": 192.0,
    "testo_ccv": "Costo fisso annuo 192 €/anno"
   },
-  "documenti/plenitude/cte/residenziale/FIXA BLACK FRIDAY.pdf": {
-   "scade": "2026-12-03",
-   "testo": "valida dal 24/11/26 al 03/12/26",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "luce",
-     "prezzo": 0.1606,
-     "testo": "Corrispettivo Luce 0,1606 euro/kWh",
-     "scontato": 0.15257,
-     "testo_sconto": "5% · Sconti e/o bonus Quanto sopra riportato in termini di stima della spesa annua e condizioni economiche non include gli sconti sotto riportati in quanto condizion"
-    },
-    {
-     "f": "gas",
-     "prezzo": 0.76,
-     "testo": "Corrispettivo Gas 0,76 euro/Smc",
-     "scontato": 0.722,
-     "testo_sconto": "5% · Sconti e/o bonus Quanto sopra riportato in termini di stima della spesa annua e condizioni economiche non include gli sconti sotto riportati in quanto condizion"
-    }
-   ],
-   "ccv": 144.0,
-   "testo_ccv": "Corrispettivo annuo: Commercializzazione e Vendita 144 euro/anno"
-  },
   "documenti/plenitude/cte/residenziale/FIXA TIME 12 BASE.pdf": {
-   "scade": "2026-12-03",
-   "testo": "valida dal 24/11/26 al 03/12/26",
+   "scade": "2026-12-15",
+   "testo": "valida dal 04/12/26 al 15/12/26",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -8882,6 +8859,29 @@
    ],
    "ccv": 96.0,
    "testo_ccv": "Corrispettivo annuo: Commercializzazione e Vendita 96 euro/anno"
+  },
+  "documenti/plenitude/cte/residenziale/FIXA TIME 24 BASE.pdf": {
+   "scade": "2026-12-15",
+   "testo": "valida dal 04/12/26 al 15/12/26",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "luce",
+     "prezzo": 0.1606,
+     "testo": "Corrispettivo Luce 0,1606 euro/kWh",
+     "scontato": 0.15257,
+     "testo_sconto": "5% · Sconti e/o bonus Quanto sopra riportato in termini di stima della spesa annua e condizioni economiche non include gli sconti sotto riportati in quanto condizion"
+    },
+    {
+     "f": "gas",
+     "prezzo": 0.76,
+     "testo": "Corrispettivo Gas 0,76 euro/Smc",
+     "scontato": 0.722,
+     "testo_sconto": "5% · Sconti e/o bonus Quanto sopra riportato in termini di stima della spesa annua e condizioni economiche non include gli sconti sotto riportati in quanto condizion"
+    }
+   ],
+   "ccv": 144.0,
+   "testo_ccv": "Corrispettivo annuo: Commercializzazione e Vendita 144 euro/anno"
   },
   "documenti/plenitude/cte/residenziale/FLEXI PERTINENZE BASE.pdf": {
    "scade": "2026-12-15",

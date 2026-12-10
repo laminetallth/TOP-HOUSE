@@ -1,14 +1,14 @@
 {
- "aggiornato": "2026-12-09",
+ "aggiornato": "2026-12-10",
  "gestori": {
   "a2a": {
    "offerte": {
-    "business-gas": 3,
-    "business-luce": 3,
-    "residenziale-gas": 4,
-    "residenziale-luce": 5
+    "business-gas": 2,
+    "business-luce": 1,
+    "residenziale-gas": 2,
+    "residenziale-luce": 2
    },
-   "prossima_scadenza": "2026-12-09",
+   "prossima_scadenza": "2027-01-10",
    "partner": []
   },
   "agn-energia": {
@@ -40,11 +40,11 @@
   "audax": {
    "offerte": {
     "business-gas": 5,
-    "business-luce": 21,
-    "residenziale-gas": 4,
-    "residenziale-luce": 4
+    "business-luce": 20,
+    "residenziale-gas": 3,
+    "residenziale-luce": 3
    },
-   "prossima_scadenza": "2026-12-09",
+   "prossima_scadenza": "2027-01-31",
    "partner": [
     "GreenWorld",
     "PromUp"
@@ -105,14 +105,11 @@
   },
   "edison": {
    "offerte": {
-    "business-gas": 20,
-    "business-luce": 17,
-    "condominio-gas": 19,
-    "condominio-luce": 14,
-    "residenziale-gas": 22,
-    "residenziale-luce": 6
+    "business-gas": 1,
+    "business-luce": 1,
+    "residenziale-gas": 1
    },
-   "prossima_scadenza": "2026-12-09",
+   "prossima_scadenza": null,
    "partner": [
     "PromUp"
    ]
@@ -249,8 +246,8 @@
    "offerte": {
     "business-gas": 3,
     "business-luce": 1,
-    "residenziale-gas": 5,
-    "residenziale-luce": 3
+    "residenziale-gas": 7,
+    "residenziale-luce": 5
    },
    "prossima_scadenza": "2026-12-15",
    "partner": [
@@ -265,14 +262,6 @@
     "residenziale-luce": 3
    },
    "prossima_scadenza": "2026-12-31",
-   "partner": []
-  },
-  "segno-verde": {
-   "offerte": {
-    "residenziale-gas": 4,
-    "residenziale-luce": 4
-   },
-   "prossima_scadenza": "2026-12-09",
    "partner": []
   },
   "simecom": {
@@ -313,16 +302,6 @@
    "partner": [
     "GreenWorld"
    ]
-  },
-  "union": {
-   "offerte": {
-    "business-gas": 1,
-    "business-luce": 1,
-    "residenziale-gas": 1,
-    "residenziale-luce": 1
-   },
-   "prossima_scadenza": "2026-12-09",
-   "partner": []
   },
   "unoenergy": {
    "offerte": {
