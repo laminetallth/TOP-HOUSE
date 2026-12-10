@@ -234,23 +234,47 @@
     "nota": "07/12: EKO ha riorganizzato la cartella Sales (vecchi documenti in \"Vecchi docs\"); aggiornati Percorso Rete Vendita Day1, Settimana2, Settimana3 (versioni _Drive del 10/11). Il resto era gia' nel Drive."
   },
   "bwc_plenitude": {
-    "controllato": "2026-12-07",
+    "controllato": "2026-12-10",
     "file": [
       [
-        "Consumer/ENI/VADEMECUM/ENI COMPILAZIONE PDA.pdf",
+        "Business/ENI/MODULISTICA/PDA/PDA BUS GAS.pdf",
+        2584761
+      ],
+      [
+        "Business/ENI/MODULISTICA/PDA/PDA BUS LUCE.pdf",
+        2438286
+      ],
+      [
+        "Business/ENI/OFFERTE/CTE FISSE/PLACET FISSO ALTRI USI BASE.pdf",
+        327116
+      ],
+      [
+        "Business/ENI/OFFERTE/CTE VARIABILI/PLACET VARIABILE ALTRI USI BASE.pdf",
+        338115
+      ],
+      [
+        "Business/ENI/OFFERTE/CTE VARIABILI/TREND BUSINESS BASE GAS.pdf",
+        327578
+      ],
+      [
+        "Business/ENI/OFFERTE/CTE VARIABILI/TREND BUSINESS BASE LUCE.pdf",
+        364989
+      ],
+      [
+        "Business/ENI/VADEMECUM/ENI COMPILAZIONE PDA.pdf",
         379259
       ],
       [
-        "Consumer/ENI/VADEMECUM/VADEMECUM ENI PLENITUDE AGGIORNATO 01.12.pdf",
+        "Business/ENI/VADEMECUM/VADEMECUM ENI PLENITUDE AGGIORNATO 01.12.pdf",
         971515
       ],
       [
-        "Consumer/ENI/OFFERTE/CTE FISSE/FIXA BLACK FRIDAY.pdf",
-        533940
+        "Consumer/ENI/OFFERTE/CTE FISSE/FIXA TIME 12 BASE.pdf",
+        534776
       ],
       [
-        "Consumer/ENI/OFFERTE/CTE FISSE/FIXA TIME 12 BASE.pdf",
-        535018
+        "Consumer/ENI/OFFERTE/CTE FISSE/FIXA TIME 24 BASE.pdf",
+        533630
       ],
       [
         "Consumer/ENI/OFFERTE/CTE FISSE/FLEXI PERTINENZE BASE.pdf",
@@ -277,6 +301,10 @@
         573858
       ],
       [
+        "Consumer/ENI/PDA/PDA LUCE E GAS RESIDENZIALE.pdf",
+        1081298
+      ],
+      [
         "Consumer/ENI/POLIZZE ANCILLARI/2024 11_POLIZZE ANCILLARI 1.4 (1).pdf",
         1789616
       ],
@@ -293,43 +321,15 @@
         677308
       ],
       [
-        "Consumer/ENI/PDA/PDA LUCE E GAS RESIDENZIALE.pdf",
-        1081298
-      ],
-      [
-        "Business/ENI/VADEMECUM/ENI COMPILAZIONE PDA.pdf",
+        "Consumer/ENI/VADEMECUM/ENI COMPILAZIONE PDA.pdf",
         379259
       ],
       [
-        "Business/ENI/VADEMECUM/VADEMECUM ENI PLENITUDE AGGIORNATO 01.12.pdf",
+        "Consumer/ENI/VADEMECUM/VADEMECUM ENI PLENITUDE AGGIORNATO 01.12.pdf",
         971515
-      ],
-      [
-        "Business/ENI/OFFERTE/CTE FISSE/PLACET FISSO ALTRI USI BASE.pdf",
-        327116
-      ],
-      [
-        "Business/ENI/OFFERTE/CTE VARIABILI/PLACET VARIABILE ALTRI USI BASE.pdf",
-        338115
-      ],
-      [
-        "Business/ENI/OFFERTE/CTE VARIABILI/TREND BUSINESS BASE GAS.pdf",
-        327578
-      ],
-      [
-        "Business/ENI/OFFERTE/CTE VARIABILI/TREND BUSINESS BASE LUCE.pdf",
-        364989
-      ],
-      [
-        "Business/ENI/MODULISTICA/PDA/PDA BUS GAS.pdf",
-        2584761
-      ],
-      [
-        "Business/ENI/MODULISTICA/PDA/PDA BUS LUCE.pdf",
-        2438286
       ]
     ],
-    "nota": "02/11: controllato, 20 file invariati. 03/11: controllato, 20 file invariati. 30/11: nuove Fixa Black Friday (24/11-03/12), Placet fisso/variabile domestico e altri usi; aggiornate Fixa Time 12, Flexi Pertinenze, Trend Casa, Trend Business, Tutela vulnerabilità; tolta Fixa Time 24 Base; vademecum business 02.11. 07/12: nuovo VADEMECUM ENI PLENITUDE AGGIORNATO 01.12 (unico per consumer e business): sostituiti 06.03 e business 02.11."
+    "nota": "02/11: controllato, 20 file invariati. 03/11: controllato, 20 file invariati. 30/11: nuove Fixa Black Friday (24/11-03/12), Placet fisso/variabile domestico e altri usi; aggiornate Fixa Time 12, Flexi Pertinenze, Trend Casa, Trend Business, Tutela vulnerabilità; tolta Fixa Time 24 Base; vademecum business 02.11. 07/12: nuovo VADEMECUM ENI PLENITUDE AGGIORNATO 01.12 (unico per consumer e business): sostituiti 06.03 e business 02.11. 10/12: aggiornata Fixa Time 12 Base e aggiunta Fixa Time 24 Base (valide 04/12-15/12); tolta Fixa Black Friday (scaduta 03/12); aggiornate PDA residenziale e business e polizze totali."
   },
   "greenworld": {
     "controllato": "2026-11-30",
