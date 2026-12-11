@@ -1,14 +1,14 @@
 {
- "aggiornato": "2026-12-10",
+ "aggiornato": "2026-12-11",
  "gestori": {
   "a2a": {
    "offerte": {
     "business-gas": 2,
     "business-luce": 1,
-    "residenziale-gas": 2,
-    "residenziale-luce": 2
+    "residenziale-gas": 3,
+    "residenziale-luce": 4
    },
-   "prossima_scadenza": "2027-01-10",
+   "prossima_scadenza": "2026-12-22",
    "partner": []
   },
   "agn-energia": {
@@ -25,14 +25,10 @@
   },
   "alperia": {
    "offerte": {
-    "business-gas": 7,
-    "business-luce": 10,
-    "condominio-gas": 2,
-    "condominio-luce": 4,
-    "residenziale-gas": 8,
-    "residenziale-luce": 12
+    "residenziale-gas": 1,
+    "residenziale-luce": 1
    },
-   "prossima_scadenza": "2026-12-10",
+   "prossima_scadenza": null,
    "partner": [
     "GreenWorld"
    ]
@@ -56,10 +52,10 @@
     "business-luce": 19,
     "condominio-gas": 1,
     "condominio-luce": 1,
-    "residenziale-gas": 15,
-    "residenziale-luce": 15
+    "residenziale-gas": 5,
+    "residenziale-luce": 5
    },
-   "prossima_scadenza": "2026-12-10",
+   "prossima_scadenza": "2027-01-13",
    "partner": [
     "PromUp"
    ]
