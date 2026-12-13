@@ -1,19 +1,24 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "source": "GME / ARERA tramite A4Energie",
   "pun": {
-    "value": 0.21397,
+    "value": 0.21028,
     "unit": "€/kWh",
-    "date": "2026-12-12",
-    "change": -8.46
+    "date": "2026-12-13",
+    "change": -1.72
   },
   "psv": {
     "value": 0.78772,
     "unit": "€/Smc",
-    "date": "2026-12-12",
-    "change": -12.66
+    "date": "2026-12-13",
+    "change": 0.0
   },
   "history": [
+    {
+      "date": "2026-12-13",
+      "pun": 0.21028,
+      "psv": 0.78772
+    },
     {
       "date": "2026-12-12",
       "pun": 0.21397,
