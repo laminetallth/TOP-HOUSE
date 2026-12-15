@@ -4,9 +4,9 @@
   "a2a": {
    "offerte": {
     "business-gas": 2,
-    "business-luce": 1,
-    "residenziale-gas": 3,
-    "residenziale-luce": 4
+    "business-luce": 2,
+    "residenziale-gas": 4,
+    "residenziale-luce": 5
    },
    "prossima_scadenza": "2026-12-22",
    "partner": []
@@ -36,11 +36,11 @@
   "audax": {
    "offerte": {
     "business-gas": 5,
-    "business-luce": 20,
+    "business-luce": 21,
     "residenziale-gas": 3,
     "residenziale-luce": 3
    },
-   "prossima_scadenza": "2027-01-31",
+   "prossima_scadenza": "2026-12-15",
    "partner": [
     "GreenWorld",
     "PromUp"
@@ -101,11 +101,14 @@
   },
   "edison": {
    "offerte": {
-    "business-gas": 1,
-    "business-luce": 1,
-    "residenziale-gas": 1
+    "business-gas": 20,
+    "business-luce": 17,
+    "condominio-gas": 19,
+    "condominio-luce": 14,
+    "residenziale-gas": 21,
+    "residenziale-luce": 6
    },
-   "prossima_scadenza": null,
+   "prossima_scadenza": "2026-12-16",
    "partner": [
     "PromUp"
    ]
@@ -124,8 +127,8 @@
   "enel-digital": {
    "offerte": {
     "business-gas": 2,
-    "business-luce": 2,
-    "residenziale-gas": 2,
+    "business-luce": 3,
+    "residenziale-gas": 3,
     "residenziale-luce": 3
    },
    "prossima_scadenza": "2026-12-16",

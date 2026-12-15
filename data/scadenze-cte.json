@@ -1,34 +1,6 @@
 {
  "aggiornato": "2026-12-15",
  "file": {
-  "documenti/a2a/cte/business/A2A Start Pro Gas.pdf": {
-   "scade": "2026-12-09",
-   "testo": "richieste effettuate dal 26/11/2026 al 09/12/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "gas",
-     "prezzo": 0.8,
-     "testo": "Prezzo gas naturale 0,8000 €/Smc"
-    }
-   ],
-   "ccv": 114.0,
-   "testo_ccv": "Corrispettivo annuo 114,00 €/PDR/anno"
-  },
-  "documenti/a2a/cte/business/A2A Start Pro Luce.pdf": {
-   "scade": "2026-12-09",
-   "testo": "richieste effettuate dal 26/11/2026 al 09/12/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "luce",
-     "prezzo": 0.213,
-     "testo": "F0: 0,21300 €/kWh"
-    }
-   ],
-   "ccv": 114.0,
-   "testo_ccv": "Corrispettivo annuo 114,00 €/POD/anno"
-  },
   "documenti/a2a/cte/business/Smart Business - Gas.pdf": {
    "scade": "2027-01-10",
    "testo": "richieste effettuate dal 26/11/2026 al 10/01/2027",
@@ -44,8 +16,8 @@
    "testo_ccv": "Corrispettivo annuo Corrispettivo fisso a copertura dei costi di 180,00 €/PDR/anno"
   },
   "documenti/a2a/cte/business/Smart Business - Luce.pdf": {
-   "scade": "2026-12-09",
-   "testo": "richieste effettuate dal 26/11/2026 al 09/12/2026",
+   "scade": "2026-12-22",
+   "testo": "richieste effettuate dal 10/12/2026 al 22/12/2026",
    "prezzi": [
     {
      "f": "luce"
@@ -80,28 +52,28 @@
    "testo_ccv": "Corrispettivo annuo dei costi di commercializzazione di vendita al 216,00 €/POD/anno"
   },
   "documenti/a2a/cte/residenziale/A2A Start Gas.pdf": {
-   "scade": "2026-12-09",
-   "testo": "richieste effettuate dal 26/11/2026 al 09/12/2026",
+   "scade": "2026-12-22",
+   "testo": "richieste effettuate dal 10/12/2026 al 22/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.8,
-     "testo": "Prezzo gas naturale 0,8000 €/Smc"
+     "prezzo": 0.75,
+     "testo": "Prezzo gas naturale 0,7500 €/Smc"
     }
    ],
    "ccv": 114.0,
    "testo_ccv": "Corrispettivo annuo 114,00 €/PDR/anno"
   },
   "documenti/a2a/cte/residenziale/A2A Start Luce.pdf": {
-   "scade": "2026-12-09",
-   "testo": "richieste effettuate dal 26/11/2026 al 09/12/2026",
+   "scade": "2026-12-22",
+   "testo": "richieste effettuate dal 10/12/2026 al 22/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.213,
-     "testo": "F0: 0,21300 €/kWh"
+     "prezzo": 0.221,
+     "testo": "F0: 0,22100 €/kWh"
     }
    ],
    "ccv": 114.0,
@@ -1142,8 +1114,8 @@
    ]
   },
   "documenti/audax/cte/business/SICURA IMPRESA FASCE - A_24_EBSFDAXAF264924RX_AU.pdf": {
-   "scade": "2026-12-09",
-   "testo": "adesione: 03/12/2026 al:09/12/2026",
+   "scade": "2026-12-15",
+   "testo": "adesione: 03/12/2026 al:15/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -1208,23 +1180,9 @@
    "ccv": 120.0,
    "testo_ccv": "commercializzazione (CC) sono pari a 0,32877€/POD/giorno"
   },
-  "documenti/audax/cte/residenziale/SEMPRE VERDE CASA SPREAD MONO A_EDSIDAXAM26101SRX_AU.pdf": {
-   "scade": "2027-01-31",
-   "testo": "adesione: 01/10/2026 al:31/01/2027",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "luce",
-     "spread": 0.03,
-     "testo_spread": "Pun Index GME + 0,03 €/kWh"
-    }
-   ],
-   "ccv": 154.0,
-   "testo_ccv": "Corrispettivo fisso annuo 154,00 €/POD/anno"
-  },
   "documenti/audax/cte/residenziale/SICURA CASA FASCE - A_24_EDSFDAXAF264924RX_AU.pdf": {
-   "scade": "2026-12-09",
-   "testo": "adesione: 03/12/2026 al:09/12/2026",
+   "scade": "2026-12-15",
+   "testo": "adesione: 03/12/2026 al:15/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -4201,8 +4159,8 @@
    "testo_ccv": "commercializzazione vendita 121,11 €/POD/anno"
   },
   "documenti/edison/cte/business/02 - CE_WORLD_BUSINESS_GAS.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Validità dal 03/12/26 al 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "Validità dal 10/12/26 al 16/12/26",
    "prezzi": [
     {
      "f": "gas"
@@ -4210,8 +4168,8 @@
    ]
   },
   "documenti/edison/cte/business/02 - SS_WORLD_BUSINESS_GAS.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4224,8 +4182,8 @@
    "testo_ccv": "Costo fisso anno 248,8 €/anno"
   },
   "documenti/edison/cte/business/03 - CE_CONDOMINIO_FLEX_GAS_PMI.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Validità dal 03/12/26 al 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "Validità dal 10/12/26 al 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4238,8 +4196,8 @@
    "testo_ccv": "commercializzazione 180 €/PdR/anno"
   },
   "documenti/edison/cte/business/03 - Scheda_CONDOMINIO_FLEX_GAS_PMI_Ambito1.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4252,8 +4210,8 @@
    "testo_ccv": "Costo fisso anno 180 €/anno"
   },
   "documenti/edison/cte/business/03 - Scheda_CONDOMINIO_FLEX_GAS_PMI_Ambito2.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4266,8 +4224,8 @@
    "testo_ccv": "Costo fisso anno 180 €/anno"
   },
   "documenti/edison/cte/business/03 - Scheda_CONDOMINIO_FLEX_GAS_PMI_Ambito3.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4280,8 +4238,8 @@
    "testo_ccv": "Costo fisso anno 180 €/anno"
   },
   "documenti/edison/cte/business/03 - Scheda_CONDOMINIO_FLEX_GAS_PMI_Ambito4.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4294,8 +4252,8 @@
    "testo_ccv": "Costo fisso anno 180 €/anno"
   },
   "documenti/edison/cte/business/03 - Scheda_CONDOMINIO_FLEX_GAS_PMI_Ambito5.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4308,8 +4266,8 @@
    "testo_ccv": "Costo fisso anno 180 €/anno"
   },
   "documenti/edison/cte/business/03 - Scheda_CONDOMINIO_FLEX_GAS_PMI_Ambito6.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4322,8 +4280,8 @@
    "testo_ccv": "Costo fisso anno 180 €/anno"
   },
   "documenti/edison/cte/business/11 - CE_EDISON TOP50FLEX_LUCE.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Validità dal 03/12/26 al 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "Validità dal 10/12/26 al 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4336,8 +4294,8 @@
    "testo_ccv": "Corrispettivo annuo 198 €/POD/anno"
   },
   "documenti/edison/cte/business/11 - Scheda_EDISON TOP50FLEX_LUCE.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4350,8 +4308,8 @@
    "testo_ccv": "Costo fisso anno Costo per potenza impegnata 198,00 €/anno"
   },
   "documenti/edison/cte/business/14 - CE_TOP40_FLEX_GAS_PMI.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Validità dal 03/12/26 al 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "Validità dal 10/12/26 al 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4364,8 +4322,8 @@
    "testo_ccv": "Corrispettivo annuo 198 €/PdR/anno"
   },
   "documenti/edison/cte/business/14 - SS_TOP40_FLEX_GAS_PMI.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4378,8 +4336,8 @@
    "testo_ccv": "Costo fisso anno 198 €/anno"
   },
   "documenti/edison/cte/business/16 - CE_EDISON Soluzione in borsa_LUCE.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Validità dal 03/12/26 al 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "Validità dal 10/12/26 al 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4390,8 +4348,8 @@
    ]
   },
   "documenti/edison/cte/business/16 - Scheda_EDISON Soluzione in borsa_LUCE.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4402,8 +4360,8 @@
    ]
   },
   "documenti/edison/cte/business/19 - CE_SOLUZIONE_IN_BORSA_GAS_PMI.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Validità dal 03/12/26 al 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "Validità dal 10/12/26 al 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4414,8 +4372,8 @@
    ]
   },
   "documenti/edison/cte/business/19 - SS_SOLUZIONE_IN_BORSA_GAS_PMI.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4426,8 +4384,8 @@
    ]
   },
   "documenti/edison/cte/business/2 - CE_World_BUSINESS_LUCE.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Validità dal 03/12/26 al 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "Validità dal 10/12/26 al 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4436,8 +4394,8 @@
    ]
   },
   "documenti/edison/cte/business/2 - Scheda_World_BUSINESS_LUCE.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4448,8 +4406,8 @@
    "testo_ccv": "Costo fisso anno Costo per potenza impegnata 248,80 €/anno"
   },
   "documenti/edison/cte/business/20 - CE_EDISON FLEX_BUSINESS_LUCE.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Validità dal 03/12/26 al 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "Validità dal 10/12/26 al 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4462,8 +4420,8 @@
    "testo_ccv": "Corrispettivo annuo 216 €/POD/anno"
   },
   "documenti/edison/cte/business/20 - Scheda_EDISON FLEX_BUSINESS_LUCE.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4476,8 +4434,8 @@
    "testo_ccv": "Costo fisso anno Costo per potenza impegnata 216,00 €/anno"
   },
   "documenti/edison/cte/business/21 - CE_EDISON DYNAMIC_BUSINESS_LUCE.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Validità dal 03/12/26 al 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "Validità dal 10/12/26 al 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4490,8 +4448,8 @@
    "testo_ccv": "Corrispettivo annuo 168 €/POD/anno"
   },
   "documenti/edison/cte/business/21 - Scheda_EDISON DYNAMIC_BUSINESS_LUCE.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4504,8 +4462,8 @@
    "testo_ccv": "Costo fisso anno Costo per potenza impegnata 168,00 €/anno"
   },
   "documenti/edison/cte/business/22 - CE_EDISON SUPERFLEX_BUSINESS_LUCE.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Validità dal 03/12/26 al 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "Validità dal 10/12/26 al 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4518,8 +4476,8 @@
    "testo_ccv": "Corrispettivo annuo 156 €/POD/anno"
   },
   "documenti/edison/cte/business/22 - CE_FLEX_BUSINESS_GAS_PMI.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Validità dal 03/12/26 al 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "Validità dal 10/12/26 al 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4532,8 +4490,8 @@
    "testo_ccv": "Corrispettivo annuo 216 €/PdR/anno"
   },
   "documenti/edison/cte/business/22 - SS_FLEX_BUSINESS_GAS_PMI.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4546,8 +4504,8 @@
    "testo_ccv": "Costo fisso anno 216 €/anno"
   },
   "documenti/edison/cte/business/22 - Scheda_EDISON SUPERFLEX_BUSINESS_LUCE.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4560,8 +4518,8 @@
    "testo_ccv": "Costo fisso anno Costo per potenza impegnata Anno 1: 216,00 €/anno"
   },
   "documenti/edison/cte/business/23 - CE_DYNAMIC_BUSINESS_GAS_PMI.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Validità dal 03/12/26 al 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "Validità dal 10/12/26 al 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4574,8 +4532,8 @@
    "testo_ccv": "Corrispettivo annuo 168 €/PdR/anno"
   },
   "documenti/edison/cte/business/23 - CE_EDISON CONDOMINIO ENERGYPLUS_LUCE.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Validità dal 03/12/26 al 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "Validità dal 10/12/26 al 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4588,8 +4546,8 @@
    "testo_ccv": "Corrispettivo annuo 198 €/POD/anno"
   },
   "documenti/edison/cte/business/23 - SS_DYNAMIC_BUSINESS_GAS_PMI.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4602,8 +4560,8 @@
    "testo_ccv": "Costo fisso anno 168 €/anno"
   },
   "documenti/edison/cte/business/23 - Scheda_EDISON CONDOMINIO ENERGYPLUS_LUCE.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "prezzi": [
     {
      "f": "luce"
@@ -4611,8 +4569,8 @@
    ]
   },
   "documenti/edison/cte/business/24 - CE_SUPERFLEX_BUSINESS_GAS_PMI.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Validità dal 03/12/26 al 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "Validità dal 10/12/26 al 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4625,8 +4583,8 @@
    "testo_ccv": "Corrispettivo annuo 156 €/PdR/anno"
   },
   "documenti/edison/cte/business/24 - SS_SUPERFLEX_BUSINESS_GAS_PMI.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4639,8 +4597,8 @@
    "testo_ccv": "Costo fisso anno Anno 2: 156 €/anno"
   },
   "documenti/edison/cte/business/5 - CE_CONDOMINIOFLEX_LUCE.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Validità dal 03/12/26 al 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "Validità dal 10/12/26 al 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4651,8 +4609,8 @@
    "testo_ccv": "Corrispettivo annuo 240 €/POD/anno"
   },
   "documenti/edison/cte/business/5 - Scheda_CONDOMINIOFLEX_LUCE.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4661,8 +4619,8 @@
    ]
   },
   "documenti/edison/cte/residenziale/12 - CE_DYNAMIC_Gas.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Validità dal 03/12/26 al 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "Validità dal 10/12/26 al 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4675,8 +4633,8 @@
    "testo_ccv": "Corrispettivo annuo 99 €/PdR/anno"
   },
   "documenti/edison/cte/residenziale/12 - Scheda_DYNAMIC_Gas_Ambito1.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4689,8 +4647,8 @@
    "testo_ccv": "Corrispettivo annuo 99 €/PdR/anno"
   },
   "documenti/edison/cte/residenziale/12 - Scheda_DYNAMIC_Gas_Ambito2.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4703,8 +4661,8 @@
    "testo_ccv": "Corrispettivo annuo 99 €/PdR/anno"
   },
   "documenti/edison/cte/residenziale/12 - Scheda_DYNAMIC_Gas_Ambito3.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4717,8 +4675,8 @@
    "testo_ccv": "Corrispettivo annuo 99 €/PdR/anno"
   },
   "documenti/edison/cte/residenziale/12 - Scheda_DYNAMIC_Gas_Ambito4.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4731,8 +4689,8 @@
    "testo_ccv": "Corrispettivo annuo 99 €/PdR/anno"
   },
   "documenti/edison/cte/residenziale/12 - Scheda_DYNAMIC_Gas_Ambito5.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4745,8 +4703,8 @@
    "testo_ccv": "Corrispettivo annuo 99 €/PdR/anno"
   },
   "documenti/edison/cte/residenziale/12 - Scheda_DYNAMIC_Gas_Ambito6.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4759,8 +4717,8 @@
    "testo_ccv": "Corrispettivo annuo 99 €/PdR/anno"
   },
   "documenti/edison/cte/residenziale/14 - CE_Dynamic_LUCE.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Validità dal 03/12/26 al 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "Validità dal 10/12/26 al 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4773,8 +4731,8 @@
    "testo_ccv": "Corrispettivo annuo 99 €/POD/anno"
   },
   "documenti/edison/cte/residenziale/14 - Scheda_Dynamic_LUCE.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4787,8 +4745,8 @@
    "testo_ccv": "Corrispettivo annuo 99 €/POD/anno"
   },
   "documenti/edison/cte/residenziale/17 - CE_SuperFlex_Gas.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Validità dal 03/12/26 al 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "Validità dal 10/12/26 al 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4801,8 +4759,8 @@
    "testo_ccv": "Corrispettivo annuo 126 €/PdR/anno"
   },
   "documenti/edison/cte/residenziale/17 - Scheda_Superflex_Gas_Ambito1.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4815,8 +4773,8 @@
    "testo_ccv": "Corrispettivo annuo 126 €/PdR/anno"
   },
   "documenti/edison/cte/residenziale/17 - Scheda_Superflex_Gas_Ambito2.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4829,8 +4787,8 @@
    "testo_ccv": "Corrispettivo annuo 126 €/PdR/anno"
   },
   "documenti/edison/cte/residenziale/17 - Scheda_Superflex_Gas_Ambito3.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4843,8 +4801,8 @@
    "testo_ccv": "Corrispettivo annuo 126 €/PdR/anno"
   },
   "documenti/edison/cte/residenziale/17 - Scheda_Superflex_Gas_Ambito4.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4857,8 +4815,8 @@
    "testo_ccv": "Corrispettivo annuo 126 €/PdR/anno"
   },
   "documenti/edison/cte/residenziale/17 - Scheda_Superflex_Gas_Ambito5.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4871,8 +4829,8 @@
    "testo_ccv": "Corrispettivo annuo 126 €/PdR/anno"
   },
   "documenti/edison/cte/residenziale/17 - Scheda_Superflex_Gas_Ambito6.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4885,8 +4843,8 @@
    "testo_ccv": "Corrispettivo annuo 126 €/PdR/anno"
   },
   "documenti/edison/cte/residenziale/18 - CE_Superflex_LUCE.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Validità dal 03/12/26 al 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "Validità dal 10/12/26 al 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4899,8 +4857,8 @@
    "testo_ccv": "Corrispettivo annuo 126 €/POD/anno"
   },
   "documenti/edison/cte/residenziale/18 - Scheda_Superflex_LUCE.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4913,8 +4871,8 @@
    "testo_ccv": "Corrispettivo annuo 126 €/POD/anno"
   },
   "documenti/edison/cte/residenziale/2 - CE_World_Gas.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Validità dal 03/12/26 al 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "Validità dal 10/12/26 al 16/12/26",
    "prezzi": [
     {
      "f": "gas"
@@ -4924,8 +4882,8 @@
    "testo_ccv": "Corrispettivo annuo 240 €/PdR/anno"
   },
   "documenti/edison/cte/residenziale/2 - CE_World_LUCE.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Validità dal 03/12/26 al 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "Validità dal 10/12/26 al 16/12/26",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -4936,8 +4894,8 @@
    "testo_ccv": "Corrispettivo annuo 240 €/POD/anno"
   },
   "documenti/edison/cte/residenziale/2 - Scheda_World_Gas_Ambito1.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "prezzi": [
     {
      "f": "gas"
@@ -4947,8 +4905,8 @@
    "testo_ccv": "Corrispettivo annuo 240 €/PdR/anno"
   },
   "documenti/edison/cte/residenziale/2 - Scheda_World_Gas_Ambito2.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "prezzi": [
     {
      "f": "gas"
@@ -4958,8 +4916,8 @@
    "testo_ccv": "Corrispettivo annuo 240 €/PdR/anno"
   },
   "documenti/edison/cte/residenziale/2 - Scheda_World_Gas_Ambito3.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "prezzi": [
     {
      "f": "gas"
@@ -4969,8 +4927,8 @@
    "testo_ccv": "Corrispettivo annuo 240 €/PdR/anno"
   },
   "documenti/edison/cte/residenziale/2 - Scheda_World_Gas_Ambito4.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "prezzi": [
     {
      "f": "gas"
@@ -4980,8 +4938,8 @@
    "testo_ccv": "Corrispettivo annuo 240 €/PdR/anno"
   },
   "documenti/edison/cte/residenziale/2 - Scheda_World_Gas_Ambito5.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "prezzi": [
     {
      "f": "gas"
@@ -4991,8 +4949,8 @@
    "testo_ccv": "Corrispettivo annuo 240 €/PdR/anno"
   },
   "documenti/edison/cte/residenziale/2 - Scheda_World_Gas_Ambito6.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "prezzi": [
     {
      "f": "gas"
@@ -5002,8 +4960,8 @@
    "testo_ccv": "Corrispettivo annuo 240 €/PdR/anno"
   },
   "documenti/edison/cte/residenziale/2 - Scheda_world_Luce.pdf": {
-   "scade": "2026-12-09",
-   "testo": "VALIDA DAL 03/12/26 AL 09/12/26",
+   "scade": "2026-12-16",
+   "testo": "VALIDA DAL 10/12/26 AL 16/12/26",
    "prezzi": [
     {
      "f": "luce"
@@ -5011,13 +4969,6 @@
    ],
    "ccv": 240.0,
    "testo_ccv": "Corrispettivo annuo 240 €/POD/anno"
-  },
-  "documenti/edison/cte/residenziale/addendum_aq_100perc_gas.pdf": {
-   "prezzi": [
-    {
-     "f": "gas"
-    }
-   ]
   },
   "documenti/enel-corporate/cte/business/EnelFidelity24CorporateMT_26WB6_B_Vendita_ML_KitSwaBusCteSeif.pdf": {
    "scade": "2026-12-21",
@@ -5746,6 +5697,20 @@
    "ccv": 180.0,
    "testo_ccv": "Corrispettivo annuo CCV gas 180€/PDR/anno"
   },
+  "documenti/enel-digital/cte/business/ENEL_FLEX_BUSINESS_LUCE___CTE_(WEB)_v29.pdf": {
+   "scade": "2027-01-11",
+   "testo": "Valida per adesioni entro il 11/01/2027",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.02226,
+     "testo_spread": "Parametro α = 0,02226 €/kWh"
+    }
+   ],
+   "ccv": 192.0,
+   "testo_ccv": "Corrispettivo annuo CCV luce 192€/POD/anno"
+  },
   "documenti/enel-digital/cte/residenziale/ENEL_FIX_WEB_GAS___CTE_(COM_-_WEB)_v54.pdf": {
    "scade": "2026-12-16",
    "testo": "Validità per adesioni entro il 16/12/2026",
@@ -5777,6 +5742,20 @@
    ],
    "ccv": 144.0,
    "testo_ccv": "Quota fissa 144 €/POD/anno"
+  },
+  "documenti/enel-digital/cte/residenziale/ENEL_FLEX_GAS___CTE_(COM_-_WEB)_v21.pdf": {
+   "scade": "2027-01-11",
+   "testo": "Validità per adesioni entro il 11/01/2027",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "gas",
+     "spread": 0.15,
+     "testo_spread": "PSV + α: 0,1500€/Smc"
+    }
+   ],
+   "ccv": 144.0,
+   "testo_ccv": "Quota fissa 144 €/PDR/anno"
   },
   "documenti/enel-digital/cte/residenziale/ENEL_FLEX_LUCE___CTE_(COM_-_WEB)_v26.pdf": {
    "scade": "2027-01-11",
