@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-15",
  "file": {
   "documenti/a2a/cte/business/A2A Start Pro Gas.pdf": {
    "scade": "2026-12-09",
@@ -9933,51 +9933,79 @@
     }
    ]
   },
-  "documenti/union/cte-business-gas/Union Fix and Go 24 Impresa Gas.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Union: Fix&Go 24 valide fino al 09/12/2026 (comunicato da Union), le nuove arrivano il 10/12",
+  "documenti/union/cte-business-gas/Union Impresa Leggera Gas Fix.pdf": {
+   "scade": "2027-01-08",
+   "testo": "valida per adesioni dal 10/12/2026 al 08/01/2027",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.84,
-     "testo": "Prezzo fisso per 24 mesi 0,84 Eur/Smc"
+     "prezzo": 0.81,
+     "testo": "Prezzo fisso per 12 mesi 0,81 Eur/Smc"
     }
-   ]
+   ],
+   "ccv": 18.0,
+   "testo_ccv": "quota fissa definita da Union Gas e Luce pari a 18 Eur/anno"
   },
-  "documenti/union/cte-business-luce/Union Fix and Go 24 Impresa Luce.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Union: Fix&Go 24 valide fino al 09/12/2026 (comunicato da Union), le nuove arrivano il 10/12",
+  "documenti/union/cte-business-luce/Union Impresa Leggera Luce Fix.pdf": {
+   "scade": "2027-01-08",
+   "testo": "valida per adesioni dal 10/12/2026 al 08/01/2027",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.1958,
-     "testo": "Prezzo fisso per 24 mesi 0,1958 Eur/kWh"
+     "prezzo": 0.19855,
+     "testo": "Prezzo fisso per 12 mesi 0,19855 Eur/kWh"
     }
-   ]
+   ],
+   "ccv": 18.0,
+   "testo_ccv": "quota fissa definita da Union Gas e Luce pari a 18 Eur/anno"
   },
-  "documenti/union/cte-residenziale-gas/Union Fix and Go 24 Gas.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Union: Fix&Go 24 valide fino al 09/12/2026 (comunicato da Union), le nuove arrivano il 10/12",
+  "documenti/union/cte-residenziale-gas/Union Casa Facile Gas Fix.pdf": {
+   "scade": "2027-01-08",
+   "testo": "valida per adesioni dal 10/12/2026 al 08/01/2027",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.84,
-     "testo": "Prezzo fisso per 24 mesi 0,84 Eur/Smc"
+     "prezzo": 0.89,
+     "testo": "Prezzo fisso per 12 mesi 0,89 Eur/Smc"
     }
    ]
   },
-  "documenti/union/cte-residenziale-luce/Union Fix and Go 24 Luce.pdf": {
-   "scade": "2026-12-09",
-   "testo": "Union: Fix&Go 24 valide fino al 09/12/2026 (comunicato da Union), le nuove arrivano il 10/12",
+  "documenti/union/cte-residenziale-gas/Union Elite Gas Fix.pdf": {
+   "scade": "2027-01-08",
+   "testo": "valida per adesioni dal 10/12/2026 al 08/01/2027",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "gas",
+     "prezzo": 1.01,
+     "testo": "Prezzo fisso per 12 mesi 1,01 Eur/Smc"
+    }
+   ]
+  },
+  "documenti/union/cte-residenziale-luce/Union Casa Facile Luce Fix.pdf": {
+   "scade": "2027-01-08",
+   "testo": "valida per adesioni dal 10/12/2026 al 08/01/2027",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.1958,
-     "testo": "Prezzo fisso per 24 mesi 0,1958 Eur/kWh"
+     "prezzo": 0.21945,
+     "testo": "Prezzo fisso per 12 mesi 0,21945 Eur/kWh"
+    }
+   ]
+  },
+  "documenti/union/cte-residenziale-luce/Union Elite Luce Fix.pdf": {
+   "scade": "2027-01-08",
+   "testo": "valida per adesioni dal 10/12/2026 al 08/01/2027",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "luce",
+     "prezzo": 0.23045,
+     "testo": "Prezzo fisso per 12 mesi 0,23045 Eur/kWh"
     }
    ]
   },
