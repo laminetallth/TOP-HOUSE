@@ -1260,13 +1260,13 @@
    "ccv": 144.0,
    "testo_ccv": "commercializzazione della vendita al dettaglio in quota fissa, pari a 144,00 €/punto di riconsegna(PDR)/anno"
   },
-  "documenti/axpo/cte/business/Axpo00028Business_Sereno_Power_36_mesi_RT0006053939.pdf": {
+  "documenti/axpo/cte/business/Axpo00028Business_Sereno_Power_36_mesi_RT0006085959.pdf": {
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.21378,
-     "testo": "F0 (se monorario): 0.21378 €/kWh"
+     "prezzo": 0.2015,
+     "testo": "F0 (se monorario): 0.2015 €/kWh"
     }
    ],
    "ccv": 144.0,
@@ -1284,25 +1284,25 @@
    "ccv": 144.0,
    "testo_ccv": "commercializzazione della vendita al dettaglio in quota fissa, pari a 144,00 €/punto di riconsegna(PDR)/anno"
   },
-  "documenti/axpo/cte/business/Axpo00183Business_Sereno_Power_RT0006053962.pdf": {
+  "documenti/axpo/cte/business/Axpo00183Business_Sereno_Power_RT0006086048.pdf": {
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.23321,
-     "testo": "F0 (se monorario): 0.23321 €/kWh"
+     "prezzo": 0.22305,
+     "testo": "F0 (se monorario): 0.22305 €/kWh"
     }
    ],
    "ccv": 144.0,
    "testo_ccv": "commercializzazione 144,00 €/POD/anno"
   },
-  "documenti/axpo/cte/business/Axpo00184Business_Sereno_Gas_RT0006053967.pdf": {
+  "documenti/axpo/cte/business/Axpo00184Business_Sereno_Gas_RT0006086054.pdf": {
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.952,
-     "testo": "Corrispettivo gas 0,952 €/Smc"
+     "prezzo": 0.907,
+     "testo": "Corrispettivo gas 0,907 €/Smc"
     }
    ],
    "ccv": 144.0,
@@ -1332,25 +1332,25 @@
    "ccv": 144.0,
    "testo_ccv": "commercializzazione della vendita al dettaglio in quota fissa, pari a 144,00 €/punto di riconsegna(PDR)/anno"
   },
-  "documenti/axpo/cte/business/Axpo00220Scegli_Sereno_2.0_RT0006053988.pdf": {
+  "documenti/axpo/cte/business/Axpo00220Scegli_Sereno_2.0_RT0006086111.pdf": {
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.24559,
-     "testo": "F0 (se monorario): 0.24559 €/kWh"
+     "prezzo": 0.23048,
+     "testo": "F0 (se monorario): 0.23048 €/kWh"
     }
    ],
    "ccv": 144.0,
    "testo_ccv": "commercializzazione 144,00 €/POD/anno"
   },
-  "documenti/axpo/cte/business/Axpo00222Scegli_Sereno_GAS_2.0_RT0006054003.pdf": {
+  "documenti/axpo/cte/business/Axpo00222Scegli_Sereno_GAS_2.0_RT0006086128.pdf": {
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.971,
-     "testo": "Corrispettivo gas 0,971 €/Smc"
+     "prezzo": 0.922,
+     "testo": "Corrispettivo gas 0,922 €/Smc"
     }
    ],
    "ccv": 144.0,
@@ -1368,13 +1368,13 @@
    "ccv": 144.0,
    "testo_ccv": "commercializzazione della vendita al dettaglio in quota fissa, pari a 144,00 €/punto di riconsegna(PDR)/anno"
   },
-  "documenti/axpo/cte/business/Axpo00224Scegli_Sereno_Long_2.0_RT0006053995.pdf": {
+  "documenti/axpo/cte/business/Axpo00224Scegli_Sereno_Long_2.0_RT0006086121.pdf": {
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.21502,
-     "testo": "F0 (se monorario): 0.21502 €/kWh"
+     "prezzo": 0.20251,
+     "testo": "F0 (se monorario): 0.20251 €/kWh"
     }
    ],
    "ccv": 144.0,
@@ -1392,7 +1392,7 @@
    "ccv": 144.0,
    "testo_ccv": "commercializzazione dell'energia elettrica pari a 144,00 €/punto di prelievo(POD)/anno"
   },
-  "documenti/axpo/cte/business/Axpo00279Scegli_Sereno_TOP_2.0_RT0006054009.pdf": {
+  "documenti/axpo/cte/business/Axpo00279Scegli_Sereno_TOP_2.0_RT0006086159.pdf": {
    "tipo": "fisso",
    "prezzi": [
     {
@@ -1402,7 +1402,7 @@
    "ccv": 144.0,
    "testo_ccv": "commercializzazione dell'energia elettrica pari a 144,00 €/punto di prelievo(POD)/anno"
   },
-  "documenti/axpo/cte/business/Axpo00280Scegli_Sereno_Gas_TOP_2.0_RT0006054014.pdf": {
+  "documenti/axpo/cte/business/Axpo00280Scegli_Sereno_Gas_TOP_2.0_RT0006086166.pdf": {
    "tipo": "fisso",
    "prezzi": [
     {
@@ -1412,7 +1412,7 @@
    "ccv": 144.0,
    "testo_ccv": "commercializzazione della vendita al dettaglio in quota fissa, pari a 144,00 €/punto di riconsegna(PDR)/anno"
   },
-  "documenti/axpo/cte/business/Axpo00320Scegli_Sereno_TOP_2.0_Cal_Year_1_RT0006054021.pdf": {
+  "documenti/axpo/cte/business/Axpo00320Scegli_Sereno_TOP_2.0_Cal_Year_1_RT0006086173.pdf": {
    "tipo": "fisso",
    "prezzi": [
     {
@@ -1434,25 +1434,25 @@
    "ccv": 144.0,
    "testo_ccv": "commercializzazione della vendita al dettaglio in quota fissa, pari a 144,00 €/punto di riconsegna(PDR)/anno"
   },
-  "documenti/axpo/cte/business/Axpo00453Scegli_Sereno_2.0_Light_RT0006054027.pdf": {
+  "documenti/axpo/cte/business/Axpo00453Scegli_Sereno_2.0_Light_RT0006086179.pdf": {
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.23214,
-     "testo": "F0 (se monorario): 0.23214 €/kWh"
+     "prezzo": 0.21911,
+     "testo": "F0 (se monorario): 0.21911 €/kWh"
     }
    ],
    "ccv": 144.0,
    "testo_ccv": "commercializzazione 144,00 €/POD/anno"
   },
-  "documenti/axpo/cte/business/Axpo00454Scegli_Sereno_Gas_2.0_Light_RT0006054035.pdf": {
+  "documenti/axpo/cte/business/Axpo00454Scegli_Sereno_Gas_2.0_Light_RT0006086191.pdf": {
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.923,
-     "testo": "Corrispettivo gas 0,923 €/Smc"
+     "prezzo": 0.891,
+     "testo": "Corrispettivo gas 0,891 €/Smc"
     }
    ],
    "ccv": 144.0,
@@ -1520,7 +1520,7 @@
    "ccv": 144.0,
    "testo_ccv": "commercializzazione della vendita al dettaglio in quota fissa, pari a 144,00 €/punto di riconsegna(PDR)/anno"
   },
-  "documenti/axpo/cte/business/Axpo00549Scegli_Sereno_TOP_2.0_Long_RT0006054059.pdf": {
+  "documenti/axpo/cte/business/Axpo00549Scegli_Sereno_TOP_2.0_Long_RT0006086256.pdf": {
    "tipo": "fisso",
    "prezzi": [
     {
@@ -1530,19 +1530,19 @@
    "ccv": 144.0,
    "testo_ccv": "commercializzazione dell'energia elettrica pari a 144,00 €/punto di prelievo(POD)/anno"
   },
-  "documenti/axpo/cte/business/Axpo00572Scegli_Sereno_2.0_36_mesi_RT0006054063.pdf": {
+  "documenti/axpo/cte/business/Axpo00572Scegli_Sereno_2.0_36_mesi_RT0006086377.pdf": {
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.20017,
-     "testo": "F0 (se monorario): 0.20017 €/kWh"
+     "prezzo": 0.18169,
+     "testo": "F0 (se monorario): 0.18169 €/kWh"
     }
    ],
    "ccv": 144.0,
    "testo_ccv": "commercializzazione 144,00 €/POD/anno"
   },
-  "documenti/axpo/cte/business/Axpo00574Scegli_Sereno_TOP_2.0_Long_36_mesi_RT0006054068.pdf": {
+  "documenti/axpo/cte/business/Axpo00574Scegli_Sereno_TOP_2.0_Long_36_mesi_RT0006086379.pdf": {
    "tipo": "fisso",
    "prezzi": [
     {
@@ -1552,17 +1552,7 @@
    "ccv": 144.0,
    "testo_ccv": "commercializzazione dell'energia elettrica pari a 144,00 €/punto di prelievo(POD)/anno"
   },
-  "documenti/axpo/cte/business/Axpo00575Scegli_Sereno_TOP_2.0_Cal_Year_1_2_3_RT0006012313.pdf": {
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "luce"
-    }
-   ],
-   "ccv": 144.0,
-   "testo_ccv": "commercializzazione dell'energia elettrica pari a 144,00 €/punto di prelievo(POD)/anno"
-  },
-  "documenti/axpo/cte/business/Axpo00577Scegli_Sereno_Gas_TOP_Long_2.0_RT0006054088.pdf": {
+  "documenti/axpo/cte/business/Axpo00577Scegli_Sereno_Gas_TOP_Long_2.0_RT0006086389.pdf": {
    "tipo": "fisso",
    "prezzi": [
     {
@@ -1572,7 +1562,7 @@
    "ccv": 144.0,
    "testo_ccv": "commercializzazione della vendita al dettaglio in quota fissa, pari a 144,00 €/punto di riconsegna(PDR)/anno"
   },
-  "documenti/axpo/cte/business/Axpo00578Scegli_Sereno_Gas_TOP_Long_2.0_36_mesi_RT0006054082.pdf": {
+  "documenti/axpo/cte/business/Axpo00578Scegli_Sereno_Gas_TOP_Long_2.0_36_mesi_RT0006086385.pdf": {
    "tipo": "fisso",
    "prezzi": [
     {
@@ -1582,19 +1572,9 @@
    "ccv": 144.0,
    "testo_ccv": "commercializzazione della vendita al dettaglio in quota fissa, pari a 144,00 €/punto di riconsegna(PDR)/anno"
   },
-  "documenti/axpo/cte/business/Axpo00580Scegli_Sereno_TOP_2.0_Cal_Year_1_2_RT0006012329.pdf": {
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "luce"
-    }
-   ],
-   "ccv": 144.0,
-   "testo_ccv": "commercializzazione dell'energia elettrica pari a 144,00 €/punto di prelievo(POD)/anno"
-  },
-  "documenti/axpo/cte/residenziale/Pulsee00169Value_Luce_Fix_RT0006053868.pdf": {
-   "scade": "2026-12-10",
-   "testo": "Validità Offerta: dal 03/12/2026 al 10/12/2026",
+  "documenti/axpo/cte/residenziale/Pulsee00169Value_Luce_Fix_RT0006085976.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità Offerta: dal 03/12/2026 al 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -1604,21 +1584,21 @@
     }
    ]
   },
-  "documenti/axpo/cte/residenziale/Pulsee00170Value_Gas_Fix_RT0006053873.pdf": {
-   "scade": "2026-12-10",
-   "testo": "Validità Offerta: dal 03/12/2026 al 10/12/2026",
+  "documenti/axpo/cte/residenziale/Pulsee00170Value_Gas_Fix_RT0006085980.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità Offerta: dal 11/12/2026 al 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.959,
-     "testo": "Prezzo gas 0,959 €/Smc"
+     "prezzo": 0.909,
+     "testo": "Prezzo gas 0,909 €/Smc"
     }
    ]
   },
-  "documenti/axpo/cte/residenziale/Pulsee00171Easy_Luce_Fix_RT0006053880.pdf": {
-   "scade": "2026-12-10",
-   "testo": "Validità Offerta: dal 03/12/2026 al 10/12/2026",
+  "documenti/axpo/cte/residenziale/Pulsee00171Easy_Luce_Fix_RT0006085989.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità Offerta: dal 03/12/2026 al 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -1628,21 +1608,21 @@
     }
    ]
   },
-  "documenti/axpo/cte/residenziale/Pulsee00172Easy_Gas_Fix_RT0006053885.pdf": {
-   "scade": "2026-12-10",
-   "testo": "Validità Offerta: dal 03/12/2026 al 10/12/2026",
+  "documenti/axpo/cte/residenziale/Pulsee00172Easy_Gas_Fix_RT0006085997.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità Offerta: dal 11/12/2026 al 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.839,
-     "testo": "Prezzo gas 0,839 €/Smc"
+     "prezzo": 0.789,
+     "testo": "Prezzo gas 0,789 €/Smc"
     }
    ]
   },
-  "documenti/axpo/cte/residenziale/Pulsee00173Smart_Luce_Fix_RT0006053899.pdf": {
-   "scade": "2026-12-10",
-   "testo": "Validità Offerta: dal 03/12/2026 al 10/12/2026",
+  "documenti/axpo/cte/residenziale/Pulsee00173Smart_Luce_Fix_RT0006086010.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità Offerta: dal 03/12/2026 al 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -1664,21 +1644,21 @@
     }
    ]
   },
-  "documenti/axpo/cte/residenziale/Pulsee00175Smart_Gas_Fix_RT0006053890.pdf": {
-   "scade": "2026-12-10",
-   "testo": "Validità Offerta: dal 03/12/2026 al 10/12/2026",
+  "documenti/axpo/cte/residenziale/Pulsee00175Smart_Gas_Fix_RT0006086003.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità Offerta: dal 11/12/2026 al 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.944,
-     "testo": "Prezzo gas 0,944 €/Smc"
+     "prezzo": 0.894,
+     "testo": "Prezzo gas 0,894 €/Smc"
     }
    ]
   },
-  "documenti/axpo/cte/residenziale/Pulsee00179Partner_Luce_Fix_RT0006053905.pdf": {
-   "scade": "2026-12-10",
-   "testo": "Validità Offerta: dal 03/12/2026 al 10/12/2026",
+  "documenti/axpo/cte/residenziale/Pulsee00179Partner_Luce_Fix_RT0006086019.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità Offerta: dal 03/12/2026 al 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -1688,21 +1668,21 @@
     }
    ]
   },
-  "documenti/axpo/cte/residenziale/Pulsee00180Partner_Gas_Fix_RT0006053911.pdf": {
-   "scade": "2026-12-10",
-   "testo": "Validità Offerta: dal 03/12/2026 al 10/12/2026",
+  "documenti/axpo/cte/residenziale/Pulsee00180Partner_Gas_Fix_RT0006086025.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità Offerta: dal 11/12/2026 al 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.929,
-     "testo": "Prezzo gas 0,929 €/Smc"
+     "prezzo": 0.879,
+     "testo": "Prezzo gas 0,879 €/Smc"
     }
    ]
   },
-  "documenti/axpo/cte/residenziale/Pulsee00181Partner_Luce_Fix_Plus_RT0006053919.pdf": {
-   "scade": "2026-12-10",
-   "testo": "Validità Offerta: dal 03/12/2026 al 10/12/2026",
+  "documenti/axpo/cte/residenziale/Pulsee00181Partner_Luce_Fix_Plus_RT0006086033.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità Offerta: dal 03/12/2026 al 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -1712,15 +1692,15 @@
     }
    ]
   },
-  "documenti/axpo/cte/residenziale/Pulsee00182Partner_Gas_Fix_Plus_RT0006053925.pdf": {
-   "scade": "2026-12-10",
-   "testo": "Validità Offerta: dal 03/12/2026 al 10/12/2026",
+  "documenti/axpo/cte/residenziale/Pulsee00182Partner_Gas_Fix_Plus_RT0006086040.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità Offerta: dal 11/12/2026 al 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.909,
-     "testo": "Prezzo gas 0,909 €/Smc"
+     "prezzo": 0.859,
+     "testo": "Prezzo gas 0,859 €/Smc"
     }
    ]
   },
@@ -1832,9 +1812,33 @@
     }
    ]
   },
-  "documenti/axpo/cte/residenziale/Pulsee00553Partner_Luce_Fix_Plus_36_mesi_RT0006054001.pdf": {
-   "scade": "2026-12-10",
-   "testo": "Validità Offerta: dal 03/12/2026 al 10/12/2026",
+  "documenti/axpo/cte/residenziale/Pulsee00551Easy_Luce_Fix_36_mesi_RT0006086284.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità Offerta: dal 03/12/2026 al 16/12/2026",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "luce",
+     "prezzo": 0.15923,
+     "testo": "F0 (monorario): 0,15923 €/kWh"
+    }
+   ]
+  },
+  "documenti/axpo/cte/residenziale/Pulsee00552Partner_Luce_Fix_36_mesi_RT0006086274.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità Offerta: dal 03/12/2026 al 16/12/2026",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "luce",
+     "prezzo": 0.19223,
+     "testo": "F0 (monorario): 0,19223 €/kWh"
+    }
+   ]
+  },
+  "documenti/axpo/cte/residenziale/Pulsee00553Partner_Luce_Fix_Plus_36_mesi_RT0006086264.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità Offerta: dal 03/12/2026 al 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -1844,9 +1848,9 @@
     }
    ]
   },
-  "documenti/axpo/cte/residenziale/Pulsee00557Smart_Luce_Fix_36_mesi_RT0006054040.pdf": {
-   "scade": "2026-12-10",
-   "testo": "Validità Offerta: dal 03/12/2026 al 10/12/2026",
+  "documenti/axpo/cte/residenziale/Pulsee00557Smart_Luce_Fix_36_mesi_RT0006086308.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità Offerta: dal 03/12/2026 al 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -1856,9 +1860,9 @@
     }
    ]
   },
-  "documenti/axpo/cte/residenziale/Pulsee00558Value_Luce_Fix_36_mesi_RT0006054026.pdf": {
-   "scade": "2026-12-10",
-   "testo": "Validità Offerta: dal 03/12/2026 al 10/12/2026",
+  "documenti/axpo/cte/residenziale/Pulsee00558Value_Luce_Fix_36_mesi_RT0006086294.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità Offerta: dal 03/12/2026 al 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -1868,87 +1872,51 @@
     }
    ]
   },
-  "documenti/axpo/cte/residenziale/Pulsee00560Easy_Gas_Fix_36_mesi_RT0006054047.pdf": {
-   "scade": "2026-12-10",
-   "testo": "Validità Offerta: dal 03/12/2026 al 10/12/2026",
+  "documenti/axpo/cte/residenziale/Pulsee00560Easy_Gas_Fix_36_mesi_RT0006086318.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità Offerta: dal 11/12/2026 al 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.773,
-     "testo": "Prezzo gas 0,773 €/Smc"
+     "prezzo": 0.732,
+     "testo": "Prezzo gas 0,732 €/Smc"
     }
    ]
   },
-  "documenti/axpo/cte/residenziale/Pulsee00561Partner_Gas_Fix_36_mesi_RT0006054052.pdf": {
-   "scade": "2026-12-10",
-   "testo": "Validità Offerta: dal 03/12/2026 al 10/12/2026",
+  "documenti/axpo/cte/residenziale/Pulsee00561Partner_Gas_Fix_36_mesi_RT0006086325.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità Offerta: dal 11/12/2026 al 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.863,
-     "testo": "Prezzo gas 0,863 €/Smc"
+     "prezzo": 0.822,
+     "testo": "Prezzo gas 0,822 €/Smc"
     }
    ]
   },
-  "documenti/axpo/cte/residenziale/Pulsee00562Partner_Gas_Fix_Plus_36_mesi_RT0006054058.pdf": {
-   "scade": "2026-12-10",
-   "testo": "Validità Offerta: dal 03/12/2026 al 10/12/2026",
+  "documenti/axpo/cte/residenziale/Pulsee00562Partner_Gas_Fix_Plus_36_mesi_RT0006086333.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità Offerta: dal 11/12/2026 al 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.843,
-     "testo": "Prezzo gas 0,843 €/Smc"
+     "prezzo": 0.802,
+     "testo": "Prezzo gas 0,802 €/Smc"
     }
    ]
   },
-  "documenti/axpo/cte/residenziale/Pulsee00570Smart_Gas_Fix_36_mesi_RT0006054096.pdf": {
-   "scade": "2026-12-10",
-   "testo": "Validità Offerta: dal 03/12/2026 al 10/12/2026",
+  "documenti/axpo/cte/residenziale/Pulsee00570Smart_Gas_Fix_36_mesi_RT0006086367.pdf": {
+   "scade": "2026-12-16",
+   "testo": "Validità Offerta: dal 11/12/2026 al 16/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.878,
-     "testo": "Prezzo gas 0,878 €/Smc"
-    }
-   ]
-  },
-  "documenti/axpo/cte/residenziale/Pulsee00571Value_Gas_Fix_36_mesi_RT0006054103.pdf": {
-   "scade": "2026-12-10",
-   "testo": "Validità Offerta: dal 03/12/2026 al 10/12/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "gas",
-     "prezzo": 0.893,
-     "testo": "Prezzo gas 0,893 €/Smc"
-    }
-   ]
-  },
-  "documenti/axpo/cte/residenziale/Pulsee00611Easy_Luce_Fix_60_Mesi_RT0006056565.pdf": {
-   "scade": "2026-12-10",
-   "testo": "Validità Offerta: dal 03/12/2026 al 10/12/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "luce",
-     "prezzo": 0.14559,
-     "testo": "F0 (monorario): 0,14559 €/kWh"
-    }
-   ]
-  },
-  "documenti/axpo/cte/residenziale/Pulsee00617Smart_Luce_Fix_60_Mesi_RT0006056548.pdf": {
-   "scade": "2026-12-10",
-   "testo": "Validità Offerta: dal 03/12/2026 al 10/12/2026",
-   "tipo": "fisso",
-   "prezzi": [
-    {
-     "f": "luce",
-     "prezzo": 0.19497,
-     "testo": "F0 (monorario): 0,19497 €/kWh"
+     "prezzo": 0.837,
+     "testo": "Prezzo gas 0,837 €/Smc"
     }
    ]
   },
@@ -6427,9 +6395,9 @@
    "ccv": 144.0,
    "testo_ccv": "Corrispettivo Annuo 144,00 €/anno"
   },
-  "documenti/estra/cte/business/ESTRA TREND GAS - IMPRESA novembre.pdf": {
-   "scade": "2026-12-14",
-   "testo": "Valida dal 12/11/2026 al 14/12/2026",
+  "documenti/estra/cte/business/ESTRA TREND GAS - IMPRESA dicembre.pdf": {
+   "scade": "2027-01-14",
+   "testo": "Valida dal 15/12/2026 al 14/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -6441,9 +6409,9 @@
    "ccv": 264.0,
    "testo_ccv": "Commercializzazione al dettaglio 264,00 €/PDR/Anno"
   },
-  "documenti/estra/cte/residenziale/ESTRA NATURA GAS novembre.pdf": {
-   "scade": "2026-12-14",
-   "testo": "Valida dal 12/11/2026 al 14/12/2026",
+  "documenti/estra/cte/residenziale/ESTRA NATURA GAS dicembre.pdf": {
+   "scade": "2027-01-14",
+   "testo": "Valida dal 15/12/2026 al 14/01/2027",
    "prezzi": [
     {
      "f": "gas"
@@ -6454,20 +6422,9 @@
    "ccv_scontata": 120.0,
    "testo_sconto_rid": "SCONTI E/O BONUS SCONTO SDD: l'offerta prevede l'applicazione per i primi 12 mesi di fornitura di uno sconto di 2,00 €/mese a favore del Cliente che attiva la d"
   },
-  "documenti/estra/cte/residenziale/ESTRA PROMO GAS novembre.pdf": {
-   "scade": "2026-12-14",
-   "testo": "Valida dal 12/11/2026 al 14/12/2026",
-   "prezzi": [
-    {
-     "f": "gas"
-    }
-   ],
-   "ccv": 144.0,
-   "testo_ccv": "Commercializzazione al dettaglio 144,00 €/PDR/Anno"
-  },
-  "documenti/estra/cte/residenziale/ESTRA TREND PIU' LUCE novembre.pdf": {
-   "scade": "2026-12-14",
-   "testo": "Valida dal 12/11/2026 al 14/12/2026",
+  "documenti/estra/cte/residenziale/ESTRA TREND PIU' LUCE dicembre.pdf": {
+   "scade": "2027-01-14",
+   "testo": "Valida dal 15/12/2026 al 14/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -6479,9 +6436,9 @@
    "ccv": 264.0,
    "testo_ccv": "Commercializzazione e Vendita 264,00 €/POD/Anno"
   },
-  "documenti/estra/cte/residenziale/ESTRA TREND UNICA LUCE novembre.pdf": {
-   "scade": "2026-12-14",
-   "testo": "Valida dal 12/11/2026 al 14/12/2026",
+  "documenti/estra/cte/residenziale/ESTRA TREND UNICA LUCE dicembre.pdf": {
+   "scade": "2027-01-14",
+   "testo": "Valida dal 15/12/2026 al 14/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -6493,9 +6450,9 @@
    "ccv": 264.0,
    "testo_ccv": "Commercializzazione e Vendita 264,00 €/POD/Anno"
   },
-  "documenti/estra/cte/residenziale/NATURA LUCE novembre.pdf": {
-   "scade": "2026-12-14",
-   "testo": "valida fino alla data del 14/12/2026",
+  "documenti/estra/cte/residenziale/NATURA LUCE dicembre.pdf": {
+   "scade": "2027-01-14",
+   "testo": "valida fino alla data del 14/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -6508,20 +6465,6 @@
    "testo_ccv": "Commercializzazione e Vendita 144,00 €/POD/Anno",
    "ccv_scontata": 120.0,
    "testo_sconto_rid": "SCONTI E/O BONUS SCONTO SDD: l'offerta prevede l'applicazione per i primi 12 mesi di fornitura di uno sconto di 2,00 €/mese a favore del Cliente che attiva la d"
-  },
-  "documenti/estra/cte/residenziale/PROMO LUCE novembre.pdf": {
-   "scade": "2026-12-14",
-   "testo": "valida fino alla data del 14/12/2026",
-   "tipo": "variabile",
-   "prezzi": [
-    {
-     "f": "luce",
-     "spread": 0.022,
-     "testo_spread": "PUN + 0,022000 €/kWh"
-    }
-   ],
-   "ccv": 144.0,
-   "testo_ccv": "Commercializzazione e Vendita 144,00 €/POD/Anno"
   },
   "documenti/fastweb-energia/cte/business/Sales News Fastweb Gas - P.iva FW-VF 1 Dicembre 26.pdf": {
    "tipo": "fisso",
@@ -7627,9 +7570,9 @@
    "ccv": 192.0,
    "testo_ccv": "Corrispettivo annuo 192,00 €/POD/anno"
   },
-  "documenti/hera/cte/business/CTE_EST_HERA_HYBRID_LAVORO_GAS__V36.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+  "documenti/hera/cte/business/CTE_EST_HERA_HYBRID_LAVORO_GAS__V37.pdf": {
+   "scade": "2027-01-20",
+   "testo": "valida per le richieste sottoscritte entro il 20/01/2027",
    "tipo": "ibrida",
    "prezzi": [
     {
@@ -7643,9 +7586,9 @@
    "ccv": 174.0,
    "testo_ccv": "commercializzazione: 174,00 €/PDR/anno"
   },
-  "documenti/hera/cte/business/CTE_EST_HERA_HYBRID_LAVORO_LUCE__V36.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+  "documenti/hera/cte/business/CTE_EST_HERA_HYBRID_LAVORO_LUCE__V37.pdf": {
+   "scade": "2027-01-20",
+   "testo": "valida per le richieste sottoscritte entro il 20/01/2027",
    "tipo": "ibrida",
    "prezzi": [
     {
@@ -7659,9 +7602,9 @@
    "ccv": 174.0,
    "testo_ccv": "commercializzazione: 174,00 €/POD/anno"
   },
-  "documenti/hera/cte/business/CTE_EST_HERA_HYBRID_SME_GAS__V36.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+  "documenti/hera/cte/business/CTE_EST_HERA_HYBRID_SME_GAS__V37.pdf": {
+   "scade": "2027-01-20",
+   "testo": "valida per le richieste sottoscritte entro il 20/01/2027",
    "tipo": "ibrida",
    "prezzi": [
     {
@@ -7675,25 +7618,25 @@
    "ccv": 168.0,
    "testo_ccv": "commercializzazione: 168,00 €/PDR/anno"
   },
-  "documenti/hera/cte/business/CTE_EST_HERA_HYBRID_SME_LUCE__V36.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+  "documenti/hera/cte/business/CTE_EST_HERA_HYBRID_SME_LUCE__V37.pdf": {
+   "scade": "2027-01-20",
+   "testo": "valida per le richieste sottoscritte entro il 20/01/2027",
    "tipo": "ibrida",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.3037,
-     "testo": "Prezzo Fisso”, applicato ai consumi entro la soglia 0,3037 €/kWh",
-     "spread": 0.0299,
-     "testo_spread": "PUN Index GME + 0,0299 €/kWh"
+     "prezzo": 0.3017,
+     "testo": "Prezzo Fisso”, applicato ai consumi entro la soglia 0,3017 €/kWh",
+     "spread": 0.0399,
+     "testo_spread": "PUN Index GME + 0,0399 €/kWh"
     }
    ],
    "ccv": 168.0,
    "testo_ccv": "commercializzazione: 168,00 €/POD/anno"
   },
   "documenti/hera/cte/business/CTE_EST_PIU_CONTROLLO_ACTIVE_LAVORO_GAS__V25.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "scade": "2027-02-02",
+   "testo": "valida per le richieste sottoscritte entro il 02/02/2027",
    "prezzi": [
     {
      "f": "gas"
@@ -7703,8 +7646,8 @@
    "testo_ccv": "Corrispettivo annuo Corrispettivo di commercializzazione: 174 €/anno"
   },
   "documenti/hera/cte/business/CTE_EST_PIU_CONTROLLO_ACTIVE_LAVORO_LUCE__V25.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "scade": "2027-02-02",
+   "testo": "valida per le richieste sottoscritte entro il 02/02/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -7715,8 +7658,8 @@
    "testo_ccv": "Corrispettivo annuo Corrispettivo di commercializzazione: 174,00 €/POD/anno"
   },
   "documenti/hera/cte/business/CTE_EST_PREZZO_NETTO_CONDOMINIO_LUCE__V69.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "scade": "2027-02-02",
+   "testo": "valida per le richieste sottoscritte entro il 02/02/2027",
    "prezzi": [
     {
      "f": "luce"
@@ -7726,8 +7669,8 @@
    "testo_ccv": "Corrispettivo annuo Corrispettivo di commercializzazione: 174,00 €/POD/anno"
   },
   "documenti/hera/cte/business/CTE_EST_PREZZO_NETTO_IMPRESA_GAS__V69.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "scade": "2027-02-02",
+   "testo": "valida per le richieste sottoscritte entro il 02/02/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -7740,8 +7683,8 @@
    "testo_ccv": "Corrispettivo annuo Valore Corrispettivo di commercializzazione: 168 €/anno"
   },
   "documenti/hera/cte/business/CTE_EST_PREZZO_NETTO_IMPRESA_LUCE__V69.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "scade": "2027-02-02",
+   "testo": "valida per le richieste sottoscritte entro il 02/02/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -7751,9 +7694,9 @@
    "ccv": 168.0,
    "testo_ccv": "commercializzazione: 168,00 €/POD/anno"
   },
-  "documenti/hera/cte/business/CTE_HC_HERA_HYBRID_LAVORO_GAS__V36.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+  "documenti/hera/cte/business/CTE_HC_HERA_HYBRID_LAVORO_GAS__V37.pdf": {
+   "scade": "2027-01-20",
+   "testo": "valida per le richieste sottoscritte entro il 20/01/2027",
    "tipo": "ibrida",
    "prezzi": [
     {
@@ -7767,9 +7710,9 @@
    "ccv": 174.0,
    "testo_ccv": "commercializzazione: 174,00 €/PDR/anno"
   },
-  "documenti/hera/cte/business/CTE_HC_HERA_HYBRID_LAVORO_LUCE__V36.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+  "documenti/hera/cte/business/CTE_HC_HERA_HYBRID_LAVORO_LUCE__V37.pdf": {
+   "scade": "2027-01-20",
+   "testo": "valida per le richieste sottoscritte entro il 20/01/2027",
    "tipo": "ibrida",
    "prezzi": [
     {
@@ -7783,9 +7726,9 @@
    "ccv": 174.0,
    "testo_ccv": "commercializzazione: 174,00 €/POD/anno"
   },
-  "documenti/hera/cte/business/CTE_HC_HERA_HYBRID_SME_GAS__V36.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+  "documenti/hera/cte/business/CTE_HC_HERA_HYBRID_SME_GAS__V37.pdf": {
+   "scade": "2027-01-20",
+   "testo": "valida per le richieste sottoscritte entro il 20/01/2027",
    "tipo": "ibrida",
    "prezzi": [
     {
@@ -7799,25 +7742,25 @@
    "ccv": 168.0,
    "testo_ccv": "commercializzazione: 168,00 €/PDR/anno"
   },
-  "documenti/hera/cte/business/CTE_HC_HERA_HYBRID_SME_LUCE__V36.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+  "documenti/hera/cte/business/CTE_HC_HERA_HYBRID_SME_LUCE__V37.pdf": {
+   "scade": "2027-01-20",
+   "testo": "valida per le richieste sottoscritte entro il 20/01/2027",
    "tipo": "ibrida",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.3037,
-     "testo": "Prezzo Fisso”, applicato ai consumi entro la soglia 0,3037 €/kWh",
-     "spread": 0.0299,
-     "testo_spread": "PUN Index GME + 0,0299 €/kWh"
+     "prezzo": 0.3017,
+     "testo": "Prezzo Fisso”, applicato ai consumi entro la soglia 0,3017 €/kWh",
+     "spread": 0.0399,
+     "testo_spread": "PUN Index GME + 0,0399 €/kWh"
     }
    ],
    "ccv": 168.0,
    "testo_ccv": "commercializzazione: 168,00 €/POD/anno"
   },
   "documenti/hera/cte/business/CTE_HC_PIU_CONTROLLO_ACTIVE_LAVORO_GAS__V25.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "scade": "2027-02-02",
+   "testo": "valida per le richieste sottoscritte entro il 02/02/2027",
    "prezzi": [
     {
      "f": "gas"
@@ -7827,8 +7770,8 @@
    "testo_ccv": "Corrispettivo annuo Corrispettivo di commercializzazione: 174 €/anno"
   },
   "documenti/hera/cte/business/CTE_HC_PIU_CONTROLLO_ACTIVE_LAVORO_LUCE__V25.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "scade": "2027-02-02",
+   "testo": "valida per le richieste sottoscritte entro il 02/02/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -7839,8 +7782,8 @@
    "testo_ccv": "Corrispettivo annuo Corrispettivo di commercializzazione: 174,00 €/POD/anno"
   },
   "documenti/hera/cte/business/CTE_HC_PREZZO_NETTO_CONDOMINIO_LUCE__V69.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "scade": "2027-02-02",
+   "testo": "valida per le richieste sottoscritte entro il 02/02/2027",
    "prezzi": [
     {
      "f": "luce"
@@ -7850,8 +7793,8 @@
    "testo_ccv": "Corrispettivo annuo Corrispettivo di commercializzazione: 174,00 €/POD/anno"
   },
   "documenti/hera/cte/business/CTE_HC_PREZZO_NETTO_IMPRESA_GAS__V69.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "scade": "2027-02-02",
+   "testo": "valida per le richieste sottoscritte entro il 02/02/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -7864,8 +7807,8 @@
    "testo_ccv": "Corrispettivo annuo Valore Corrispettivo di commercializzazione: 168 €/anno"
   },
   "documenti/hera/cte/business/CTE_HC_PREZZO_NETTO_IMPRESA_LUCE__V69.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "scade": "2027-02-02",
+   "testo": "valida per le richieste sottoscritte entro il 02/02/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -7875,9 +7818,9 @@
    "ccv": 168.0,
    "testo_ccv": "commercializzazione: 168,00 €/POD/anno"
   },
-  "documenti/hera/cte/residenziale/CTE_EST_HERA_HYBRID_CASA_GAS__V36.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+  "documenti/hera/cte/residenziale/CTE_EST_HERA_HYBRID_CASA_GAS__V37.pdf": {
+   "scade": "2027-01-20",
+   "testo": "valida per le richieste sottoscritte entro il 20/01/2027",
    "tipo": "ibrida",
    "prezzi": [
     {
@@ -7891,9 +7834,9 @@
    "ccv": 156.0,
    "testo_ccv": "commercializzazione: 156,00 €/PDR/anno"
   },
-  "documenti/hera/cte/residenziale/CTE_EST_HERA_HYBRID_CASA_LUCE__V36.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+  "documenti/hera/cte/residenziale/CTE_EST_HERA_HYBRID_CASA_LUCE__V37.pdf": {
+   "scade": "2027-01-20",
+   "testo": "valida per le richieste sottoscritte entro il 20/01/2027",
    "tipo": "ibrida",
    "prezzi": [
     {
@@ -7905,9 +7848,9 @@
    "ccv": 156.0,
    "testo_ccv": "commercializzazione: 156,00 €/POD/anno"
   },
-  "documenti/hera/cte/residenziale/CTE_EST_HERA_PROTEZIONE_5_CASA_GAS__V2.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+  "documenti/hera/cte/residenziale/CTE_EST_HERA_PROTEZIONE_5_CASA_GAS__V3.pdf": {
+   "scade": "2027-01-20",
+   "testo": "valida per le richieste sottoscritte entro il 20/01/2027",
    "tipo": "ibrida",
    "prezzi": [
     {
@@ -7921,9 +7864,9 @@
    "ccv": 156.0,
    "testo_ccv": "commercializzazione: 156,00 €/PDR/anno"
   },
-  "documenti/hera/cte/residenziale/CTE_EST_HERA_PROTEZIONE_5_CASA_LUCE__V2.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+  "documenti/hera/cte/residenziale/CTE_EST_HERA_PROTEZIONE_5_CASA_LUCE__V3.pdf": {
+   "scade": "2027-01-20",
+   "testo": "valida per le richieste sottoscritte entro il 20/01/2027",
    "tipo": "ibrida",
    "prezzi": [
     {
@@ -7938,8 +7881,8 @@
    "testo_ccv": "commercializzazione: 156,00 €/POD/anno"
   },
   "documenti/hera/cte/residenziale/CTE_EST_PIU_CONTROLLO_ACTIVE_CASA_GAS__V25.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "scade": "2027-02-02",
+   "testo": "valida per le richieste sottoscritte entro il 02/02/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -7952,8 +7895,8 @@
    "testo_ccv": "Corrispettivo annuo Corrispettivo di commercializzazione: • 120,00 €/anno"
   },
   "documenti/hera/cte/residenziale/CTE_EST_PIU_CONTROLLO_ACTIVE_CASA_LUCE__V25.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "scade": "2027-02-02",
+   "testo": "valida per le richieste sottoscritte entro il 02/02/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -7966,8 +7909,8 @@
    "testo_ccv": "Corrispettivo annuo Corrispettivo di commercializzazione: • 169,23 €/POD/anno"
   },
   "documenti/hera/cte/residenziale/CTE_EST_PIU_CONTROLLO_FLAT_CASA_GAS__V55.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "scade": "2027-01-20",
+   "testo": "valida per le richieste sottoscritte entro il 20/01/2027",
    "tipo": "ibrida",
    "prezzi": [
     {
@@ -7982,8 +7925,8 @@
    "testo_ccv": "Corrispettivo annuo Valore Corrispettivo di commercializzazione: 156,00 €/PDR/anno"
   },
   "documenti/hera/cte/residenziale/CTE_EST_PIU_CONTROLLO_FLAT_CASA_LUCE__V55.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "scade": "2027-01-20",
+   "testo": "valida per le richieste sottoscritte entro il 20/01/2027",
    "tipo": "ibrida",
    "prezzi": [
     {
@@ -7995,9 +7938,9 @@
    "ccv": 156.0,
    "testo_ccv": "commercializzazione: 156,00 €/POD/anno"
   },
-  "documenti/hera/cte/residenziale/CTE_HC_HERA_HYBRID_CASA_GAS__V36.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+  "documenti/hera/cte/residenziale/CTE_HC_HERA_HYBRID_CASA_GAS__V37.pdf": {
+   "scade": "2027-01-20",
+   "testo": "valida per le richieste sottoscritte entro il 20/01/2027",
    "tipo": "ibrida",
    "prezzi": [
     {
@@ -8011,9 +7954,9 @@
    "ccv": 156.0,
    "testo_ccv": "commercializzazione: 156,00 €/PDR/anno"
   },
-  "documenti/hera/cte/residenziale/CTE_HC_HERA_HYBRID_CASA_LUCE__V36.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+  "documenti/hera/cte/residenziale/CTE_HC_HERA_HYBRID_CASA_LUCE__V37.pdf": {
+   "scade": "2027-01-20",
+   "testo": "valida per le richieste sottoscritte entro il 20/01/2027",
    "tipo": "ibrida",
    "prezzi": [
     {
@@ -8025,9 +7968,9 @@
    "ccv": 156.0,
    "testo_ccv": "commercializzazione: 156,00 €/POD/anno"
   },
-  "documenti/hera/cte/residenziale/CTE_HC_HERA_PROTEZIONE_5_CASA_GAS__V2.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+  "documenti/hera/cte/residenziale/CTE_HC_HERA_PROTEZIONE_5_CASA_GAS__V3.pdf": {
+   "scade": "2027-01-20",
+   "testo": "valida per le richieste sottoscritte entro il 20/01/2027",
    "tipo": "ibrida",
    "prezzi": [
     {
@@ -8041,9 +7984,9 @@
    "ccv": 156.0,
    "testo_ccv": "commercializzazione: 156,00 €/PDR/anno"
   },
-  "documenti/hera/cte/residenziale/CTE_HC_HERA_PROTEZIONE_5_CASA_LUCE__V2.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+  "documenti/hera/cte/residenziale/CTE_HC_HERA_PROTEZIONE_5_CASA_LUCE__V3.pdf": {
+   "scade": "2027-01-20",
+   "testo": "valida per le richieste sottoscritte entro il 20/01/2027",
    "tipo": "ibrida",
    "prezzi": [
     {
@@ -8058,8 +8001,8 @@
    "testo_ccv": "commercializzazione: 156,00 €/POD/anno"
   },
   "documenti/hera/cte/residenziale/CTE_HC_PIU_CONTROLLO_ACTIVE_CASA_GAS__V25.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "scade": "2027-02-02",
+   "testo": "valida per le richieste sottoscritte entro il 02/02/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -8072,8 +8015,8 @@
    "testo_ccv": "Corrispettivo annuo Corrispettivo di commercializzazione: • 120,00 €/anno"
   },
   "documenti/hera/cte/residenziale/CTE_HC_PIU_CONTROLLO_ACTIVE_CASA_LUCE__V25.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "scade": "2027-02-02",
+   "testo": "valida per le richieste sottoscritte entro il 02/02/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -8086,8 +8029,8 @@
    "testo_ccv": "Corrispettivo annuo Corrispettivo di commercializzazione: • 169,23 €/POD/anno"
   },
   "documenti/hera/cte/residenziale/CTE_HC_PIU_CONTROLLO_FLAT_CASA_GAS__V55.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "scade": "2027-01-20",
+   "testo": "valida per le richieste sottoscritte entro il 20/01/2027",
    "tipo": "ibrida",
    "prezzi": [
     {
@@ -8102,8 +8045,8 @@
    "testo_ccv": "Corrispettivo annuo Valore Corrispettivo di commercializzazione: 156,00 €/PDR/anno"
   },
   "documenti/hera/cte/residenziale/CTE_HC_PIU_CONTROLLO_FLAT_CASA_LUCE__V55.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida per le richieste sottoscritte entro il 16/12/2026",
+   "scade": "2027-01-20",
+   "testo": "valida per le richieste sottoscritte entro il 20/01/2027",
    "tipo": "ibrida",
    "prezzi": [
     {
@@ -9400,29 +9343,29 @@
    "ccv": 120.0,
    "testo_ccv": "Corrispettivo annuo Corrispettivo per il servizio commerciale 120 €/POD/anno"
   },
-  "documenti/sorgenia/cte-business/ImpresaGasSmartFix_Plus_.pdf": {
-   "scade": "2026-12-14",
-   "testo": "VALIDA FINO AL 14/12/2026",
+  "documenti/sorgenia/cte-business/ImpresaGasSmartFix_Plus.pdf": {
+   "scade": "2026-12-21",
+   "testo": "VALIDA FINO AL 21/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.889,
-     "testo": "Prezzo Gas: 0,889 €/Smc"
+     "prezzo": 0.793,
+     "testo": "Prezzo Gas: 0,793 €/Smc"
     }
    ],
    "ccv": 79.2,
    "testo_ccv": "Corrispettivo annuo Corrispettivo per il servizio di commercializzazione: 79,2 €/PDR/anno"
   },
-  "documenti/sorgenia/cte-business/ImpresaGasSmartFix_light_.pdf": {
-   "scade": "2026-12-14",
-   "testo": "VALIDA FINO AL 14/12/2026",
+  "documenti/sorgenia/cte-business/ImpresaGasSmartFix_light.pdf": {
+   "scade": "2026-12-21",
+   "testo": "VALIDA FINO AL 21/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.909,
-     "testo": "Prezzo Gas: 0,909 €/Smc"
+     "prezzo": 0.813,
+     "testo": "Prezzo Gas: 0,813 €/Smc"
     }
    ],
    "ccv": 79.2,
@@ -9443,14 +9386,14 @@
    "testo_ccv": "Corrispettivo annuo Corrispettivo per il servizio di commercializzazione: 120 €/PDR/anno"
   },
   "documenti/sorgenia/cte-business/ImpresaGasSmart_L21Fix.pdf": {
-   "scade": "2026-12-14",
-   "testo": "VALIDA FINO AL 14/12/2026",
+   "scade": "2026-12-21",
+   "testo": "VALIDA FINO AL 21/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.972,
-     "testo": "Prezzo Gas: 0,972 €/Smc"
+     "prezzo": 0.876,
+     "testo": "Prezzo Gas: 0,876 €/Smc"
     }
    ],
    "ccv": 120.0,
@@ -9527,36 +9470,36 @@
    "testo_ccv": "Corrispettivo annuo Corrispettivo per il servizio di commercializzazione: 79,2 €/PDR/anno"
   },
   "documenti/sorgenia/cte-business/L1_FISSO_PER_TE.pdf": {
-   "scade": "2026-12-14",
-   "testo": "VALIDITÀ DELL'OFFERTA LE PRESENTI CONDIZIONI ECONOMICHE SONO VALIDE FINO AL 14/12/2026",
+   "scade": "2026-12-21",
+   "testo": "VALIDITÀ DELL'OFFERTA LE PRESENTI CONDIZIONI ECONOMICHE SONO VALIDE FINO AL 21/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.1718,
-     "testo": "monorario verrà fatturato il Prezzo Fisso Luce monorario: 0,1718 €/kWh"
+     "prezzo": 0.1671,
+     "testo": "monorario verrà fatturato il Prezzo Fisso Luce monorario: 0,1671 €/kWh"
     }
    ],
    "ccv": 120.0,
    "testo_ccv": "Corrispettivo annuo Corrispettivo per il servizio commerciale: 120 €/POD/anno"
   },
   "documenti/sorgenia/cte-business/L2_FISSO_PER_TE.pdf": {
-   "scade": "2026-12-14",
-   "testo": "VALIDITÀ DELL'OFFERTA LE PRESENTI CONDIZIONI ECONOMICHE SONO VALIDE FINO AL 14/12/2026",
+   "scade": "2026-12-21",
+   "testo": "VALIDITÀ DELL'OFFERTA LE PRESENTI CONDIZIONI ECONOMICHE SONO VALIDE FINO AL 21/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.1696,
-     "testo": "monorario verrà fatturato il Prezzo Fisso Luce monorario: 0,1696 €/kWh"
+     "prezzo": 0.1649,
+     "testo": "monorario verrà fatturato il Prezzo Fisso Luce monorario: 0,1649 €/kWh"
     }
    ],
    "ccv": 120.0,
    "testo_ccv": "Corrispettivo annuo Corrispettivo per il servizio commerciale: 120 €/POD/anno"
   },
   "documenti/sorgenia/cte-business/NextEBusiness_24_GAS_L1.pdf": {
-   "scade": "2026-12-14",
-   "testo": "VALIDA FINO AL 14/12/2026",
+   "scade": "2026-12-21",
+   "testo": "VALIDA FINO AL 21/12/2026",
    "prezzi": [
     {
      "f": "gas"
@@ -9566,8 +9509,8 @@
    "testo_ccv": "Corrispettivo annuo Corrispettivo per il servizio di commercializzazione: 79,2 €/PDR/anno"
   },
   "documenti/sorgenia/cte-business/NextEBusiness_24_GAS_L21.pdf": {
-   "scade": "2026-12-14",
-   "testo": "VALIDA FINO AL 14/12/2026",
+   "scade": "2026-12-21",
+   "testo": "VALIDA FINO AL 21/12/2026",
    "prezzi": [
     {
      "f": "gas"
@@ -9577,8 +9520,8 @@
    "testo_ccv": "Corrispettivo annuo Corrispettivo per il servizio di commercializzazione: 120 €/PDR/anno"
   },
   "documenti/sorgenia/cte-business/NextEBusiness_24_GAS_L3.pdf": {
-   "scade": "2026-12-14",
-   "testo": "VALIDA FINO AL 14/12/2026",
+   "scade": "2026-12-21",
+   "testo": "VALIDA FINO AL 21/12/2026",
    "prezzi": [
     {
      "f": "gas"
@@ -9630,14 +9573,14 @@
    "testo_ccv": "Corrispettivo annuo Corrispettivo per il servizio commerciale 276 €/POD/anno"
   },
   "documenti/sorgenia/cte-residenziale/L21_FISSO_PER_TE.pdf": {
-   "scade": "2026-12-14",
-   "testo": "VALIDITÀ DELL'OFFERTA LE PRESENTI CONDIZIONI ECONOMICHE SONO VALIDE FINO AL 14/12/2026",
+   "scade": "2026-12-21",
+   "testo": "VALIDITÀ DELL'OFFERTA LE PRESENTI CONDIZIONI ECONOMICHE SONO VALIDE FINO AL 21/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.181,
-     "testo": "monorario verrà fatturato il Prezzo Fisso Luce monorario: 0,181 €/kWh"
+     "prezzo": 0.1759,
+     "testo": "monorario verrà fatturato il Prezzo Fisso Luce monorario: 0,1759 €/kWh"
     }
    ],
    "ccv": 216.0,
@@ -9671,9 +9614,9 @@
    "ccv": 120.0,
    "testo_ccv": "Corrispettivo annuo Corrispettivo per il servizio di commercializzazione: 120 €/PDR/anno"
   },
-  "documenti/sorgenia/cte-residenziale/NEXTENERGY_GAS_24_Dicembre.pdf": {
-   "scade": "2026-12-14",
-   "testo": "VALIDA FINO AL 14/12/2026",
+  "documenti/sorgenia/cte-residenziale/NEXTENERGY_GAS_24_N1.pdf": {
+   "scade": "2026-12-21",
+   "testo": "VALIDA FINO AL 21/12/2026",
    "prezzi": [
     {
      "f": "gas"
@@ -9682,9 +9625,9 @@
    "ccv": 144.0,
    "testo_ccv": "Corrispettivo annuo Corrispettivo per il servizio di commercializzazione: 144 €/PDR/anno"
   },
-  "documenti/sorgenia/cte-residenziale/NEXTENERGY_LUCE_24_Dicembre.pdf": {
-   "scade": "2026-12-14",
-   "testo": "VALIDA FINO AL 14/12/2026",
+  "documenti/sorgenia/cte-residenziale/NEXTENERGY_LUCE_24_N1.pdf": {
+   "scade": "2026-12-21",
+   "testo": "VALIDA FINO AL 21/12/2026",
    "prezzi": [
     {
      "f": "luce"
