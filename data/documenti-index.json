@@ -5500,54 +5500,62 @@
   ],
   "documenti/plenitude/cte/business": [
    {
-    "name": "PLACET FISSO ALTRI USI BASE.pdf",
-    "size": 327116
+    "name": "PLACET FISSO ALTRI USI BASE GAS.pdf",
+    "size": 333146
    },
    {
-    "name": "PLACET VARIABILE ALTRI USI BASE.pdf",
-    "size": 338115
+    "name": "PLACET FISSO ALTRI USI BASE LUCE.pdf",
+    "size": 360155
+   },
+   {
+    "name": "PLACET VARIABILE ALTRI USI BASE GAS.pdf",
+    "size": 344118
+   },
+   {
+    "name": "PLACET VARIABILE ALTRI USI BASE LUCE.pdf",
+    "size": 375194
    },
    {
     "name": "TREND BUSINESS GAS.pdf",
-    "size": 327578
+    "size": 333454
    },
    {
     "name": "TREND BUSINESS LUCE.pdf",
-    "size": 364989
+    "size": 368737
    }
   ],
   "documenti/plenitude/cte/residenziale": [
    {
-    "name": "FIXA TIME 12 BASE.pdf",
-    "size": 534776
+    "name": "FIXA 12 BASE.pdf",
+    "size": 539402
    },
    {
-    "name": "FIXA TIME 24 BASE.pdf",
-    "size": 533630
+    "name": "FIXA 24 BASE.pdf",
+    "size": 537982
    },
    {
     "name": "FLEXI PERTINENZE BASE.pdf",
-    "size": 348640
+    "size": 353823
    },
    {
     "name": "PLACET FISSO DOMESTICO BASE.pdf",
-    "size": 352055
+    "size": 356547
    },
    {
     "name": "PLACET VARIABILE DOMESTICO BASE.pdf",
-    "size": 371949
+    "size": 376266
    },
    {
     "name": "SERVIZIO DI TUTELA DELLA VULNERABILITA.pdf",
-    "size": 357046
+    "size": 361198
    },
    {
     "name": "TREND CASA BASE.pdf",
-    "size": 558147
+    "size": 562471
    },
    {
     "name": "TREND CASA NO PENSIERI.pdf",
-    "size": 573858
+    "size": 577745
    }
   ],
   "documenti/plenitude/modulistica": [
@@ -5562,6 +5570,18 @@
    {
     "name": "PDA LUCE E GAS RESIDENZIALE.pdf",
     "size": 1081298
+   },
+   {
+    "name": "Proposta Adotta un Pannello Large.pdf",
+    "size": 640875
+   },
+   {
+    "name": "Proposta Adotta un Pannello Medium.pdf",
+    "size": 640880
+   },
+   {
+    "name": "Proposta Adotta un Pannello Small.pdf",
+    "size": 640391
    }
   ],
   "documenti/plenitude/procedimenti": [
