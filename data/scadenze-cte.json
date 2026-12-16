@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15",
+ "aggiornato": "2026-12-16",
  "file": {
   "documenti/a2a/cte/business/Smart Business - Gas.pdf": {
    "scade": "2027-01-10",
@@ -8699,9 +8699,9 @@
    "ccv": 120.0,
    "testo_ccv": "commercializzazione 120,00 €/PDR/anno"
   },
-  "documenti/plenitude/cte/business/PLACET FISSO ALTRI USI BASE.pdf": {
-   "scade": "2026-12-15",
-   "testo": "valida dal 24/11/26 al 15/12/26",
+  "documenti/plenitude/cte/business/PLACET FISSO ALTRI USI BASE GAS.pdf": {
+   "scade": "2027-01-19",
+   "testo": "valida dal 16/12/26 al 19/01/27",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -8715,9 +8715,25 @@
    "ccv_scontata": 209.4,
    "testo_sconto_rid": "Sconti e/o bonus Quanto sopra riportato in termini di stima della spesa annua e condizioni economiche non include lo sconto sotto riportato: (i) nel caso in cui"
   },
-  "documenti/plenitude/cte/business/PLACET VARIABILE ALTRI USI BASE.pdf": {
-   "scade": "2026-12-15",
-   "testo": "valida dal 24/11/26 al 15/12/26",
+  "documenti/plenitude/cte/business/PLACET FISSO ALTRI USI BASE LUCE.pdf": {
+   "scade": "2027-01-19",
+   "testo": "valida dal 16/12/26 al 19/01/27",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "luce",
+     "prezzo": 0.2575,
+     "testo": "F1 0,2575 euro/kWh"
+    }
+   ],
+   "ccv": 216.0,
+   "testo_ccv": "Corrispettivo annuo: Corrispettivo Fisso Luce 216 euro/anno",
+   "ccv_scontata": 209.4,
+   "testo_sconto_rid": "Sconti e/o bonus Quanto sopra riportato in termini di stima della spesa annua e condizioni economiche non include gli sconti sotto riportati: (i) Sconto di 6,60"
+  },
+  "documenti/plenitude/cte/business/PLACET VARIABILE ALTRI USI BASE GAS.pdf": {
+   "scade": "2027-01-19",
+   "testo": "valida dal 16/12/26 al 19/01/27",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -8729,11 +8745,27 @@
    "ccv": 216.0,
    "testo_ccv": "Corrispettivo annuo: Corrispettivo Fisso Gas 216 euro/anno",
    "ccv_scontata": 209.4,
-   "testo_sconto_rid": "12/26) Condizioni economiche Sconti e/o bonus Quanto sopra riportato in termini di stima della spesa annua e condizioni economiche non include lo sconto sotto r"
+   "testo_sconto_rid": "01/27) Condizioni economiche Sconti e/o bonus Quanto sopra riportato in termini di stima della spesa annua e condizioni economiche non include lo sconto sotto r"
+  },
+  "documenti/plenitude/cte/business/PLACET VARIABILE ALTRI USI BASE LUCE.pdf": {
+   "scade": "2027-01-19",
+   "testo": "valida dal 16/12/26 al 19/01/27",
+   "tipo": "variabile",
+   "prezzi": [
+    {
+     "f": "luce",
+     "spread": 0.065044,
+     "testo_spread": "PUN*1,1+0,065044 €/kWh"
+    }
+   ],
+   "ccv": 216.0,
+   "testo_ccv": "Corrispettivo annuo: Corrispettivo Fisso Luce 216 euro/anno",
+   "ccv_scontata": 209.4,
+   "testo_sconto_rid": "omiche Sconti e/o bonus Quanto sopra riportato in termini di stima della spesa annua e condizioni economiche non include lo sconto sotto riportato: (i) Sconto d"
   },
   "documenti/plenitude/cte/business/TREND BUSINESS GAS.pdf": {
-   "scade": "2026-12-15",
-   "testo": "valida dal 24/11/26 al 15/12/26",
+   "scade": "2027-01-19",
+   "testo": "valida dal 16/12/26 al 19/01/27",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -8746,22 +8778,22 @@
    "testo_ccv": "Costo fisso annuo 192€/anno"
   },
   "documenti/plenitude/cte/business/TREND BUSINESS LUCE.pdf": {
-   "scade": "2026-12-15",
-   "testo": "valida dal 24/11/26 al 15/12/26",
+   "scade": "2027-01-19",
+   "testo": "valida dal 16/12/26 al 19/01/27",
    "tipo": "variabile",
    "prezzi": [
     {
      "f": "luce",
-     "spread": 0.039477,
-     "testo_spread": "PUN*1,1+0,039477 €/kWh"
+     "spread": 0.049644,
+     "testo_spread": "PUN*1,1+0,049644 €/kWh"
     }
    ],
    "ccv": 192.0,
    "testo_ccv": "Costo fisso annuo 192 €/anno"
   },
-  "documenti/plenitude/cte/residenziale/FIXA TIME 12 BASE.pdf": {
-   "scade": "2026-12-15",
-   "testo": "valida dal 04/12/26 al 15/12/26",
+  "documenti/plenitude/cte/residenziale/FIXA 12 BASE.pdf": {
+   "scade": "2027-01-19",
+   "testo": "valida dal 16/12/26 al 19/01/27",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -8782,9 +8814,9 @@
    "ccv": 96.0,
    "testo_ccv": "Corrispettivo annuo: Commercializzazione e Vendita 96 euro/anno"
   },
-  "documenti/plenitude/cte/residenziale/FIXA TIME 24 BASE.pdf": {
-   "scade": "2026-12-15",
-   "testo": "valida dal 04/12/26 al 15/12/26",
+  "documenti/plenitude/cte/residenziale/FIXA 24 BASE.pdf": {
+   "scade": "2027-01-19",
+   "testo": "valida dal 16/12/26 al 19/01/27",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -8806,8 +8838,8 @@
    "testo_ccv": "Corrispettivo annuo: Commercializzazione e Vendita 144 euro/anno"
   },
   "documenti/plenitude/cte/residenziale/FLEXI PERTINENZE BASE.pdf": {
-   "scade": "2026-12-15",
-   "testo": "valida dal 24/11/26 al 15/12/26",
+   "scade": "2027-01-19",
+   "testo": "valida dal 16/12/26 al 19/01/27",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -8822,8 +8854,8 @@
    "testo_ccv": "Corrispettivo annuo: Commercializzazione e Vendita 144 euro/anno"
   },
   "documenti/plenitude/cte/residenziale/PLACET FISSO DOMESTICO BASE.pdf": {
-   "scade": "2026-12-15",
-   "testo": "valida dal 24/11/26 al 15/12/26",
+   "scade": "2027-01-19",
+   "testo": "valida dal 16/12/26 al 19/01/27",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -8838,8 +8870,8 @@
    "testo_sconto_rid": "Quanto sopra riportato in termini di stima della spesa annua e condizioni economiche non include gli sconti sotto riportati in quanto condizionati: (i) Sconto d"
   },
   "documenti/plenitude/cte/residenziale/PLACET VARIABILE DOMESTICO BASE.pdf": {
-   "scade": "2026-12-15",
-   "testo": "valida dal 24/11/26 al 15/12/26",
+   "scade": "2027-01-19",
+   "testo": "valida dal 16/12/26 al 19/01/27",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -8854,8 +8886,8 @@
    "testo_sconto_rid": "Sconti e/o bonus Quanto sopra riportato in termini di stima della spesa annua e condizioni economiche non include gli sconti sotto riportati: (i) Sconto di 5,4 "
   },
   "documenti/plenitude/cte/residenziale/SERVIZIO DI TUTELA DELLA VULNERABILITA.pdf": {
-   "scade": "2026-12-15",
-   "testo": "valida dal 24/11/26 al 15/12/26",
+   "scade": "2027-01-19",
+   "testo": "valida dal 16/12/26 al 19/01/27",
    "prezzi": [
     {
      "f": "gas"
@@ -8865,8 +8897,8 @@
    "testo_ccv": "Corrispettivo annuo 55,39 €/anno"
   },
   "documenti/plenitude/cte/residenziale/TREND CASA BASE.pdf": {
-   "scade": "2026-12-15",
-   "testo": "valida dal 24/11/26 al 15/12/26",
+   "scade": "2027-01-19",
+   "testo": "valida dal 16/12/26 al 19/01/27",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -8886,8 +8918,8 @@
    "testo_sconto_rid": "Sconti e/o bonus Quanto sopra riportato in termini di stima della spesa annua e condizioni economiche non include gli sconti sotto riportati in quanto condizion"
   },
   "documenti/plenitude/cte/residenziale/TREND CASA NO PENSIERI.pdf": {
-   "scade": "2026-12-15",
-   "testo": "valida dal 24/11/26 al 15/12/26",
+   "scade": "2027-01-19",
+   "testo": "valida dal 16/12/26 al 19/01/27",
    "tipo": "variabile",
    "prezzi": [
     {

@@ -239,6 +239,18 @@
     "PromUp"
    ]
   },
+  "plenitude": {
+   "offerte": {
+    "business-gas": 3,
+    "business-luce": 3,
+    "residenziale-gas": 7,
+    "residenziale-luce": 5
+   },
+   "prossima_scadenza": "2027-01-19",
+   "partner": [
+    "BWC"
+   ]
+  },
   "s4": {
    "offerte": {
     "business-gas": 4,
