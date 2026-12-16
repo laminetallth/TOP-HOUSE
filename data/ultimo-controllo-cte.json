@@ -234,7 +234,7 @@
   "nota": "07/12: EKO ha riorganizzato la cartella Sales (vecchi documenti in \"Vecchi docs\"); aggiornati Percorso Rete Vendita Day1, Settimana2, Settimana3 (versioni _Drive del 10/11). Il resto era gia' nel Drive. 15/12: aggiunti Percorso Rete Vendita Settimana 9 (02/12) e Settimana 10 (09/12)."
  },
  "bwc_plenitude": {
-  "controllato": "2026-12-15",
+  "controllato": "2026-12-16",
   "file": [
    [
     "Business/ENI/MODULISTICA/PDA/PDA BUS GAS.pdf",
@@ -329,7 +329,7 @@
     971515
    ]
   ],
-  "nota": "02/11: controllato, 20 file invariati. 03/11: controllato, 20 file invariati. 30/11: nuove Fixa Black Friday (24/11-03/12), Placet fisso/variabile domestico e altri usi; aggiornate Fixa Time 12, Flexi Pertinenze, Trend Casa, Trend Business, Tutela vulnerabilità; tolta Fixa Time 24 Base; vademecum business 02.11. 07/12: nuovo VADEMECUM ENI PLENITUDE AGGIORNATO 01.12 (unico per consumer e business): sostituiti 06.03 e business 02.11. 10/12: aggiornata Fixa Time 12 Base e aggiunta Fixa Time 24 Base (valide 04/12-15/12); tolta Fixa Black Friday (scaduta 03/12); aggiornate PDA residenziale e business e polizze totali. 15/12: controllato, 23 file invariati (Fixa Time 12/24 Base valide fino al 15/12, le nuove non ancora su BWC)."
+  "nota": "02/11: controllato, 20 file invariati. 03/11: controllato, 20 file invariati. 30/11: nuove Fixa Black Friday (24/11-03/12), Placet fisso/variabile domestico e altri usi; aggiornate Fixa Time 12, Flexi Pertinenze, Trend Casa, Trend Business, Tutela vulnerabilità; tolta Fixa Time 24 Base; vademecum business 02.11. 07/12: nuovo VADEMECUM ENI PLENITUDE AGGIORNATO 01.12 (unico per consumer e business): sostituiti 06.03 e business 02.11. 10/12: aggiornata Fixa Time 12 Base e aggiunta Fixa Time 24 Base (valide 04/12-15/12); tolta Fixa Black Friday (scaduta 03/12); aggiornate PDA residenziale e business e polizze totali. 15/12: controllato, 23 file invariati (Fixa Time 12/24 Base valide fino al 15/12, le nuove non ancora su BWC). 16/12: nuove CTE valide dal 16/12/2026 al 19/01/2027 (Fixa 12 Base e Fixa 24 Base al posto delle Fixa Time; Placet business divise luce/gas); aggiunti i plichi Adotta un Pannello; promo Disney di settembre non importata."
  },
  "greenworld": {
   "controllato": "2026-11-30",
