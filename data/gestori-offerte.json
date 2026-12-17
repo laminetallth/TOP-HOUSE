@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-17",
  "gestori": {
   "a2a": {
    "offerte": {
@@ -52,10 +52,10 @@
     "business-luce": 17,
     "condominio-gas": 1,
     "condominio-luce": 1,
-    "residenziale-gas": 14,
-    "residenziale-luce": 15
+    "residenziale-gas": 5,
+    "residenziale-luce": 5
    },
-   "prossima_scadenza": "2026-12-16",
+   "prossima_scadenza": "2027-01-13",
    "partner": [
     "PromUp"
    ]
@@ -101,14 +101,10 @@
   },
   "edison": {
    "offerte": {
-    "business-gas": 20,
-    "business-luce": 17,
-    "condominio-gas": 19,
-    "condominio-luce": 14,
-    "residenziale-gas": 21,
-    "residenziale-luce": 6
+    "business-gas": 1,
+    "business-luce": 1
    },
-   "prossima_scadenza": "2026-12-16",
+   "prossima_scadenza": null,
    "partner": [
     "PromUp"
    ]
@@ -126,38 +122,34 @@
   },
   "enel-digital": {
    "offerte": {
-    "business-gas": 2,
-    "business-luce": 3,
-    "residenziale-gas": 3,
-    "residenziale-luce": 3
+    "business-gas": 1,
+    "business-luce": 2,
+    "residenziale-gas": 1,
+    "residenziale-luce": 1
    },
-   "prossima_scadenza": "2026-12-16",
+   "prossima_scadenza": "2027-01-11",
    "partner": [
     "PromUp"
    ]
   },
   "enel-tablet": {
    "offerte": {
-    "business-gas": 7,
-    "business-luce": 9,
-    "condominio-gas": 1,
+    "business-gas": 3,
+    "business-luce": 5,
     "condominio-luce": 1,
-    "residenziale-gas": 5,
-    "residenziale-luce": 4
+    "residenziale-gas": 4,
+    "residenziale-luce": 3
    },
-   "prossima_scadenza": "2026-12-16",
+   "prossima_scadenza": "2027-01-11",
    "partner": [
     "GreenWorld"
    ]
   },
   "engie": {
    "offerte": {
-    "business-gas": 4,
-    "business-luce": 3,
-    "residenziale-gas": 3,
-    "residenziale-luce": 5
+    "residenziale-gas": 1
    },
-   "prossima_scadenza": "2026-12-16",
+   "prossima_scadenza": null,
    "partner": [
     "GreenWorld",
     "PromUp"
@@ -337,10 +329,10 @@
   },
   "vivienergia": {
    "offerte": {
-    "residenziale-gas": 6,
-    "residenziale-luce": 6
+    "residenziale-gas": 5,
+    "residenziale-luce": 5
    },
-   "prossima_scadenza": "2026-12-16",
+   "prossima_scadenza": "2027-01-07",
    "partner": [
     "GreenWorld"
    ]
