@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-18",
  "gestori": {
   "a2a": {
    "offerte": {
@@ -168,13 +168,12 @@
   },
   "fastweb-energia": {
    "offerte": {
-    "business-gas": 3,
-    "business-luce": 3,
-    "condominio-luce": 2,
-    "residenziale-gas": 3,
+    "business-gas": 1,
+    "business-luce": 1,
+    "residenziale-gas": 2,
     "residenziale-luce": 3
    },
-   "prossima_scadenza": "2026-12-17",
+   "prossima_scadenza": "2027-01-11",
    "partner": [
     "PromUp"
    ]
