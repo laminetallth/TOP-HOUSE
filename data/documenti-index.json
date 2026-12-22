@@ -3471,31 +3471,31 @@
   "documenti/engie/cte/business": [
    {
     "name": "eFix P4 gas.pdf",
-    "size": 206351
+    "size": 118318
    },
    {
     "name": "eFix P4 luce.pdf",
-    "size": 231059
+    "size": 135951
    },
    {
     "name": "eflex P2 gas.pdf",
-    "size": 251399
+    "size": 155961
    },
    {
     "name": "eFlex P3 gas.pdf",
-    "size": 251852
+    "size": 156418
    },
    {
     "name": "eFlex P3 luce.pdf",
-    "size": 265806
+    "size": 167796
    },
    {
     "name": "eFlex P4 Gas.pdf",
-    "size": 251734
+    "size": 156308
    },
    {
     "name": "eFlex P4 Luce.pdf",
-    "size": 265694
+    "size": 167688
    }
   ],
   "documenti/engie/cte/residenziale": [
@@ -3513,35 +3513,27 @@
    },
    {
     "name": "Extra Energia Luce.pdf",
-    "size": 296383
+    "size": 170489
    },
    {
-    "name": "Non Solo VedoChiaroSmile gas.pdf",
-    "size": 258446
-   },
-   {
-    "name": "Non Solo VedoChiaroSmile luce.pdf",
-    "size": 297724
+    "name": "Non Solo VedoChiaroSmile Luce e Gas.pdf",
+    "size": 249289
    },
    {
     "name": "NonSolo Resti&Risparmia.pdf",
-    "size": 290604
+    "size": 151196
    },
    {
     "name": "Resti&Risparmia Gas.pdf",
-    "size": 324223
+    "size": 142574
    },
    {
     "name": "Resti&Risparmia Luce.pdf",
-    "size": 311425
+    "size": 151562
    },
    {
-    "name": "VedoChiaroSmile Gas.pdf",
-    "size": 256734
-   },
-   {
-    "name": "VedoChiaroSmile Luce.pdf",
-    "size": 296963
+    "name": "VedoChiaroSmile Luce e Gas.pdf",
+    "size": 249433
    }
   ],
   "documenti/engie/modulistica": [
@@ -5225,7 +5217,7 @@
    },
    {
     "name": "IREN SOTTOCASA GAS NEW.pdf",
-    "size": 666244
+    "size": 670129
    },
    {
     "name": "IREN SOTTOCASA GAS VARIABILE NEW.pdf",
@@ -5233,11 +5225,19 @@
    },
    {
     "name": "IREN SOTTOCASA LUCE NEW.pdf",
-    "size": 596776
+    "size": 596771
    },
    {
     "name": "IREN SOTTOCASA LUCE VARIABILE NEW.pdf",
     "size": 628083
+   },
+   {
+    "name": "IREN STAY LUCE PREZZO FISSO CONNETTIVITA.pdf",
+    "size": 564196
+   },
+   {
+    "name": "IREN STAY TECH LUCE PREZZO FISSO.pdf",
+    "size": 564072
    },
    {
     "name": "tabella dei limiti alla contrattualizzazione - solo per offerte fisse.pdf",
@@ -5392,16 +5392,16 @@
     "size": 75642
    },
    {
-    "name": "000592ESFFL01XXBAX1226XPROXIFIXP_2026_EE_PROXIMA_FIX_PLUS_LUCE_B_BUS_3F_49_CE.pdf",
-    "size": 88059
+    "name": "000592ESFFL02XXBAX1226XPROXIFIXP_2026_EE_PROXIMA_FIX_PLUS_LUCE_B_BUS_3F_51_CE.pdf",
+    "size": 88055
    },
    {
-    "name": "000592ESFFL01XXBBX1226XPRXFIXSMA_2026_EE_PROXIMA_FIX_SMART_LUCE_B_BUS_3F_49_CE.pdf",
-    "size": 88071
+    "name": "000592ESFFL02XXBBX1226XPRXFIXSMA_2026_EE_PROXIMA_FIX_SMART_LUCE_B_BUS_3F_51_CE.pdf",
+    "size": 88067
    },
    {
-    "name": "000592ESFFL01XXBMX1226XPROXIFIXB_2026_EE_PROXIMA_FIX_LUCE_B_BUS_3F_49_CE.pdf",
-    "size": 88052
+    "name": "000592ESFFL02XXBMX1226XPROXIFIXB_2026_EE_PROXIMA_FIX_LUCE_B_BUS_3F_51_CE.pdf",
+    "size": 88046
    },
    {
     "name": "000592ESVFL01XXBMX1026XPROXISMBT_2026_EE_PROXIMA_SMALL_LUCE_BT_B_BUS_3F_43_CE.pdf",
@@ -5438,15 +5438,15 @@
   ],
   "documenti/magis/cte/residenziale": [
    {
-    "name": "000592ESFML01XXDAX1226XFIX36MPLU_2026_EE_MIA_LUCE_FIX_36_PLUS_B_RET_MONO_49_CE.pdf",
-    "size": 96469
+    "name": "000592ESFML02XXDAX1226XFIX36MPLU_2026_EE_MIA_LUCE_FIX_36_PLUS_B_RET_MONO_51_CE.pdf",
+    "size": 96473
    },
    {
-    "name": "000592ESFML01XXDBX1226XFIX36MSMA_2026_EE_MIA_LUCE_FIX_36_SMART_B_RET_MONO_49_CE.pdf",
-    "size": 96472
+    "name": "000592ESFML02XXDBX1226XFIX36MSMA_2026_EE_MIA_LUCE_FIX_36_SMART_B_RET_MONO_51_CE.pdf",
+    "size": 96470
    },
    {
-    "name": "000592ESFML01XXDMX1226XFIX36MPRO_2026_EE_MIA_LUCE_FIX_36_PRO_B_RET_MONO_49_CE.pdf",
+    "name": "000592ESFML02XXDMX1226XFIX36MPRO_2026_EE_MIA_LUCE_FIX_36_PRO_B_RET_MONO_51_CE.pdf",
     "size": 96474
    },
    {
@@ -5462,16 +5462,16 @@
     "size": 83701
    },
    {
-    "name": "000592GSFML01XXDAX1226XFIX36MPLU_2026_GAS_MIA_GAS_FIX_36_PLUS_RET_49_CE.pdf",
-    "size": 91880
-   },
-   {
-    "name": "000592GSFML01XXDBX1226XFIX36MSMA_2026_GAS_MIA_GAS_FIX_36_SMART_RET_49_CE.pdf",
+    "name": "000592GSFML02XXDAX1226XFIX36MPLU_2026_GAS_MIA_GAS_FIX_36_PLUS_RET_51_CE.pdf",
     "size": 91881
    },
    {
-    "name": "000592GSFML01XXDMX1226XFIX36MPRO_2026_GAS_MIA_GAS_FIX_36_PRO_RET_49_CE.pdf",
-    "size": 91869
+    "name": "000592GSFML02XXDBX1226XFIX36MSMA_2026_GAS_MIA_GAS_FIX_36_SMART_RET_51_CE.pdf",
+    "size": 91884
+   },
+   {
+    "name": "000592GSFML02XXDMX1226XFIX36MPRO_2026_GAS_MIA_GAS_FIX_36_PRO_RET_51_CE.pdf",
+    "size": 91864
    },
    {
     "name": "000592GSVML01XXDAX1026XMIAVARPLU_2026_GAS_MIA_GAS_PLUS_RET_43_CE.pdf",
