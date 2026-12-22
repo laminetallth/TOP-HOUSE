@@ -147,9 +147,12 @@
   },
   "engie": {
    "offerte": {
-    "residenziale-gas": 1
+    "business-gas": 4,
+    "business-luce": 3,
+    "residenziale-gas": 3,
+    "residenziale-luce": 5
    },
-   "prossima_scadenza": null,
+   "prossima_scadenza": "2027-01-20",
    "partner": [
     "GreenWorld",
     "PromUp"
@@ -209,7 +212,7 @@
   "iren": {
    "offerte": {
     "residenziale-gas": 2,
-    "residenziale-luce": 2
+    "residenziale-luce": 4
    },
    "prossima_scadenza": "2026-12-28",
    "partner": [
@@ -219,13 +222,13 @@
   "magis": {
    "offerte": {
     "business-gas": 7,
-    "business-luce": 10,
+    "business-luce": 13,
     "condominio-gas": 3,
     "condominio-luce": 3,
-    "residenziale-gas": 3,
-    "residenziale-luce": 3
+    "residenziale-gas": 6,
+    "residenziale-luce": 6
    },
-   "prossima_scadenza": "2027-01-20",
+   "prossima_scadenza": "2026-12-29",
    "partner": [
     "PromUp"
    ]

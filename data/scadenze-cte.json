@@ -6190,22 +6190,22 @@
    "testo": "validità dal 23/04/2024 al 30/06/2025"
   },
   "documenti/engie/cte/business/eFix P4 gas.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida dal 03/12/2026 al 16/12/2026",
+   "scade": "2027-01-20",
+   "testo": "valida dal 17/12/2026 al 20/01/2027",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.84,
-     "testo": "Corrispettivo per il consumo 0,84000 €/Smc"
+     "prezzo": 0.82,
+     "testo": "Corrispettivo per il consumo 0,82000 €/Smc"
     }
    ],
    "ccv": 180.0,
    "testo_ccv": "Corrispettivo Annuo 180,00 €/anno"
   },
   "documenti/engie/cte/business/eFix P4 luce.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida dal 03/12/2026 al 16/12/2026",
+   "scade": "2027-01-20",
+   "testo": "valida dal 17/12/2026 al 20/01/2027",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -6216,8 +6216,8 @@
    "testo_ccv": "Corrispettivo Annuo (Pfix) 180,00 €/anno"
   },
   "documenti/engie/cte/business/eFlex P3 gas.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida dal 19/11/2026 al 16/12/2026",
+   "scade": "2027-01-20",
+   "testo": "valida dal 17/12/2026 al 20/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -6230,8 +6230,8 @@
    "testo_ccv": "Corrispettivo Annuo 180,00 €/anno"
   },
   "documenti/engie/cte/business/eFlex P3 luce.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida dal 19/11/2026 al 16/12/2026",
+   "scade": "2027-01-20",
+   "testo": "valida dal 17/12/2026 al 20/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -6244,8 +6244,8 @@
    "testo_ccv": "Corrispettivo Annuo 180,00 €/anno"
   },
   "documenti/engie/cte/business/eFlex P4 Gas.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida dal 19/11/2026 al 16/12/2026",
+   "scade": "2027-01-20",
+   "testo": "valida dal 17/12/2026 al 20/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -6258,8 +6258,8 @@
    "testo_ccv": "Corrispettivo Annuo 180,00 €/anno"
   },
   "documenti/engie/cte/business/eFlex P4 Luce.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida dal 19/11/2026 al 16/12/2026",
+   "scade": "2027-01-20",
+   "testo": "valida dal 17/12/2026 al 20/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -6272,8 +6272,8 @@
    "testo_ccv": "Corrispettivo Annuo 180,00 €/anno"
   },
   "documenti/engie/cte/business/eflex P2 gas.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida dal 19/11/2026 al 16/12/2026",
+   "scade": "2027-01-20",
+   "testo": "valida dal 17/12/2026 al 20/01/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -6286,8 +6286,8 @@
    "testo_ccv": "Corrispettivo Annuo 180,00 €/anno"
   },
   "documenti/engie/cte/residenziale/Extra Energia Luce.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida dal 19/11/2026 al 16/12/2026",
+   "scade": "2027-01-20",
+   "testo": "valida dal 17/12/2026 al 20/01/2027",
    "prezzi": [
     {
      "f": "luce"
@@ -6296,10 +6296,13 @@
    "ccv": 260.0,
    "testo_ccv": "Corrispettivo Annuo 260,00 €/anno"
   },
-  "documenti/engie/cte/residenziale/Non Solo VedoChiaroSmile gas.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida dal 19/11/2026 al 16/12/2026",
+  "documenti/engie/cte/residenziale/Non Solo VedoChiaroSmile Luce e Gas.pdf": {
+   "scade": "2027-01-20",
+   "testo": "valida dal 17/12/2026 al 20/01/2027",
    "prezzi": [
+    {
+     "f": "luce"
+    },
     {
      "f": "gas"
     }
@@ -6307,20 +6310,9 @@
    "ccv": 144.0,
    "testo_ccv": "Corrispettivo Annuo 144,00 €/anno"
   },
-  "documenti/engie/cte/residenziale/Non Solo VedoChiaroSmile luce.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida dal 19/11/2026 al 16/12/2026",
-   "prezzi": [
-    {
-     "f": "luce"
-    }
-   ],
-   "ccv": 144.0,
-   "testo_ccv": "Corrispettivo Annuo 144,00 €/anno"
-  },
   "documenti/engie/cte/residenziale/NonSolo Resti&Risparmia.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida dal 03/12/2026 al 16/12/2026",
+   "scade": "2027-01-20",
+   "testo": "valida dal 17/12/2026 al 20/01/2027",
    "prezzi": [
     {
      "f": "luce"
@@ -6333,17 +6325,24 @@
    "testo_ccv": "Corrispettivo Annuo 156,00 €/anno"
   },
   "documenti/engie/cte/residenziale/Resti&Risparmia Gas.pdf": {
+   "scade": "2027-01-20",
+   "testo": "valida dal 17/12/2026 al 20/01/2027",
+   "tipo": "fisso",
    "prezzi": [
     {
-     "f": "gas"
+     "f": "gas",
+     "prezzo": 0.67,
+     "testo": "Corrispettivo per il consumo** 0,67000 €/Smc",
+     "scontato": 0.62,
+     "testo_sconto": "it/casa/magazine/imposte-gas-luce/ Sconti e/o bonus 0,05 €/smc posto a riduzione del Corrispettivo Prezzo Fisso (CPF), solo nel caso cui venga attivata la domic"
     }
    ],
    "ccv": 156.0,
    "testo_ccv": "Corrispettivo Annuo 156,00 €/anno"
   },
   "documenti/engie/cte/residenziale/Resti&Risparmia Luce.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida dal 03/12/2026 al 16/12/2026",
+   "scade": "2027-01-20",
+   "testo": "valida dal 17/12/2026 al 20/01/2027",
    "prezzi": [
     {
      "f": "luce"
@@ -6352,23 +6351,15 @@
    "ccv": 156.0,
    "testo_ccv": "Corrispettivo Annuo 156,00 €/anno"
   },
-  "documenti/engie/cte/residenziale/VedoChiaroSmile Gas.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida dal 19/11/2026 al 16/12/2026",
-   "prezzi": [
-    {
-     "f": "gas"
-    }
-   ],
-   "ccv": 144.0,
-   "testo_ccv": "Corrispettivo Annuo 144,00 €/anno"
-  },
-  "documenti/engie/cte/residenziale/VedoChiaroSmile Luce.pdf": {
-   "scade": "2026-12-16",
-   "testo": "valida dal 19/11/2026 al 16/12/2026",
+  "documenti/engie/cte/residenziale/VedoChiaroSmile Luce e Gas.pdf": {
+   "scade": "2027-01-20",
+   "testo": "valida dal 17/12/2026 al 20/01/2027",
    "prezzi": [
     {
      "f": "luce"
+    },
+    {
+     "f": "gas"
     }
    ],
    "ccv": 144.0,
@@ -8244,6 +8235,30 @@
    "ccv": 23.04,
    "testo_ccv": "Quota fissa 23,04 €/anno"
   },
+  "documenti/iren/cte/residenziale/IREN STAY LUCE PREZZO FISSO CONNETTIVITA.pdf": {
+   "scade": "2026-12-28",
+   "testo": "Adesioni valide dal 01/12/2026 al 28/12/2026",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "luce"
+    }
+   ],
+   "ccv": 23.04,
+   "testo_ccv": "Quota fissa 23,04 €/anno"
+  },
+  "documenti/iren/cte/residenziale/IREN STAY TECH LUCE PREZZO FISSO.pdf": {
+   "scade": "2026-12-28",
+   "testo": "Adesioni valide dal 01/12/2026 al 28/12/2026",
+   "tipo": "fisso",
+   "prezzi": [
+    {
+     "f": "luce"
+    }
+   ],
+   "ccv": 23.04,
+   "testo_ccv": "Quota fissa 23,04 €/anno"
+  },
   "documenti/iren/cte/residenziale/tabella dei limiti alla contrattualizzazione - solo per offerte fisse.pdf": {
    "tipo": "fisso"
   },
@@ -8373,43 +8388,43 @@
    "ccv": 120.0,
    "testo_ccv": "commercializzazione 120,00 €/POD/anno"
   },
-  "documenti/magis/cte/business/000592ESFFL01XXBAX1226XPROXIFIXP_2026_EE_PROXIMA_FIX_PLUS_LUCE_B_BUS_3F_49_CE.pdf": {
-   "scade": "2026-12-15",
-   "testo": "Valida per adesioni entro il: 15/12/2026",
+  "documenti/magis/cte/business/000592ESFFL02XXBAX1226XPROXIFIXP_2026_EE_PROXIMA_FIX_PLUS_LUCE_B_BUS_3F_51_CE.pdf": {
+   "scade": "2026-12-29",
+   "testo": "Valida per adesioni entro il: 29/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.2405,
-     "testo": "F0**: 0,24050 €/kWh"
+     "prezzo": 0.2332,
+     "testo": "F0**: 0,23320 €/kWh"
     }
    ],
    "ccv": 180.0,
    "testo_ccv": "commercializzazione 180,00 €/POD/anno"
   },
-  "documenti/magis/cte/business/000592ESFFL01XXBBX1226XPRXFIXSMA_2026_EE_PROXIMA_FIX_SMART_LUCE_B_BUS_3F_49_CE.pdf": {
-   "scade": "2026-12-15",
-   "testo": "Valida per adesioni entro il: 15/12/2026",
+  "documenti/magis/cte/business/000592ESFFL02XXBBX1226XPRXFIXSMA_2026_EE_PROXIMA_FIX_SMART_LUCE_B_BUS_3F_51_CE.pdf": {
+   "scade": "2026-12-29",
+   "testo": "Valida per adesioni entro il: 29/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.2185,
-     "testo": "F0**: 0,21850 €/kWh"
+     "prezzo": 0.2112,
+     "testo": "F0**: 0,21120 €/kWh"
     }
    ],
    "ccv": 140.0,
    "testo_ccv": "commercializzazione 140,00 €/POD/anno"
   },
-  "documenti/magis/cte/business/000592ESFFL01XXBMX1226XPROXIFIXB_2026_EE_PROXIMA_FIX_LUCE_B_BUS_3F_49_CE.pdf": {
-   "scade": "2026-12-15",
-   "testo": "Valida per adesioni entro il: 15/12/2026",
+  "documenti/magis/cte/business/000592ESFFL02XXBMX1226XPROXIFIXB_2026_EE_PROXIMA_FIX_LUCE_B_BUS_3F_51_CE.pdf": {
+   "scade": "2026-12-29",
+   "testo": "Valida per adesioni entro il: 29/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.2317,
-     "testo": "F0**: 0,23170 €/kWh"
+     "prezzo": 0.2244,
+     "testo": "F0**: 0,22440 €/kWh"
     }
    ],
    "ccv": 180.0,
@@ -8527,43 +8542,43 @@
    "ccv": 160.0,
    "testo_ccv": "commercializzazione 160,00 €/PDR/anno"
   },
-  "documenti/magis/cte/residenziale/000592ESFML01XXDAX1226XFIX36MPLU_2026_EE_MIA_LUCE_FIX_36_PLUS_B_RET_MONO_49_CE.pdf": {
-   "scade": "2026-12-15",
-   "testo": "Valida per adesioni entro il: 15/12/2026",
+  "documenti/magis/cte/residenziale/000592ESFML02XXDAX1226XFIX36MPLU_2026_EE_MIA_LUCE_FIX_36_PLUS_B_RET_MONO_51_CE.pdf": {
+   "scade": "2026-12-29",
+   "testo": "Valida per adesioni entro il: 29/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.1978,
-     "testo": "F0*: 0,19780 €/kWh"
+     "prezzo": 0.1946,
+     "testo": "F0*: 0,19460 €/kWh"
     }
    ],
    "ccv": 156.0,
    "testo_ccv": "commercializzazione 156,00 €/POD/anno"
   },
-  "documenti/magis/cte/residenziale/000592ESFML01XXDBX1226XFIX36MSMA_2026_EE_MIA_LUCE_FIX_36_SMART_B_RET_MONO_49_CE.pdf": {
-   "scade": "2026-12-15",
-   "testo": "Valida per adesioni entro il: 15/12/2026",
+  "documenti/magis/cte/residenziale/000592ESFML02XXDBX1226XFIX36MSMA_2026_EE_MIA_LUCE_FIX_36_SMART_B_RET_MONO_51_CE.pdf": {
+   "scade": "2026-12-29",
+   "testo": "Valida per adesioni entro il: 29/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.1813,
-     "testo": "F0*: 0,18130 €/kWh"
+     "prezzo": 0.1781,
+     "testo": "F0*: 0,17810 €/kWh"
     }
    ],
    "ccv": 120.0,
    "testo_ccv": "commercializzazione 120,00 €/POD/anno"
   },
-  "documenti/magis/cte/residenziale/000592ESFML01XXDMX1226XFIX36MPRO_2026_EE_MIA_LUCE_FIX_36_PRO_B_RET_MONO_49_CE.pdf": {
-   "scade": "2026-12-15",
-   "testo": "Valida per adesioni entro il: 15/12/2026",
+  "documenti/magis/cte/residenziale/000592ESFML02XXDMX1226XFIX36MPRO_2026_EE_MIA_LUCE_FIX_36_PRO_B_RET_MONO_51_CE.pdf": {
+   "scade": "2026-12-29",
+   "testo": "Valida per adesioni entro il: 29/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "luce",
-     "prezzo": 0.1945,
-     "testo": "F0*: 0,19450 €/kWh"
+     "prezzo": 0.1913,
+     "testo": "F0*: 0,19130 €/kWh"
     }
    ],
    "ccv": 132.0,
@@ -8613,43 +8628,43 @@
    "ccv": 120.0,
    "testo_ccv": "commercializzazione 120,00 €/POD/anno"
   },
-  "documenti/magis/cte/residenziale/000592GSFML01XXDAX1226XFIX36MPLU_2026_GAS_MIA_GAS_FIX_36_PLUS_RET_49_CE.pdf": {
-   "scade": "2026-12-15",
-   "testo": "Valida per adesioni entro il: 15/12/2026",
+  "documenti/magis/cte/residenziale/000592GSFML02XXDAX1226XFIX36MPLU_2026_GAS_MIA_GAS_FIX_36_PLUS_RET_51_CE.pdf": {
+   "scade": "2026-12-29",
+   "testo": "Valida per adesioni entro il: 29/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.752,
-     "testo": "Componente gas 0,7520 €/Smc"
+     "prezzo": 0.7212,
+     "testo": "Componente gas 0,7212 €/Smc"
     }
    ],
    "ccv": 156.0,
    "testo_ccv": "commercializzazione 156,00 €/PDR/anno"
   },
-  "documenti/magis/cte/residenziale/000592GSFML01XXDBX1226XFIX36MSMA_2026_GAS_MIA_GAS_FIX_36_SMART_RET_49_CE.pdf": {
-   "scade": "2026-12-15",
-   "testo": "Valida per adesioni entro il: 15/12/2026",
+  "documenti/magis/cte/residenziale/000592GSFML02XXDBX1226XFIX36MSMA_2026_GAS_MIA_GAS_FIX_36_SMART_RET_51_CE.pdf": {
+   "scade": "2026-12-29",
+   "testo": "Valida per adesioni entro il: 29/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.707,
-     "testo": "Componente gas 0,7070 €/Smc"
+     "prezzo": 0.6763,
+     "testo": "Componente gas 0,6763 €/Smc"
     }
    ],
    "ccv": 120.0,
    "testo_ccv": "commercializzazione 120,00 €/PDR/anno"
   },
-  "documenti/magis/cte/residenziale/000592GSFML01XXDMX1226XFIX36MPRO_2026_GAS_MIA_GAS_FIX_36_PRO_RET_49_CE.pdf": {
-   "scade": "2026-12-15",
-   "testo": "Valida per adesioni entro il: 15/12/2026",
+  "documenti/magis/cte/residenziale/000592GSFML02XXDMX1226XFIX36MPRO_2026_GAS_MIA_GAS_FIX_36_PRO_RET_51_CE.pdf": {
+   "scade": "2026-12-29",
+   "testo": "Valida per adesioni entro il: 29/12/2026",
    "tipo": "fisso",
    "prezzi": [
     {
      "f": "gas",
-     "prezzo": 0.752,
-     "testo": "Componente gas 0,7520 €/Smc"
+     "prezzo": 0.7212,
+     "testo": "Componente gas 0,7212 €/Smc"
     }
    ],
    "ccv": 132.0,
