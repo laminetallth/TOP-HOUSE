@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18",
+ "aggiornato": "2026-12-22",
  "gestori": {
   "a2a": {
    "offerte": {
@@ -111,10 +111,10 @@
   },
   "enel-corporate": {
    "offerte": {
-    "business-gas": 10,
-    "business-luce": 46
+    "business-gas": 8,
+    "business-luce": 30
    },
-   "prossima_scadenza": "2026-12-21",
+   "prossima_scadenza": "2027-02-01",
    "partner": [
     "GreenWorld",
     "PromUp"
@@ -208,10 +208,10 @@
   },
   "iren": {
    "offerte": {
-    "residenziale-gas": 4,
-    "residenziale-luce": 4
+    "residenziale-gas": 2,
+    "residenziale-luce": 2
    },
-   "prossima_scadenza": "2026-12-21",
+   "prossima_scadenza": "2026-12-28",
    "partner": [
     "GreenWorld"
    ]
@@ -268,12 +268,12 @@
   },
   "sorgenia": {
    "offerte": {
-    "business-gas": 12,
-    "business-luce": 6,
-    "residenziale-gas": 2,
-    "residenziale-luce": 6
+    "business-gas": 6,
+    "business-luce": 4,
+    "residenziale-gas": 1,
+    "residenziale-luce": 4
    },
-   "prossima_scadenza": "2026-12-21",
+   "prossima_scadenza": "2027-01-17",
    "partner": [
     "GreenWorld",
     "PromUp"
