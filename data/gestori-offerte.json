@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-23",
+ "aggiornato": "2026-12-28",
  "gestori": {
   "a2a": {
    "offerte": {
     "business-gas": 2,
-    "business-luce": 1,
-    "residenziale-gas": 2,
-    "residenziale-luce": 2
+    "business-luce": 2,
+    "residenziale-gas": 3,
+    "residenziale-luce": 4
    },
    "prossima_scadenza": "2027-01-10",
    "partner": []
