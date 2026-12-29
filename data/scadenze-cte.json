@@ -8057,8 +8057,8 @@
    "testo_ccv": "Costo fisso anno (escluse imposte e tasse) 180 €/anno"
   },
   "documenti/iren/cte/residenziale/IREN 10 PER DUE LUCE SERVIZI NEW.pdf": {
-   "scade": "2026-12-14",
-   "testo": "Adesioni valide dal 11/11/2026 al 14/12/2026",
+   "scade": "2027-03-14",
+   "testo": "Adesioni valide dal 15/12/2026 al 14/03/2027",
    "prezzi": [
     {
      "f": "luce"
@@ -8068,36 +8068,36 @@
    "testo_ccv": "Costo fisso anno (escluse imposte e tasse) 52 €/anno"
   },
   "documenti/iren/cte/residenziale/IREN 10 PER TRE GAS VARIABILE NEW.pdf": {
-   "scade": "2026-12-14",
-   "testo": "Adesioni valide dal 11/11/2026 al 14/12/2026",
+   "scade": "2027-03-14",
+   "testo": "Adesioni valide dal 15/12/2026 al 14/03/2027",
    "tipo": "variabile",
    "prezzi": [
     {
      "f": "gas",
-     "spread": 0.23,
-     "testo_spread": "0,23 + PSV"
+     "spread": 0.187,
+     "testo_spread": "0,187 + PSV"
     }
    ],
    "ccv": 80.6,
    "testo_ccv": "Quota fissa 80,60 €/anno"
   },
   "documenti/iren/cte/residenziale/IREN 10 PER TRE LUCE VARIABILE NEW.pdf": {
-   "scade": "2026-12-14",
-   "testo": "Adesioni valide dal 11/11/2026 al 14/12/2026",
+   "scade": "2027-03-14",
+   "testo": "Adesioni valide dal 15/12/2026 al 14/03/2027",
    "tipo": "variabile",
    "prezzi": [
     {
      "f": "luce",
-     "spread": 0.0332,
-     "testo_spread": "0,0332 + PUN"
+     "spread": 0.0299,
+     "testo_spread": "0,0299 + PUN"
     }
    ],
    "ccv": 23.04,
    "testo_ccv": "Quota fissa 23,04 €/anno"
   },
   "documenti/iren/cte/residenziale/IREN IMPERDIBILE NEW LUCE.pdf": {
-   "scade": "2026-12-14",
-   "testo": "Adesioni valide dal 14/09/2026 al 14/12/2026",
+   "scade": "2027-03-14",
+   "testo": "Adesioni valide dal 15/12/2026 al 14/03/2027",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -8110,8 +8110,8 @@
    "testo_ccv": "Corrispettivo annuo previsto dall'Offerta IREN IMPERDIBILE NEW LUCE è pari a 147,00 €/anno"
   },
   "documenti/iren/cte/residenziale/IREN NO STRESS GAS.pdf": {
-   "scade": "2026-12-21",
-   "testo": "Adesioni valide dal 01/12/2026 al 21/12/2026",
+   "scade": "2027-01-17",
+   "testo": "Adesioni valide dal 29/12/2026 al 17/01/2027",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -8124,8 +8124,8 @@
    "testo_ccv": "Corrispettivo annuo previsto dall'Offerta IREN NO STRESS GAS è pari a 156,00 €/anno"
   },
   "documenti/iren/cte/residenziale/IREN REVOLUTION SALUTE LUCE NEW.pdf": {
-   "scade": "2026-12-14",
-   "testo": "Adesioni valide dal 11/11/2026 al 14/12/2026",
+   "scade": "2027-03-14",
+   "testo": "Adesioni valide dal 15/12/2026 al 14/03/2027",
    "prezzi": [
     {
      "f": "luce"
@@ -8135,8 +8135,8 @@
    "testo_ccv": "Quota fissa 23,04 €/anno"
   },
   "documenti/iren/cte/residenziale/IREN REVOLUTION SALUTE PREZZO FISSO LUCE.pdf": {
-   "scade": "2026-12-21",
-   "testo": "Adesioni valide dal 01/12/2026 al 21/12/2026",
+   "scade": "2027-01-17",
+   "testo": "Adesioni valide dal 29/12/2026 al 17/01/2027",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -8147,8 +8147,8 @@
    "testo_ccv": "Quota fissa 23,04 €/anno"
   },
   "documenti/iren/cte/residenziale/IREN REVOLUTION SPESE PROTETTE GAS NEW.pdf": {
-   "scade": "2026-12-14",
-   "testo": "Adesioni valide dal 11/11/2026 al 14/12/2026",
+   "scade": "2027-03-14",
+   "testo": "Adesioni valide dal 15/12/2026 al 14/03/2027",
    "prezzi": [
     {
      "f": "gas"
@@ -8158,8 +8158,8 @@
    "testo_ccv": "Quota fissa 80,60 €/anno"
   },
   "documenti/iren/cte/residenziale/IREN REVOLUTION SPESE PROTETTE GAS PREZZO FISSO.pdf": {
-   "scade": "2026-12-21",
-   "testo": "Adesioni valide dal 01/12/2026 al 21/12/2026",
+   "scade": "2027-01-17",
+   "testo": "Adesioni valide dal 29/12/2026 al 17/01/2027",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -8172,8 +8172,8 @@
    "testo_ccv": "Quota fissa 80,60 €/anno"
   },
   "documenti/iren/cte/residenziale/IREN SMART NO STRESS LUCE.pdf": {
-   "scade": "2026-12-21",
-   "testo": "Adesioni valide dal 01/12/2026 al 21/12/2026",
+   "scade": "2027-01-17",
+   "testo": "Adesioni valide dal 29/12/2026 al 17/01/2027",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -8196,14 +8196,14 @@
    "testo_ccv": "Corrispettivo annuo previsto dall'Offerta IREN SOTTOCASA GAS NEW è pari a 156,00 €/anno"
   },
   "documenti/iren/cte/residenziale/IREN SOTTOCASA GAS VARIABILE NEW.pdf": {
-   "scade": "2026-12-14",
-   "testo": "Adesioni valide dal 14/09/2026 al 14/12/2026",
+   "scade": "2027-03-14",
+   "testo": "Adesioni valide dal 15/12/2026 al 14/03/2027",
    "tipo": "variabile",
    "prezzi": [
     {
      "f": "gas",
-     "spread": 0.15,
-     "testo_spread": "0,15 + PSV"
+     "spread": 0.123,
+     "testo_spread": "0,123 + PSV"
     }
    ],
    "ccv": 80.6,
@@ -8222,22 +8222,22 @@
    "testo_ccv": "Corrispettivo annuo previsto dall'Offerta IREN SOTTOCASA LUCE NEW è pari a 159,00 €/anno"
   },
   "documenti/iren/cte/residenziale/IREN SOTTOCASA LUCE VARIABILE NEW.pdf": {
-   "scade": "2026-12-14",
-   "testo": "Adesioni valide dal 14/09/2026 al 14/12/2026",
+   "scade": "2027-03-14",
+   "testo": "Adesioni valide dal 15/12/2026 al 14/03/2027",
    "tipo": "variabile",
    "prezzi": [
     {
      "f": "luce",
-     "spread": 0.022,
-     "testo_spread": "0,022 + PUN"
+     "spread": 0.0162,
+     "testo_spread": "0,0162 + PUN"
     }
    ],
    "ccv": 23.04,
    "testo_ccv": "Quota fissa 23,04 €/anno"
   },
   "documenti/iren/cte/residenziale/IREN STAY LUCE PREZZO FISSO CONNETTIVITA.pdf": {
-   "scade": "2026-12-28",
-   "testo": "Adesioni valide dal 01/12/2026 al 28/12/2026",
+   "scade": "2027-01-17",
+   "testo": "Adesioni valide dal 29/12/2026 al 17/01/2027",
    "tipo": "fisso",
    "prezzi": [
     {
