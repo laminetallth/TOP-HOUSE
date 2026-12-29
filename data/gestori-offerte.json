@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28",
+ "aggiornato": "2026-12-29",
  "gestori": {
   "a2a": {
    "offerte": {
@@ -211,10 +211,12 @@
   },
   "iren": {
    "offerte": {
+    "business-gas": 1,
+    "business-luce": 1,
     "residenziale-gas": 2,
-    "residenziale-luce": 4
+    "residenziale-luce": 3
    },
-   "prossima_scadenza": "2026-12-28",
+   "prossima_scadenza": "2027-01-17",
    "partner": [
     "GreenWorld"
    ]

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28",
+ "aggiornato": "2026-12-29",
  "file": {
   "documenti/a2a/cte/business/Smart Business - Gas.pdf": {
    "scade": "2027-01-10",
@@ -8029,8 +8029,8 @@
    "testo_ccv": "commercializzazione: 156,00 €/POD/anno"
   },
   "documenti/iren/cte/business/Iren Tua Azienda Gas Variabile.pdf": {
-   "scade": "2026-12-14",
-   "testo": "Adesioni valide dal 14/09/2026 al 14/12/2026",
+   "scade": "2027-03-14",
+   "testo": "Adesioni valide dal 15/12/2026 al 14/03/2027",
    "tipo": "variabile",
    "prezzi": [
     {
@@ -8043,14 +8043,14 @@
    "testo_ccv": "Costo fisso anno (escluse imposte e tasse) 180 €/anno"
   },
   "documenti/iren/cte/business/Iren Tua Azienda Luce Variabile.pdf": {
-   "scade": "2026-12-14",
-   "testo": "Adesioni valide dal 14/09/2026 al 14/12/2026",
+   "scade": "2027-03-14",
+   "testo": "Adesioni valide dal 15/12/2026 al 14/03/2027",
    "tipo": "variabile",
    "prezzi": [
     {
      "f": "luce",
-     "spread": 0.06035,
-     "testo_spread": "PUN Index GME × 1,1 + 0,06035 €/kWh"
+     "spread": 0.03667,
+     "testo_spread": "PUN Index GME × 1,1 + 0,03667 €/kWh"
     }
    ],
    "ccv": 180.0,
@@ -8184,8 +8184,8 @@
    "testo_ccv": "Corrispettivo annuo previsto dall'Offerta IREN SMART NO STRESS LUCE è pari a 159,00 €/anno"
   },
   "documenti/iren/cte/residenziale/IREN SOTTOCASA GAS NEW.pdf": {
-   "scade": "2026-12-28",
-   "testo": "Adesioni valide dal 01/12/2026 al 28/12/2026",
+   "scade": "2027-01-17",
+   "testo": "Adesioni valide dal 29/12/2026 al 17/01/2027",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -8210,8 +8210,8 @@
    "testo_ccv": "Quota fissa 80,60 €/anno"
   },
   "documenti/iren/cte/residenziale/IREN SOTTOCASA LUCE NEW.pdf": {
-   "scade": "2026-12-28",
-   "testo": "Adesioni valide dal 01/12/2026 al 28/12/2026",
+   "scade": "2027-01-17",
+   "testo": "Adesioni valide dal 29/12/2026 al 17/01/2027",
    "tipo": "fisso",
    "prezzi": [
     {
@@ -8248,8 +8248,8 @@
    "testo_ccv": "Quota fissa 23,04 €/anno"
   },
   "documenti/iren/cte/residenziale/IREN STAY TECH LUCE PREZZO FISSO.pdf": {
-   "scade": "2026-12-28",
-   "testo": "Adesioni valide dal 01/12/2026 al 28/12/2026",
+   "scade": "2027-01-17",
+   "testo": "Adesioni valide dal 29/12/2026 al 17/01/2027",
    "tipo": "fisso",
    "prezzi": [
     {
