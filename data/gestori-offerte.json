@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29",
+ "aggiornato": "2026-12-30",
  "gestori": {
   "a2a": {
    "offerte": {
@@ -224,13 +224,13 @@
   "magis": {
    "offerte": {
     "business-gas": 7,
-    "business-luce": 13,
+    "business-luce": 10,
     "condominio-gas": 3,
     "condominio-luce": 3,
-    "residenziale-gas": 6,
-    "residenziale-luce": 6
+    "residenziale-gas": 3,
+    "residenziale-luce": 3
    },
-   "prossima_scadenza": "2026-12-29",
+   "prossima_scadenza": "2027-01-20",
    "partner": [
     "PromUp"
    ]
