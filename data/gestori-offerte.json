@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-30",
+ "aggiornato": "2027-01-01",
  "gestori": {
   "a2a": {
    "offerte": {
@@ -73,28 +73,12 @@
     "GreenWorld"
    ]
   },
-  "cogeme": {
-   "offerte": {
-    "business-gas": 7,
-    "business-luce": 9,
-    "residenziale-gas": 5,
-    "residenziale-luce": 4
-   },
-   "prossima_scadenza": "2026-12-31",
-   "partner": [
-    "GreenWorld"
-   ]
-  },
   "duferco": {
    "offerte": {
-    "business-gas": 31,
-    "business-luce": 58,
-    "condominio-gas": 10,
-    "condominio-luce": 9,
-    "residenziale-gas": 22,
-    "residenziale-luce": 15
+    "residenziale-gas": 1,
+    "residenziale-luce": 1
    },
-   "prossima_scadenza": "2026-12-31",
+   "prossima_scadenza": null,
    "partner": [
     "GreenWorld"
    ]
@@ -183,14 +167,14 @@
   },
   "gde": {
    "offerte": {
-    "business-gas": 14,
+    "business-gas": 13,
     "business-luce": 11,
-    "condominio-gas": 11,
+    "condominio-gas": 10,
     "condominio-luce": 8,
     "residenziale-gas": 4,
     "residenziale-luce": 4
    },
-   "prossima_scadenza": "2026-12-31",
+   "prossima_scadenza": "2027-03-31",
    "partner": [
     "GreenWorld"
    ]
@@ -247,16 +231,6 @@
     "BWC"
    ]
   },
-  "s4": {
-   "offerte": {
-    "business-gas": 4,
-    "business-luce": 4,
-    "residenziale-gas": 3,
-    "residenziale-luce": 3
-   },
-   "prossima_scadenza": "2026-12-31",
-   "partner": []
-  },
   "simecom": {
    "offerte": {
     "business-gas": 1,
@@ -284,18 +258,6 @@
     "PromUp"
    ]
   },
-  "stream": {
-   "offerte": {
-    "business-gas": 5,
-    "business-luce": 5,
-    "residenziale-gas": 5,
-    "residenziale-luce": 5
-   },
-   "prossima_scadenza": "2026-12-31",
-   "partner": [
-    "GreenWorld"
-   ]
-  },
   "union": {
    "offerte": {
     "business-gas": 1,
@@ -317,18 +279,6 @@
    "prossima_scadenza": "2027-01-01",
    "partner": [
     "GreenWorld"
-   ]
-  },
-  "upenergy": {
-   "offerte": {
-    "business-gas": 1,
-    "business-luce": 4,
-    "residenziale-gas": 2,
-    "residenziale-luce": 2
-   },
-   "prossima_scadenza": "2026-12-31",
-   "partner": [
-    "PromUp"
    ]
   },
   "vivienergia": {
