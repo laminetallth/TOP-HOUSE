@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01",
+ "aggiornato": "2027-01-02",
  "gestori": {
   "a2a": {
    "offerte": {
@@ -274,9 +274,9 @@
     "business-luce": 6,
     "condominio-luce": 4,
     "residenziale-gas": 3,
-    "residenziale-luce": 8
+    "residenziale-luce": 6
    },
-   "prossima_scadenza": "2027-01-01",
+   "prossima_scadenza": "2027-01-08",
    "partner": [
     "GreenWorld"
    ]
